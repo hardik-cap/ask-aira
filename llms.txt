@@ -1,0 +1,65 @@
+# aiRA by Capillary
+
+> aiRA is an on-demand insights and analytics agent for customer data, built by Capillary Technologies, the loyalty platform behind 393 brands in 46 countries. Teams ask questions about customer and marketing data in plain language and get the answer, the reasoning behind it, and a recommended action (a segment or a complete journey) built and waiting for a person to approve. It reads data where it already sits, in Databricks, Snowflake, BigQuery or Redshift, sandboxed and read-only.
+
+Key facts:
+
+- Who it is for: eCommerce, growth, marketing, CRM, loyalty, and data and BI teams.
+- Industries: retail (eight categories), restaurants and QSR, travel and hospitality, telecom.
+- Approval: nothing reaches a customer until a person approves it. There is no autonomous execution.
+- Data: processed through Anthropic Claude on AWS Bedrock inside the customer's own region, with PII masked before every call, zero retention, and no training on customer data. SOC 2 Type II, ISO 27001, PCI DSS, GDPR, CCPA and PDPA.
+- Pricing: usage-based credits, consumed when aiRA runs an analysis or builds an action. No per-seat licence and unlimited users on every plan. Pricing on request.
+- Time to value: a pilot on real customer data takes two to four weeks.
+- Used by: NASCAR, Shell, Hertz, Rack Room Shoes, ASICS, IndiGo, Arvind, Redtag, Aditya Birla Lifestyle Brands, Kanmo Group, Indian Terrain and Cochran.
+- Contact: book a 30-minute working session at https://askaira.ai/book. The team replies within one business day.
+
+The full text of every page below is in https://askaira.ai/llms-full.txt.
+
+## Product
+
+- [Home](https://askaira.ai/): what aiRA is, how it works, pricing model, security and FAQ
+- [Product overview](https://askaira.ai/product): how aiRA reads the warehouse, answers with its reasoning shown and builds the move for a person to approve
+- [About](https://askaira.ai/about): where aiRA came from (analytics inside Capillary's loyalty platform), its mission and the four things it will not trade away
+- [Book a working session](https://askaira.ai/book): thirty minutes, one real question from your team, answered live on aiRA
+
+## Industries
+
+- [Retail](https://askaira.ai/solutions/retail): what retail marketing, CRM, data, eCommerce and growth teams ask every week, across eight kinds of retail
+- [Restaurants and QSR](https://askaira.ai/solutions/restaurants-qsr): POS, app and loyalty data answered by daypart and location; win-backs before a regular lapses
+- [Travel and hospitality](https://askaira.ai/solutions/travel-hospitality): booking and loyalty data read together for customers who book twice a year
+- [Telecom](https://askaira.ai/solutions/telecom): usage and plan data ranked by churn risk, with the save journey built before contract end
+
+## Retail categories
+
+- [Grocery and supermarket](https://askaira.ai/solutions/retail/grocery-supermarket): weekly baskets, thin margins and a lapse you can see in days
+- [Fashion and apparel](https://askaira.ai/solutions/retail/fashion-apparel): drops, markdown cadence and returns that land weeks after the sale
+- [Health and beauty](https://askaira.ai/solutions/retail/health-beauty): replenishment you can date, two margin models and strict data rules
+- [Home and furniture](https://askaira.ai/solutions/retail/home-furniture): years between purchases and projects spread across many transactions
+- [Specialty and outdoor](https://askaira.ai/solutions/retail/specialty-outdoor): short seasons, deep ranges, and gift buyers alongside enthusiasts
+- [Convenience and fuel](https://askaira.ai/solutions/retail/convenience-fuel): highest frequency, smallest baskets, and the margin inside the shop
+- [Department and discount](https://askaira.ai/solutions/retail/department-discount): wide assortments, thin margins and the customer who crosses departments
+- [Other retail](https://askaira.ai/solutions/retail/other-retail): consumer electronics, marketplaces, D2C and specialty formats
+
+## Events
+
+- [Events](https://askaira.ai/events): aiRA sessions and workshops, upcoming and past
+- [From Day One NYC Downtown: Marketing](https://askaira.ai/events/from-day-one-nyc-downtown-marketing): New York, 3 December 2026
+
+## Company
+
+- [Capillary Technologies](https://www.capillarytech.com/): parent company, the loyalty and customer engagement platform behind 393 brands in 46 countries
+- [aiRA at Capillary](https://www.capillarytech.com/aira)
+- [aiRA on LinkedIn](https://www.linkedin.com/showcase/ask-aira/)
+- [aiRA on YouTube](https://www.youtube.com/@Capillary_aira)
+
+## Optional
+
+- [Past event: Journey Optimizer Loyalty Tour, Dallas](https://askaira.ai/events/ai-analytics-workshop-dallas): 12 November 2026, with Accenture and Adobe
+- [Past event: The Future of AI in Customer Analytics, Chicago](https://askaira.ai/events/ai-analytics-workshop-chicago): 9 November 2026
+- [Past event: From Day One Los Angeles: Marketing](https://askaira.ai/events/from-day-one-los-angeles-marketing): 5 November 2026
+- [Past event: Agentic workflows in aiRA](https://askaira.ai/events/agentic-workflows-in-aira): Capillary Captivate 2026, Nashville, 30 September 2026
+- [Past event: From answers to action](https://askaira.ai/events/from-answers-to-action): Capillary Captivate 2026, Nashville, 29 September 2026
+- [Past event: AI Analytics Workshop, Nashville](https://askaira.ai/events/ai-analytics-workshop-nashville): 29 September 2026
+- [Past event: Retention and Growth Playbooks, Bengaluru](https://askaira.ai/events/retention-growth-playbooks-bengaluru): 5 August 2026
+- [Privacy policy](https://askaira.ai/privacy-policy): Capillary Technologies' services privacy notice, which governs aiRA
+- [Terms and conditions](https://askaira.ai/terms-and-conditions)

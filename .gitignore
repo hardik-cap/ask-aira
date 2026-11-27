@@ -53,6 +53,9 @@ _harness.html
 _scroll.html
 *.log
 
+# Technical audit workbook: internal working document, stays local.
+*technical audit*.xlsx
+
 # OS / editor
 *.code-workspace
 .DS_Store

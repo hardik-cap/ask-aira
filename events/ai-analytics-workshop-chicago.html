@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <script>document.documentElement.classList.add('js')</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The Future of AI in Customer Analytics: Chicago | aiRA</title>
@@ -51,8 +52,9 @@
     "image": ["https://askaira.ai/assets/og/chicago-workshop.jpg"],
     "organizer": {
       "@type": "Organization",
+      "@id": "https://askaira.ai/#org",
       "name": "aiRA by Capillary",
-      "url": "https://askaira.ai"
+      "url": "https://askaira.ai/"
     },
     "url": "https://askaira.ai/events/ai-analytics-workshop-chicago"
   }
@@ -71,6 +73,38 @@
   <script src="/js/evreel.js" defer></script>
   <script src="/js/footer-cut.js" defer></script>
   <script src="/js/ticket-tilt.js" defer></script>
+  <!-- Breadcrumb (26 Nov, technical audit, High: "Eighteen pages have no structured data at all"). Mirrors the visible "Events / ..." breadcrumb; the Event block above is separate and unchanged. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://askaira.ai/events/ai-analytics-workshop-chicago#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://askaira.ai/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Events",
+            "item": "https://askaira.ai/events"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Chicago",
+            "item": "https://askaira.ai/events/ai-analytics-workshop-chicago"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body class="page-event">
 

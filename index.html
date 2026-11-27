@@ -1,11 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <script>document.documentElement.classList.add('js')</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>aiRA: The insights and analytics agent for customer data</title>
   <meta name="description" content="aiRA reads the customer data you already own and pushes to the channels you already run. Ask in plain language, get the insight, the reasoning and a recommended move built and waiting on your approval.">
+  <!-- Self-referencing canonical (27 Nov, technical audit, Medium: "The
+       homepage has no canonical tag"), like every other page. Collapses
+       /index.html, ?utm_... and other variants of the homepage onto one URL. -->
+  <link rel="canonical" href="https://askaira.ai/">
 
   <meta property="og:title" content="aiRA: The insights and analytics agent for customer data">
   <meta property="og:description" content="aiRA sits between your data and your channels. Ask in plain language, get the insight, the reasoning and a recommended move built and waiting on your approval.">
@@ -23,18 +28,49 @@
 
   <link rel="icon" href="/assets/brand/aira-mark.svg" type="image/svg+xml">
 
+  <!-- The product, for search engines and AI assistants (26 Nov, technical
+       audit, High: "The homepage SoftwareApplication markup fails the Rich
+       Results Test"). It was a name and one line; it now says what aiRA does,
+       what it runs on, what it reads and who it is for, every claim taken
+       from this page's own copy. The brand (#org) and Capillary (#capillary)
+       are the entities in the footer; this only points at them.
+       NO PRICE ON PURPOSE: the audit's block declared price "0", which tells
+       Google aiRA is free (it can print "Free" in the result) while the
+       Pricing section below says it is paid by usage. Structured data that
+       contradicts the page is a policy risk, so the offer says "pricing on
+       request" and carries no price. Until the client publishes a starting
+       price or has real reviews to mark up, Google's Software App rich
+       result stays out of reach; the block is still read in full. -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
+    "@id": "https://askaira.ai/#app",
     "name": "aiRA",
+    "alternateName": ["Ask aiRA", "aiRA by Capillary"],
+    "url": "https://askaira.ai/",
+    "image": "https://askaira.ai/assets/og/og-image.png",
+    "screenshot": "https://askaira.ai/assets/product/workspace.png",
     "applicationCategory": "BusinessApplication",
-    "description": "On-demand insights and analytics agent for customer data.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Capillary Technologies",
-      "url": "https://www.capillarytech.com/"
-    }
+    "applicationSubCategory": "Customer analytics",
+    "operatingSystem": "Web browser",
+    "description": "aiRA is an on-demand insights and analytics agent for customer data. Teams ask questions in plain language and get the answer, the reasoning behind it and a recommended action built and waiting for their approval. It reads data where it already sits, in Databricks, Snowflake, BigQuery or Redshift, and serves retail, restaurants and QSR, travel and hospitality, and telecom.",
+    "featureList": [
+      "Plain-language questions over customer data",
+      "Reasoning shown with every answer",
+      "Recommended actions built and waiting for approval",
+      "Reads Databricks, Snowflake, BigQuery and Redshift in place, sandboxed and read-only",
+      "Unlimited users on every plan, usage-based credits"
+    ],
+    "offers": {
+      "@type": "Offer",
+      "url": "https://askaira.ai/book",
+      "availability": "https://schema.org/InStock",
+      "description": "Usage-based pricing on request, with unlimited users on every plan. Book a working session."
+    },
+    "publisher": { "@id": "https://askaira.ai/#capillary" },
+    "brand": { "@id": "https://askaira.ai/#org" },
+    "sameAs": ["https://www.capillarytech.com/aira"]
   }
   </script>
   <!-- Fonts load without blocking first paint (4 Oct, PageSpeed): the
@@ -62,6 +98,80 @@
   <script src="/js/prompt-cue.js" defer></script>
   <script src="/js/accordion.js" defer></script>
   <script src="/js/diff-loop.js" defer></script>
+  <!-- The homepage FAQ, for search engines and AI assistants (26 Nov, technical audit, High: "Eighteen pages have no structured data at all"). Every question and answer is the accordion text in the #faq section, word for word: Google requires the markup to match what the page shows. EDIT ONE, EDIT BOTH. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://askaira.ai/#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is aiRA?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "aiRA is an on-demand insights and analytics agent. You ask in plain language, it reads your warehouse, comes back with reasoning, and hands back insights or the segment of customers you wanted or the complete marketing journey with hyper-personalised messaging, waiting for your approval."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does our data have to move?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. aiRA reads it where it already sits, in Databricks, Snowflake, BigQuery or Redshift. No migration, no rebuild, and every query runs sandboxed and read-only."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can aiRA change anything on its own?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Every customer-impacting move stops at an approval gate, on an audit trail. aiRA proposes, a person decides, and that holds for every playbook it runs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where is our data processed?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Through Anthropic Claude on AWS Bedrock inside your own region, with PII masked ahead of every call. Zero retention, stateless, and Capillary never trains on your data. SOC 2 Type II, ISO 27001, PCI DSS, GDPR, CCPA and PDPA."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long until the first answer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Days, not months. Industry playbooks ship pre-built and your business context layers on rather than being modelled from scratch. A pilot on your real customer data takes two to four weeks."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is it priced?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Credits, charged on work done. A credit is consumed when aiRA runs an analysis or builds an action, every credit is written to an immutable ledger, and there is no per-seat license."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which industries does aiRA know?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Retail, restaurants and QSR, travel and hospitality, telecom, fuel and convenience, and airlines, on top of the industries Capillary already runs loyalty for. Each one arrives with the vocabulary and the playbooks of that industry rather than a blank prompt box, and retail goes a level deeper again into its categories. If yours is not on the list, the setup does not change: aiRA reads your warehouse in week one and learns your own business context from there."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What does the pilot run on?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "On your real customer data, with your business context loaded. No engineering headcount from your side."
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 
 <body class="page-home">
@@ -155,7 +265,30 @@
                LOGO USE, which is not the same as how many customers aiRA has,
                and the site does not know the second number. -->
           <p class="lgrid__label">Brands already using aiRA</p>
-          <div class="lgrid__grid" data-logo-grid>
+          <!-- THE NAMES AS TEXT (26 Nov, technical audit, High: "A model
+               reading the page without JavaScript cannot answer basic company
+               questions"). The wall is images, so an assistant reading the
+               page text could not name one customer. This list is the text
+               version: every brand on the wall and on the bench below, in
+               that order. Visually hidden, so the design is unchanged; the
+               rotating grid is aria-hidden so screen readers hear the names
+               once, as a list, instead of logos moving under them.
+               ADD A LOGO, ADD ITS NAME HERE. -->
+          <ul class="sr-only">
+            <li>NASCAR</li>
+            <li>Shell</li>
+            <li>Hertz</li>
+            <li>Rack Room Shoes</li>
+            <li>ASICS</li>
+            <li>IndiGo</li>
+            <li>Arvind</li>
+            <li>Redtag</li>
+            <li>Aditya Birla Lifestyle Brands</li>
+            <li>Kanmo Group</li>
+            <li>Indian Terrain</li>
+            <li>Cochran</li>
+          </ul>
+          <div class="lgrid__grid" data-logo-grid aria-hidden="true">
             <div class="lgrid__tile">
               <span class="lgrid__logo lgrid__logo--wide">
                 <img src="/assets/logos/nascar-color.svg" alt="NASCAR" width="299" height="50">

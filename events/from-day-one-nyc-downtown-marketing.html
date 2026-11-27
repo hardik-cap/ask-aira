@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <script>document.documentElement.classList.add('js')</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>From Day One NYC Downtown: Marketing | aiRA</title>
@@ -72,6 +73,38 @@
   <script src="/js/event-countdown.js" defer></script>
   <script src="/js/ticket-tilt.js" defer></script>
   <script src="/js/event-speakers.js" defer></script>
+  <!-- Breadcrumb (26 Nov, technical audit, High: "Eighteen pages have no structured data at all"). Mirrors the visible "Events / ..." breadcrumb; the Event block above is separate and unchanged. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://askaira.ai/events/from-day-one-nyc-downtown-marketing#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://askaira.ai/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Events",
+            "item": "https://askaira.ai/events"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "New York",
+            "item": "https://askaira.ai/events/from-day-one-nyc-downtown-marketing"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body class="page-event">
 

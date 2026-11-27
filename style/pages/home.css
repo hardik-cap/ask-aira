@@ -2533,7 +2533,7 @@
 .cats__orbits circle:nth-of-type(3) { transition-delay: 0.27s; }
 .cats__orbits circle:nth-of-type(4) { transition-delay: 0.38s; }
 .cats__orbits circle:nth-of-type(5) { transition-delay: 0.49s; }
-.reveal:not(.is-in) .cats__orbits circle { opacity: 0; transform: scale(0.5); }
+.js .reveal:not(.is-in) .cats__orbits circle { opacity: 0; transform: scale(0.5); }
 
 /* The axes join the "then lines" beat: they grow out of the centre alongside
    the rule's own left-to-right draw. All three pass through the viewBox
@@ -2543,7 +2543,7 @@
   transform-origin: 50% 50%;
   transition: transform 0.7s var(--ease) 0.6s, opacity 0.5s var(--ease) 0.6s;
 }
-.reveal:not(.is-in) .cats__axes line { opacity: 0; transform: scale(0); }
+.js .reveal:not(.is-in) .cats__axes line { opacity: 0; transform: scale(0); }
 
 /* The tinted zones breathe in first, as the ground the rings draw over. */
 .cats__fill {
@@ -2551,13 +2551,13 @@
   transform-origin: center;
   transition: opacity 0.9s var(--ease) 0.15s, transform 0.9s var(--ease);
 }
-.reveal:not(.is-in) .cats__fill { opacity: 0; }
+.js .reveal:not(.is-in) .cats__fill { opacity: 0; }
 
 .cats__rule {
   transform-origin: left center;
   transition: transform 0.7s var(--ease) 0.6s, opacity 0.5s var(--ease) 0.3s;
 }
-.reveal:not(.is-in) .cats__rule { transform: scaleX(0); }
+.js .reveal:not(.is-in) .cats__rule { transform: scaleX(0); }
 
 /* The pips travel from the drawing's centre out to their seats, so each
    rest-state transform below is its seat-to-centre offset in viewBox units
@@ -2578,12 +2578,12 @@
 .cats__pip:nth-of-type(3) { transition-delay: 1.24s; }
 .cats__pip:nth-of-type(4) { transition-delay: 1.36s; }
 .cats__pip:nth-of-type(5) { transition-delay: 1.48s; }
-.reveal:not(.is-in) .cats__pip { opacity: 0; }
-.reveal:not(.is-in) .cats__pip:nth-of-type(1) { transform: scale(0); }
-.reveal:not(.is-in) .cats__pip:nth-of-type(2) { transform: translate(257px, 0) scale(0.3); }
-.reveal:not(.is-in) .cats__pip:nth-of-type(3) { transform: translate(-257px, 0) scale(0.3); }
-.reveal:not(.is-in) .cats__pip:nth-of-type(4) { transform: translate(-72px, -72px) scale(0.3); }
-.reveal:not(.is-in) .cats__pip:nth-of-type(5) { transform: translate(-251px, 251px) scale(0.3); }
+.js .reveal:not(.is-in) .cats__pip { opacity: 0; }
+.js .reveal:not(.is-in) .cats__pip:nth-of-type(1) { transform: scale(0); }
+.js .reveal:not(.is-in) .cats__pip:nth-of-type(2) { transform: translate(257px, 0) scale(0.3); }
+.js .reveal:not(.is-in) .cats__pip:nth-of-type(3) { transform: translate(-257px, 0) scale(0.3); }
+.js .reveal:not(.is-in) .cats__pip:nth-of-type(4) { transform: translate(-72px, -72px) scale(0.3); }
+.js .reveal:not(.is-in) .cats__pip:nth-of-type(5) { transform: translate(-251px, 251px) scale(0.3); }
 
 /* ---- travellers (19 Sep) ---------------------------------------------------
    One dot per axis, drifting slowly through the centre and fading at the
@@ -2712,11 +2712,11 @@
   .cats__fill,
   .cats__rule,
   .cats__pip { transition: none; }
-  .reveal:not(.is-in) .cats__orbits circle,
-  .reveal:not(.is-in) .cats__axes line,
-  .reveal:not(.is-in) .cats__fill,
-  .reveal:not(.is-in) .cats__rule,
-  .reveal:not(.is-in) .cats__pip { opacity: 1; transform: none; }
+  .js .reveal:not(.is-in) .cats__orbits circle,
+  .js .reveal:not(.is-in) .cats__axes line,
+  .js .reveal:not(.is-in) .cats__fill,
+  .js .reveal:not(.is-in) .cats__rule,
+  .js .reveal:not(.is-in) .cats__pip { opacity: 1; transform: none; }
 }
 
 .stage__panel > .biz-grid {

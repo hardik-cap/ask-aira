@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <script>document.documentElement.classList.add('js')</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Other Retail | aiRA</title>
@@ -41,6 +42,60 @@
   <script src="/js/eyebrow-scramble.js" defer></script>
   <script src="/js/qbar.js" defer></script>
   <script src="/js/cproof-count.js" defer></script>
+  <!-- Breadcrumb + WebPage (26 Nov, technical audit, High: "Eighteen pages have no structured data at all"). Mirrors the visible "Retail / ..." breadcrumb, with Home in front. Name and description are this page's own title and meta description: keep them in step. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://askaira.ai/solutions/retail/other-retail#webpage",
+        "url": "https://askaira.ai/solutions/retail/other-retail",
+        "name": "aiRA for other retail",
+        "description": "Consumer electronics, marketplaces, D2C and specialty formats. Different catalogues, the same questions about customers. aiRA answers them, then builds the move and waits for approval.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://askaira.ai/#website"
+        },
+        "about": {
+          "@id": "https://askaira.ai/#app",
+          "name": "aiRA"
+        },
+        "audience": {
+          "@type": "BusinessAudience",
+          "audienceType": "Other retailers"
+        },
+        "breadcrumb": {
+          "@id": "https://askaira.ai/solutions/retail/other-retail#breadcrumb"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://askaira.ai/solutions/retail/other-retail#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://askaira.ai/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Retail",
+            "item": "https://askaira.ai/solutions/retail"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Other Retail",
+            "item": "https://askaira.ai/solutions/retail/other-retail"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body class="page-solutions page-category">
 

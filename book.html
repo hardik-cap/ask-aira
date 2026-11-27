@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <script>document.documentElement.classList.add('js')</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Book a working session | aiRA</title>
@@ -40,6 +41,32 @@
   <script src="/js/work-email.js" defer></script>
   <script src="/js/book-form.js" defer></script>
   <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <!-- Breadcrumb for search results (26 Nov, technical audit, High: "Eighteen pages have no structured data at all"). Mirrors the page's place on the site; the name is the page's own title or visible breadcrumb. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://askaira.ai/book#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://askaira.ai/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Book a working session",
+            "item": "https://askaira.ai/book"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body class="page-book">
 

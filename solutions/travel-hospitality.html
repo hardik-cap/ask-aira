@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <script>document.documentElement.classList.add('js')</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Travel &amp; Hospitality | aiRA</title>
@@ -39,6 +40,54 @@
   <script src="/js/reveal.js" defer></script>
   <script src="/js/eyebrow-scramble.js" defer></script>
   <script src="/js/askstory.js" defer></script>
+  <!-- Breadcrumb + WebPage (26 Nov, technical audit, High: "Eighteen pages have no structured data at all"). Says machine-readably that this page is about aiRA (#app, the homepage product block) for this industry. Name and description are this page's own title and meta description: keep them in step. There is no /solutions hub page, so the trail is Home > industry. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://askaira.ai/solutions/travel-hospitality#webpage",
+        "url": "https://askaira.ai/solutions/travel-hospitality",
+        "name": "aiRA for Travel & Hospitality",
+        "description": "Two bookings a year, high tickets, long silences. aiRA reads booking and loyalty data together and builds the play for the window when it matters.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://askaira.ai/#website"
+        },
+        "about": {
+          "@id": "https://askaira.ai/#app",
+          "name": "aiRA"
+        },
+        "audience": {
+          "@type": "BusinessAudience",
+          "audienceType": "Travel and hospitality brands"
+        },
+        "breadcrumb": {
+          "@id": "https://askaira.ai/solutions/travel-hospitality#breadcrumb"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://askaira.ai/solutions/travel-hospitality#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://askaira.ai/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Travel & Hospitality",
+            "item": "https://askaira.ai/solutions/travel-hospitality"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body class="page-solutions page-industry">
 

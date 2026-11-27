@@ -146,17 +146,17 @@
 .thread__step:nth-child(3) { transition-delay: 0.85s; }
 .thread__step:nth-child(4) { transition-delay: 1.2s; }
 
-.reveal:not(.is-in) .thread::before { transform: scaleY(0); }
-.reveal:not(.is-in) .thread__step { opacity: 0; transform: translateY(8px); }
-.reveal:not(.is-in) .thread__step::before { transform: scale(0) rotate(-90deg); }
+.js .reveal:not(.is-in) .thread::before { transform: scaleY(0); }
+.js .reveal:not(.is-in) .thread__step { opacity: 0; transform: translateY(8px); }
+.js .reveal:not(.is-in) .thread__step::before { transform: scale(0) rotate(-90deg); }
 
 @media (prefers-reduced-motion: reduce) {
   .thread::before,
   .thread__step,
   .thread__step::before { transition: none; }
-  .reveal:not(.is-in) .thread::before { transform: none; }
-  .reveal:not(.is-in) .thread__step { opacity: 1; transform: none; }
-  .reveal:not(.is-in) .thread__step::before { transform: none; }
+  .js .reveal:not(.is-in) .thread::before { transform: none; }
+  .js .reveal:not(.is-in) .thread__step { opacity: 1; transform: none; }
+  .js .reveal:not(.is-in) .thread__step::before { transform: none; }
 }
 
 /* ---- Annotation mark ----------------------------------------------------
@@ -963,21 +963,31 @@ button.chip:hover, a.chip:hover { border-color: var(--brand-line); color: var(--
 }
 
 /* ---- Reveal on scroll -------------------------------------------------
-   Implemented for real in js/reveal.js. If JS fails or is disabled the
-   .no-js / no-observer path adds .is-in immediately, so content is never
-   trapped invisible.
+   Implemented for real in js/reveal.js, which adds .is-in on scroll (or at
+   once with no IntersectionObserver or reduced motion).
+
+   THE HIDDEN STATE IS SCOPED TO html.js (27 Nov, technical audit: "The page
+   body is blank when JavaScript is blocked"). The old comment here promised
+   a no-JS path, but with scripts off nothing ever added .is-in, so every
+   .reveal section, most of the body, sat at opacity 0 for crawlers and
+   readers without JS. The class comes from a one-line inline script that
+   is the first thing in every page's <head>, so it is set before first
+   paint (no flash) and is missing exactly when scripts do not run. Any
+   `.reveal:not(.is-in) ...` rule elsewhere carries the same .js prefix.
+   A NEW PAGE NEEDS THAT LINE in its <head>; without it, reveals simply show
+   without animating.
    ---------------------------------------------------------------------- */
 
-.reveal {
+.reveal { transition: opacity 0.5s var(--ease), transform 0.5s var(--ease); }
+.js .reveal {
   opacity: 0;
   transform: translateY(12px);
-  transition: opacity 0.5s var(--ease), transform 0.5s var(--ease);
 }
 .reveal.is-in { opacity: 1; transform: none; }
 .reveal-stagger > * { transition-delay: calc(var(--i, 0) * 60ms); }
 
 @media (prefers-reduced-motion: reduce) {
-  .reveal { opacity: 1; transform: none; transition: none; }
+  .reveal, .js .reveal { opacity: 1; transform: none; transition: none; }
 }
 
 /* ---- Video lightbox -------------------------------------------------------

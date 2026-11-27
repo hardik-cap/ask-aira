@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <script>document.documentElement.classList.add('js')</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Grocery &amp; Supermarket | aiRA</title>
@@ -40,6 +41,60 @@
   <script src="/js/reveal.js" defer></script>
   <script src="/js/eyebrow-scramble.js" defer></script>
   <script src="/js/qbar.js" defer></script>
+  <!-- Breadcrumb + WebPage (26 Nov, technical audit, High: "Eighteen pages have no structured data at all"). Mirrors the visible "Retail / ..." breadcrumb, with Home in front. Name and description are this page's own title and meta description: keep them in step. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://askaira.ai/solutions/retail/grocery-supermarket#webpage",
+        "url": "https://askaira.ai/solutions/retail/grocery-supermarket",
+        "name": "aiRA for Grocery & Supermarket retail",
+        "description": "Weekly baskets, thin margins and a lapse you can see in days. aiRA answers what grocery marketing, CRM, data, eCommerce and growth teams ask, then builds the move and waits for approval.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://askaira.ai/#website"
+        },
+        "about": {
+          "@id": "https://askaira.ai/#app",
+          "name": "aiRA"
+        },
+        "audience": {
+          "@type": "BusinessAudience",
+          "audienceType": "Grocery & Supermarket retailers"
+        },
+        "breadcrumb": {
+          "@id": "https://askaira.ai/solutions/retail/grocery-supermarket#breadcrumb"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://askaira.ai/solutions/retail/grocery-supermarket#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://askaira.ai/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Retail",
+            "item": "https://askaira.ai/solutions/retail"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Grocery & Supermarket",
+            "item": "https://askaira.ai/solutions/retail/grocery-supermarket"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body class="page-solutions page-category">
 
