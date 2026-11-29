@@ -29,7 +29,6 @@
           <a class="footer__logo" href="/" aria-label="aiRA by Capillary, home">
             <img src="/assets/brand/aira-lockup-reverse.png" alt="aiRA by Capillary" width="223" height="78">
           </a>
-          <p class="footer__line">On-demand insights and analytics agent.</p>
           <!-- ABOUT aiRA, IN PLAIN TEXT (26 Nov, technical audit, High: "A
                model reading the page without JavaScript cannot answer basic
                company questions"). Assistants that read the raw HTML could
@@ -37,17 +36,23 @@
                it costs or how to reach the team. This answers those on every
                page, using only facts the site already states: 393 brands /
                46 countries (/about), the customer names (the homepage wall,
-               every one cleared as an aiRA user on 28 Sep), the pricing model
-               (homepage Pricing section).
-               WAITING ON THE CLIENT, not guessed: headquarters city, a public
-               contact email and the year aiRA launched. When confirmed, add
-               them to this sentence AND to the #org entity below (address,
-               email in contactPoint, foundingDate). -->
+               every one cleared as an aiRA user on 28 Sep). The pricing line
+               came out 29 Nov (user).
+               HEADQUARTERS AND YEAR SINCE 29 Nov (user): Capillary's own HQ,
+               Bengaluru, stands in for aiRA's (aiRA is a Capillary product),
+               and 2026 as aiRA's year; both are also on #org / #capillary
+               below (foundingDate, address). STILL WAITING: a public contact
+               email (Hardik), for this line and contactPoint. -->
+          <!-- ONE LINE SINCE 29 Nov (user: merge the tagline into the About
+               text, keep the size): the hero's claim and the audit's facts
+               in one paragraph at the footer's own 14px. The 393/46 figures
+               stay out (no numbers in the footer, user 22 Oct; they live in
+               #org below and on /about), and the Company column's Contact
+               link answers "how to reach the team". -->
           <p class="footer__line footer__about">
-            aiRA by Capillary is built by Capillary Technologies, the company
-            that runs loyalty for 393 brands in 46 countries. Used by NASCAR,
-            Shell, Hertz, ASICS and IndiGo. Usage-based pricing with unlimited
-            users. To reach the team, <a href="/book">book a working session</a>.
+            aiRA by Capillary is an on-demand insights and analytics agent,
+            launched in 2026 by Capillary Technologies, headquartered in
+            Bengaluru, India. Used by NASCAR, Shell, Hertz, ASICS and IndiGo.
           </p>
           <ul class="footer__social">
             <li>
@@ -242,6 +247,7 @@
           "height": 512
         },
         "description": "aiRA is the on-demand insights and analytics agent for customer data, built by Capillary Technologies.",
+        "foundingDate": "2026",
         "parentOrganization": { "@id": "https://askaira.ai/#capillary" },
         "sameAs": [
           "https://www.linkedin.com/showcase/ask-aira/",
@@ -260,6 +266,12 @@
         "@id": "https://askaira.ai/#capillary",
         "name": "Capillary Technologies",
         "url": "https://www.capillarytech.com/",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Bengaluru",
+          "addressRegion": "Karnataka",
+          "addressCountry": "IN"
+        },
         "subOrganization": { "@id": "https://askaira.ai/#org" }
       },
       {

@@ -1497,15 +1497,6 @@ body:not(.page-events):not(.page-event):has(#navbar-placeholder:empty) { padding
   color: var(--ink-3);
   max-width: 22rem;
 }
-/* The plain-text About paragraph (26 Nov, audit): same voice as the line
-   above, its link underlined so it reads as a link without a new colour. */
-.footer__about a {
-  color: inherit;
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
-.footer__about a:hover { color: var(--ft-ink); }
-
 .footer__logo { display: inline-flex; }
 .footer__logo img { height: 26px; width: auto; }
 /* The aiRA by Capillary lockup, always the reverse file (the footer is
