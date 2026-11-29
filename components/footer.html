@@ -30,6 +30,25 @@
             <img src="/assets/brand/aira-lockup-reverse.png" alt="aiRA by Capillary" width="223" height="78">
           </a>
           <p class="footer__line">On-demand insights and analytics agent.</p>
+          <!-- ABOUT aiRA, IN PLAIN TEXT (26 Nov, technical audit, High: "A
+               model reading the page without JavaScript cannot answer basic
+               company questions"). Assistants that read the raw HTML could
+               say what aiRA is but not who is behind it, who uses it, what
+               it costs or how to reach the team. This answers those on every
+               page, using only facts the site already states: 393 brands /
+               46 countries (/about), the customer names (the homepage wall,
+               every one cleared as an aiRA user on 28 Sep), the pricing model
+               (homepage Pricing section).
+               WAITING ON THE CLIENT, not guessed: headquarters city, a public
+               contact email and the year aiRA launched. When confirmed, add
+               them to this sentence AND to the #org entity below (address,
+               email in contactPoint, foundingDate). -->
+          <p class="footer__line footer__about">
+            aiRA by Capillary is built by Capillary Technologies, the company
+            that runs loyalty for 393 brands in 46 countries. Used by NASCAR,
+            Shell, Hertz, ASICS and IndiGo. Usage-based pricing with unlimited
+            users. To reach the team, <a href="/book">book a working session</a>.
+          </p>
           <ul class="footer__social">
             <li>
               <a href="https://www.linkedin.com/showcase/ask-aira/" rel="noopener"
@@ -190,4 +209,69 @@
 
     </div>
   </div>
+  <!-- THE SITE'S ENTITIES (26 Nov, technical audit, High: "No Organization
+       or WebSite entity exists on the site"). Declared ONCE here, because the
+       footer is on every page and is now in the served HTML (written in at
+       the edge by functions/_middleware.js), and every other JSON-LD block
+       points at these by @id instead of redeclaring a name.
+       TWO organisations, both real, so each page can name the accurate one:
+         #org        aiRA by Capillary, the brand this site is about (the
+                     name on the lockup, the nav label and the copyright line)
+         #capillary  Capillary Technologies, the parent company; the
+                     publisher of the software and the host of Captivate
+       logo is a 512px PNG render of aira-mark.svg: Google needs a raster
+       logo of at least 112x112 and the lockup PNGs are only 78px tall.
+       NO EMAIL YET: contactPoint carries the booking page until Capillary
+       confirms a public alias; add "email" there when it does.
+       alternateName stays to real names; misspellings people search
+       ("acaira") do not belong in it. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://askaira.ai/#org",
+        "name": "aiRA by Capillary",
+        "alternateName": ["aiRA", "Ask aiRA"],
+        "url": "https://askaira.ai/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://askaira.ai/assets/brand/aira-mark-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "description": "aiRA is the on-demand insights and analytics agent for customer data, built by Capillary Technologies.",
+        "parentOrganization": { "@id": "https://askaira.ai/#capillary" },
+        "sameAs": [
+          "https://www.linkedin.com/showcase/ask-aira/",
+          "https://www.youtube.com/@Capillary_aira",
+          "https://www.capillarytech.com/aira"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "url": "https://askaira.ai/book",
+          "availableLanguage": "en"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://askaira.ai/#capillary",
+        "name": "Capillary Technologies",
+        "url": "https://www.capillarytech.com/",
+        "subOrganization": { "@id": "https://askaira.ai/#org" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://askaira.ai/#website",
+        "url": "https://askaira.ai/",
+        "name": "aiRA",
+        "alternateName": "aiRA by Capillary",
+        "publisher": { "@id": "https://askaira.ai/#org" },
+        "inLanguage": "en"
+      }
+    ]
+  }
+  </script>
 </footer>

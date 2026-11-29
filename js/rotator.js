@@ -30,20 +30,48 @@
 
   var STAGGER = 26;   /* ms between characters */
   var OUT = 220;      /* char roll-out duration, matches home.css */
+  var IN = 300;       /* char roll-in duration, matches home.css */
   var HOLD = 3200;    /* time each team stays put */
   var index = 0;
 
   var NS = 'http://www.w3.org/2000/svg';
 
+  /* THE WORD RESTS AS PLAIN TEXT (29 Nov, technical audit, Low: "The
+     rotating word in the H1 is split into single letters"). Per-letter
+     spans exist only while the word is rolling out or in; once the last
+     letter lands it collapses back to one text node. Left split, the
+     rendered H1 read "G r o w t h t e a m s" to extractors that take
+     innerText (Googlebot's rendered DOM included). The no-break space is
+     kept so the measured width does not change when it collapses. */
+  function nb(text) { return text.replace(/ /g, '\u00a0'); }
+
+  var settle = null;
   function setChars(text, entering) {
+    clearTimeout(settle);
+    word.textContent = '';
+    if (!entering) { word.textContent = nb(text); return; }
+    for (var k = 0; k < text.length; k++) {
+      var s = document.createElement('span');
+      s.className = 'hero__char hero__char--in';
+      /* The chars are inline-block, which collapses a bare space to zero
+         width; the phrase's space must be a no-break space to hold. */
+      s.textContent = text[k] === ' ' ? '\u00a0' : text[k];
+      s.style.animationDelay = (60 + k * STAGGER) + 'ms';
+      word.appendChild(s);
+    }
+    /* IN matches .hero__char--in's 0.3s in home.css. */
+    settle = setTimeout(function () { word.textContent = nb(text); },
+      60 + (text.length - 1) * STAGGER + IN + 40);
+  }
+
+  /* Split the resting word back into letters so they can roll out. */
+  function splitForExit() {
+    var text = word.textContent;
     word.textContent = '';
     for (var k = 0; k < text.length; k++) {
       var s = document.createElement('span');
-      s.className = 'hero__char' + (entering ? ' hero__char--in' : '');
-      /* The chars are inline-block, which collapses a bare space to zero
-         width; the phrase's space must be a no-break space to hold. */
-      s.textContent = text[k] === ' ' ? ' ' : text[k];
-      if (entering) s.style.animationDelay = (60 + k * STAGGER) + 'ms';
+      s.className = 'hero__char';
+      s.textContent = text[k];
       word.appendChild(s);
     }
   }
@@ -79,6 +107,8 @@
     index = (index + 1) % TEAMS.length;
     var next = TEAMS[index];
 
+    clearTimeout(settle);
+    if (!word.children.length) splitForExit();
     var chars = word.children;
     for (var k = 0; k < chars.length; k++) {
       chars[k].style.animationDelay = (k * STAGGER) + 'ms';

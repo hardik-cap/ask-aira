@@ -12,13 +12,20 @@
     Add it the day a build step can stamp it from git.
 
   THE LIST IS THE PAGES' OWN CANONICALS, read out of each file rather than
-  written twice, so the two cannot disagree. The homepage is the one entry
-  without a canonical tag to read; give index.html one and this stops being a
-  special case.
+  written twice, so the two cannot disagree. The homepage was the one entry
+  without a canonical tag until 27 Nov; it now has one (https://askaira.ai/),
+  so every entry is read from its page.
 
-  WHAT IS DELIBERATELY ABSENT: /404, /style-guide, /index-v2 and /index-v3,
-  all of which carry a noindex meta. /pricing was absent too while it was
-  parked and CAME BACK on 3 Oct with the page; it is entry 20.
+  WHAT IS DELIBERATELY ABSENT: /404, which carries a noindex meta.
+  (/style-guide, /index-v2 and /index-v3 were deleted on 29 Nov.)
+  /pricing is absent too: it came back on
+  3 Oct but was PARKED AGAIN on 22 Oct and returns 404, so listing it would
+  hand Search Console a 404 (re-checked 27 Nov, before first submission).
+  /book/thanks is noindex and absent as well.
+
+  SUBMITTED TO: Google Search Console and Bing Webmaster Tools (the URL in
+  robots.txt is how every other crawler finds it). After a deploy that adds or
+  changes pages, ping IndexNow (see the key file at the site root).
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>

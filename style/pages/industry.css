@@ -156,7 +156,11 @@
   font-weight: 500;
   color: var(--ink);
 }
-.hero-float__k svg { width: 20px; height: 20px; flex: none; color: var(--brand); }
+.hero-float__k svg { width: 20px; height: 20px; flex: none; color: var(--ink-3); }
+/* The proposed move is the one thing in focus (29 Nov, docs/ILLUSTRATION.md
+   3 and 10), so only its glyph takes the brand; the audience card is
+   context and stays neutral. */
+.hero-float--move .hero-float__k svg { color: var(--brand); }
 .hero-float__t {
   margin: 6px 0 0;
   font-size: var(--t-caption);
@@ -182,9 +186,11 @@
   place-items: center;
   height: 40px;
   margin: 10px 0 0;
-  border: 1px dashed var(--border-strong);
+  /* Pending is shown on the EDGE, never as a fill (rule 10): a dashed
+     brand-line slot on the card's own white. It had a grey ground. */
+  border: 1px dashed var(--brand-line);
   border-radius: var(--r-sm);
-  background: var(--surface-2);
+  background: transparent;
 }
 .hero-float__sign span {
   padding: 0 var(--sp-3) 2px;
@@ -295,8 +301,9 @@
 /* Frigade-style walkthrough (19 Sep, rebuilt the same evening to the
    frigade.com reference). ONE BOARD split 36/64: a left rail of three
    numbered steps driving the stage beside it. The steps divide on hairlines
-   with no gap, and the open one takes a wash tint plus a brand rule down its
-   left edge which doubles as the timer js/askstory.js advances on. The band
+   with no gap, and the open one is marked by a brand rule ALONG ITS TOP
+   that doubles as the timer js/askstory.js advances on (29 Nov: it was a
+   left-edge bar plus a wash tint, both on the no-AI-slop list). The band
    still runs rail to rail, and every line in it is --frame-line: the page's
    own rail colour, so the board matches the frame around it. It was Slate/300
    until 19 Sep, which read a shade heavier and bluer than every other border
@@ -353,25 +360,27 @@
    Slate/50. The open step was pure white until 19 Sep and read too hot next
    to a ground this light, so it came down one step on the ramp, which also
    leaves hover somewhere to sit between the two. */
-.askstory__step.is-active { background: var(--slate-50); }
+/* NO FILL FOR STATE since 29 Nov (state is colour, never a fill): the open
+   step is marked by its full-ink title and the timer rule along its top;
+   hover darkens the title only. The Slate/50 open fill and the hover wash
+   are in git. */
 @media (hover: hover) {
-  .askstory__step:not(.is-active):hover {
-    background: color-mix(in srgb, var(--surface) 25%, transparent);
-  }
+  .askstory__step:not(.is-active):hover .askstory__t { color: var(--ink); }
 }
 /* Inset, so the ring does not sit on the board's hairlines. */
 .askstory__step:focus-visible { outline: 2px solid var(--brand); outline-offset: -3px; }
 
-/* The timer: a 3px rule down the open step's left edge, filling top to
-   bottom while that step holds the stage. The closed steps carry no track,
-   so the bar reads as the marker for the open one rather than as a gauge
-   sitting under all three. */
+/* The timer: a 2px rule ALONG THE OPEN STEP'S TOP, filling left to right
+   while that step holds the stage (29 Nov; the same top-rule grammar the
+   /product rollout tabs and the FAQ bar use). It was a 3px bar down the
+   left edge. It sits over the step's own hairline. The closed steps carry
+   no track, so it reads as the open step's marker, not a gauge. */
 .askstory__bar {
   position: absolute;
   left: 0;
-  top: 0;
-  bottom: 0;
-  width: 3px;
+  right: 0;
+  top: -1px;
+  height: 2px;
   overflow: hidden;
 }
 .askstory__bar::after {
@@ -379,16 +388,16 @@
   position: absolute;
   inset: 0;
   background: var(--brand);
-  transform: scaleY(0);
-  transform-origin: top;
+  transform: scaleX(0);
+  transform-origin: left;
 }
 /* With the script off nothing animates, so the open step still needs its
    marker: the bar rests full height. Once .is-live lands the script owns the
    bar, and it parks at zero until .is-running says the clock is actually
    going. The keyframe names its own start so the fill always runs 0 -> 1
    whatever the resting value underneath it is. */
-.askstory__step.is-active .askstory__bar::after { transform: scaleY(1); }
-.is-live .askstory__step.is-active .askstory__bar::after { transform: scaleY(0); }
+.askstory__step.is-active .askstory__bar::after { transform: scaleX(1); }
+.is-live .askstory__step.is-active .askstory__bar::after { transform: scaleX(0); }
 /* .is-running is set in the same frame as the setTimeout, so the line and
    the advance are one clock rather than two that drift apart. */
 .askstory.is-running .askstory__step.is-active .askstory__bar::after {
@@ -398,21 +407,22 @@
   animation-play-state: paused;
 }
 @keyframes askstory-fill {
-  from { transform: scaleY(0); }
-  to   { transform: scaleY(1); }
+  from { transform: scaleX(0); }
+  to   { transform: scaleX(1); }
 }
 
-/* The step's own eyebrow. Geist Mono at 10px, set directly by the user on
+/* The step's own eyebrow. NOW THE DISPLAY FACE'S CAPS MICRO-LABEL AT 12px
+   (29 Nov: Geist Mono is for section eyebrows only). History: Geist Mono at 10px, set directly by the user on
    19 Sep and knowingly against two standing rules: the 12px floor, which has
    no other exception anywhere on the site, and mono's confinement to section
    eyebrows and drawn illustrations. Both rules still hold everywhere else.
    The size is literal rather than a token because no 10px token exists and
    adding one would invite the floor to be broken again. */
 .askstory__n {
-  font-family: var(--font-mono);
-  font-size: 10px;
-  font-weight: 500;
-  letter-spacing: var(--tr-mono);
+  font-family: var(--font-display);
+  font-size: var(--t-mono);
+  font-weight: 600;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   line-height: 1;
   color: var(--ink-3);

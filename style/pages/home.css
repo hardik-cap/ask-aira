@@ -480,10 +480,9 @@
 .hero__asks-label {
   text-align: center;
   margin-bottom: var(--sp-4);
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: var(--t-mono);
   font-weight: 500;
-  letter-spacing: var(--tr-mono);
   line-height: 1;
   color: var(--brand);
 }
@@ -768,15 +767,15 @@
    grid and mech points h4s and the two feature-column h3s. The heading
    flexes only when it holds one, so V2/V3's icon-above markup keeps its
    stacked shape from the base rules. */
-.feat__mini h4:has(> .feat__icon),
-.price__tile h4:has(> .feat__icon),
+.feat__mini :is(h3, h4):has(> .feat__icon),
+.price__tile :is(h3, h4):has(> .feat__icon),
 .feat__title:has(> .feat__icon) {
   display: flex;
   align-items: center;
   gap: var(--sp-3);
 }
-.feat__mini h4 > .feat__icon,
-.price__tile h4 > .feat__icon,
+.feat__mini :is(h3, h4) > .feat__icon,
+.price__tile :is(h3, h4) > .feat__icon,
 .feat__title > .feat__icon {
   display: inline-flex;
   margin-bottom: 0;
@@ -791,13 +790,17 @@
 .section--inv .feat__icon { color: var(--primary-200); }
 
 .feat__title,
-.feat__mini h4 {
+.feat__mini :is(h3, h4) {
   font-size: var(--t-title-sm);
   font-weight: 600;
   letter-spacing: var(--tr-title);
   color: var(--ink);
   margin-bottom: var(--sp-2);
 }
+/* h4 to h3 (29 Nov, technical audit: heading levels skipped h2 to h4). The
+   h3 base rule sets line-height 1.22; these titles always inherited the
+   body line height as h4s, so they keep it. */
+.feat__mini :is(h3, h4) { line-height: inherit; }
 .feat__body {
   font-size: var(--t-body-sm);
   line-height: 1.65;
@@ -1234,10 +1237,10 @@
 
 .feat__stat-label {
   margin-top: var(--sp-2);
-  font-family: var(--font-mono);
+  font-family: var(--font-display);
   font-size: var(--t-mono);
-  font-weight: 500;
-  letter-spacing: var(--tr-mono);
+  font-weight: 600;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--ink-faint);
 }
@@ -1270,10 +1273,10 @@
   background: var(--surface-2);
   border: 1px solid var(--border);
   border-radius: var(--r-md) var(--r-md) 0 0;
-  font-family: var(--font-mono);
+  font-family: var(--font-display);
   font-size: var(--t-mono);
-  font-weight: 500;
-  letter-spacing: var(--tr-mono);
+  font-weight: 600;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--ink-3);
 }
@@ -1724,11 +1727,12 @@
 }
 /* Same anatomy as the questions grid and the mech points: 20px duotone
    icon, 16px/600 title, muted body. */
-.price__tile h4,
-.sec__tile h4 {
+.price__tile :is(h3, h4),
+.sec__tile :is(h3, h4) {
   font-family: var(--font-display);
   font-size: var(--t-title-sm);
   font-weight: 600;
+  line-height: inherit;
   letter-spacing: var(--tr-title);
   color: var(--ink-inv);
   margin-bottom: var(--sp-2);
@@ -2533,7 +2537,7 @@
 .cats__orbits circle:nth-of-type(3) { transition-delay: 0.27s; }
 .cats__orbits circle:nth-of-type(4) { transition-delay: 0.38s; }
 .cats__orbits circle:nth-of-type(5) { transition-delay: 0.49s; }
-.reveal:not(.is-in) .cats__orbits circle { opacity: 0; transform: scale(0.5); }
+.js .reveal:not(.is-in) .cats__orbits circle { opacity: 0; transform: scale(0.5); }
 
 /* The axes join the "then lines" beat: they grow out of the centre alongside
    the rule's own left-to-right draw. All three pass through the viewBox
@@ -2543,7 +2547,7 @@
   transform-origin: 50% 50%;
   transition: transform 0.7s var(--ease) 0.6s, opacity 0.5s var(--ease) 0.6s;
 }
-.reveal:not(.is-in) .cats__axes line { opacity: 0; transform: scale(0); }
+.js .reveal:not(.is-in) .cats__axes line { opacity: 0; transform: scale(0); }
 
 /* The tinted zones breathe in first, as the ground the rings draw over. */
 .cats__fill {
@@ -2551,13 +2555,13 @@
   transform-origin: center;
   transition: opacity 0.9s var(--ease) 0.15s, transform 0.9s var(--ease);
 }
-.reveal:not(.is-in) .cats__fill { opacity: 0; }
+.js .reveal:not(.is-in) .cats__fill { opacity: 0; }
 
 .cats__rule {
   transform-origin: left center;
   transition: transform 0.7s var(--ease) 0.6s, opacity 0.5s var(--ease) 0.3s;
 }
-.reveal:not(.is-in) .cats__rule { transform: scaleX(0); }
+.js .reveal:not(.is-in) .cats__rule { transform: scaleX(0); }
 
 /* The pips travel from the drawing's centre out to their seats, so each
    rest-state transform below is its seat-to-centre offset in viewBox units
@@ -2578,12 +2582,12 @@
 .cats__pip:nth-of-type(3) { transition-delay: 1.24s; }
 .cats__pip:nth-of-type(4) { transition-delay: 1.36s; }
 .cats__pip:nth-of-type(5) { transition-delay: 1.48s; }
-.reveal:not(.is-in) .cats__pip { opacity: 0; }
-.reveal:not(.is-in) .cats__pip:nth-of-type(1) { transform: scale(0); }
-.reveal:not(.is-in) .cats__pip:nth-of-type(2) { transform: translate(257px, 0) scale(0.3); }
-.reveal:not(.is-in) .cats__pip:nth-of-type(3) { transform: translate(-257px, 0) scale(0.3); }
-.reveal:not(.is-in) .cats__pip:nth-of-type(4) { transform: translate(-72px, -72px) scale(0.3); }
-.reveal:not(.is-in) .cats__pip:nth-of-type(5) { transform: translate(-251px, 251px) scale(0.3); }
+.js .reveal:not(.is-in) .cats__pip { opacity: 0; }
+.js .reveal:not(.is-in) .cats__pip:nth-of-type(1) { transform: scale(0); }
+.js .reveal:not(.is-in) .cats__pip:nth-of-type(2) { transform: translate(257px, 0) scale(0.3); }
+.js .reveal:not(.is-in) .cats__pip:nth-of-type(3) { transform: translate(-257px, 0) scale(0.3); }
+.js .reveal:not(.is-in) .cats__pip:nth-of-type(4) { transform: translate(-72px, -72px) scale(0.3); }
+.js .reveal:not(.is-in) .cats__pip:nth-of-type(5) { transform: translate(-251px, 251px) scale(0.3); }
 
 /* ---- travellers (19 Sep) ---------------------------------------------------
    One dot per axis, drifting slowly through the centre and fading at the
@@ -2712,11 +2716,11 @@
   .cats__fill,
   .cats__rule,
   .cats__pip { transition: none; }
-  .reveal:not(.is-in) .cats__orbits circle,
-  .reveal:not(.is-in) .cats__axes line,
-  .reveal:not(.is-in) .cats__fill,
-  .reveal:not(.is-in) .cats__rule,
-  .reveal:not(.is-in) .cats__pip { opacity: 1; transform: none; }
+  .js .reveal:not(.is-in) .cats__orbits circle,
+  .js .reveal:not(.is-in) .cats__axes line,
+  .js .reveal:not(.is-in) .cats__fill,
+  .js .reveal:not(.is-in) .cats__rule,
+  .js .reveal:not(.is-in) .cats__pip { opacity: 1; transform: none; }
 }
 
 .stage__panel > .biz-grid {

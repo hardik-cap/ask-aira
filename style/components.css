@@ -146,17 +146,17 @@
 .thread__step:nth-child(3) { transition-delay: 0.85s; }
 .thread__step:nth-child(4) { transition-delay: 1.2s; }
 
-.reveal:not(.is-in) .thread::before { transform: scaleY(0); }
-.reveal:not(.is-in) .thread__step { opacity: 0; transform: translateY(8px); }
-.reveal:not(.is-in) .thread__step::before { transform: scale(0) rotate(-90deg); }
+.js .reveal:not(.is-in) .thread::before { transform: scaleY(0); }
+.js .reveal:not(.is-in) .thread__step { opacity: 0; transform: translateY(8px); }
+.js .reveal:not(.is-in) .thread__step::before { transform: scale(0) rotate(-90deg); }
 
 @media (prefers-reduced-motion: reduce) {
   .thread::before,
   .thread__step,
   .thread__step::before { transition: none; }
-  .reveal:not(.is-in) .thread::before { transform: none; }
-  .reveal:not(.is-in) .thread__step { opacity: 1; transform: none; }
-  .reveal:not(.is-in) .thread__step::before { transform: none; }
+  .js .reveal:not(.is-in) .thread::before { transform: none; }
+  .js .reveal:not(.is-in) .thread__step { opacity: 1; transform: none; }
+  .js .reveal:not(.is-in) .thread__step::before { transform: none; }
 }
 
 /* ---- Annotation mark ----------------------------------------------------
@@ -181,10 +181,9 @@
   pointer-events: none;
 }
 .mark__t {
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: var(--t-mono);
   font-weight: 500;
-  letter-spacing: var(--tr-mono);
   line-height: 1.35;
   color: var(--ink-3);
   max-width: 14ch;
@@ -369,10 +368,10 @@ button.chip:hover, a.chip:hover { border-color: var(--brand-line); color: var(--
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-family: var(--font-mono);
+  font-family: var(--font-display);
   font-size: var(--t-mono);
-  font-weight: 500;
-  letter-spacing: 0.075em;
+  font-weight: 600;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   border-radius: var(--r-pill);
   padding: 4px 9px;
@@ -416,20 +415,19 @@ button.chip:hover, a.chip:hover { border-color: var(--brand-line); color: var(--
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: var(--t-mono);
   font-weight: 600;
-  letter-spacing: var(--tr-mono);
   /* no text-transform: the product name is always aiRA, never AIRA */
   color: var(--ink);
 }
 .panel__app .sparkle { width: 11px; height: 11px; color: var(--brand); flex: none; }
 .panel__meta {
   margin-left: auto;
-  font-family: var(--font-mono);
+  font-family: var(--font-display);
   font-size: var(--t-mono);
-  font-weight: 500;
-  letter-spacing: var(--tr-mono);
+  font-weight: 600;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--ink-faint);
 }
@@ -963,21 +961,31 @@ button.chip:hover, a.chip:hover { border-color: var(--brand-line); color: var(--
 }
 
 /* ---- Reveal on scroll -------------------------------------------------
-   Implemented for real in js/reveal.js. If JS fails or is disabled the
-   .no-js / no-observer path adds .is-in immediately, so content is never
-   trapped invisible.
+   Implemented for real in js/reveal.js, which adds .is-in on scroll (or at
+   once with no IntersectionObserver or reduced motion).
+
+   THE HIDDEN STATE IS SCOPED TO html.js (27 Nov, technical audit: "The page
+   body is blank when JavaScript is blocked"). The old comment here promised
+   a no-JS path, but with scripts off nothing ever added .is-in, so every
+   .reveal section, most of the body, sat at opacity 0 for crawlers and
+   readers without JS. The class comes from a one-line inline script that
+   is the first thing in every page's <head>, so it is set before first
+   paint (no flash) and is missing exactly when scripts do not run. Any
+   `.reveal:not(.is-in) ...` rule elsewhere carries the same .js prefix.
+   A NEW PAGE NEEDS THAT LINE in its <head>; without it, reveals simply show
+   without animating.
    ---------------------------------------------------------------------- */
 
-.reveal {
+.reveal { transition: opacity 0.5s var(--ease), transform 0.5s var(--ease); }
+.js .reveal {
   opacity: 0;
   transform: translateY(12px);
-  transition: opacity 0.5s var(--ease), transform 0.5s var(--ease);
 }
 .reveal.is-in { opacity: 1; transform: none; }
 .reveal-stagger > * { transition-delay: calc(var(--i, 0) * 60ms); }
 
 @media (prefers-reduced-motion: reduce) {
-  .reveal { opacity: 1; transform: none; transition: none; }
+  .reveal, .js .reveal { opacity: 1; transform: none; transition: none; }
 }
 
 /* ---- Video lightbox -------------------------------------------------------
@@ -1644,10 +1652,9 @@ a.biz:focus-visible .biz__ic::after {
 .runs__col:last-child { padding-right: 0; }
 
 .runs__n {
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: var(--t-mono);
   font-weight: 500;
-  letter-spacing: var(--tr-mono);
   color: var(--ink-faint);
   margin-bottom: var(--sp-4);
 }
@@ -1902,12 +1909,11 @@ a.biz:focus-visible .biz__ic::after {
 .mech__dest { grid-column: 5; }
 
 .mech__col-label {
-  font-family: var(--font-mono);
-  font-size: var(--t-mono);
+  /* Inter, sentence case since 29 Nov (docs/ILLUSTRATION.md 14: mono only
+     for data or code). It was mono caps. */
+  font-size: var(--t-body-sm);
   font-weight: 500;
-  letter-spacing: var(--tr-mono);
-  text-transform: uppercase;
-  color: var(--ink-inv-3);
+  color: var(--ink-inv-2);
   margin-bottom: var(--sp-4);
 }
 
@@ -1944,9 +1950,9 @@ a.biz:focus-visible .biz__ic::after {
 }
 .mech__wires path {
   fill: none;
-  stroke: rgba(255, 255, 255, 0.22);
-  stroke-width: 1.5;
-  stroke-dasharray: 1 6;
+  /* 1px solid hairlines since 29 Nov (rule 12); they were dotted. */
+  stroke: rgba(255, 255, 255, 0.2);
+  stroke-width: 1;
   stroke-linecap: round;
 }
 
@@ -1956,8 +1962,11 @@ a.biz:focus-visible .biz__ic::after {
    pace, phase, window and colour order per wire. The gradient stroke
    itself rides an inline style; only the geometry is styled here. */
 .mech__wires .mech__beam {
-  stroke-width: 2;
-  stroke-dasharray: none;
+  /* OFF since 29 Nov. Their stop colours (.mech__beamstop-a/b) went in the
+     13 Oct dead-rule sweep, so they had been drawing black on the dark band
+     since then; the rules keep colour off the wires anyway. diagram.js
+     still builds them, harmlessly. */
+  display: none;
 }
 @media (prefers-reduced-motion: reduce) {
   .mech__wires .mech__beam { display: none; }
@@ -1977,23 +1986,17 @@ a.biz:focus-visible .biz__ic::after {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 96px;
-  height: 96px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  box-shadow: 0 0 80px color-mix(in srgb, var(--brand) 28%, transparent);
+  /* THE HUB IS A SMALL BLACK TILE WITH THE MARK IN WHITE since 29 Nov
+     (docs/ILLUSTRATION.md 11). The glowing disc, its dashed halo ring and
+     the orbiting border beam are gone (rule 8: no glow). A hairline edge
+     keeps the black tile visible on the near-black band. */
+  width: 64px;
+  height: 64px;
+  border-radius: var(--r-md);
+  background: var(--black);
+  border: 1px solid rgba(255, 255, 255, 0.16);
 }
-.mech__core-node img { width: 40px; height: 40px; }
-
-/* Dashed halo ring around the node. */
-.mech__core-node::after {
-  content: '';
-  position: absolute;
-  inset: -26px;
-  border-radius: 50%;
-  border: 1px dashed rgba(255, 255, 255, 0.16);
-}
+.mech__core-node img { width: 30px; height: 30px; filter: brightness(0) invert(1); }
 
 /* Hung above the node so the circle stays on the wires' centre line. */
 .mech__core-label {
@@ -2002,12 +2005,9 @@ a.biz:focus-visible .biz__ic::after {
   left: 50%;
   transform: translateX(-50%);
   white-space: nowrap;
-  font-family: var(--font-mono);
-  font-size: var(--t-mono);
+  font-size: var(--t-body-sm);
   font-weight: 500;
-  letter-spacing: var(--tr-mono);
-  text-transform: uppercase;
-  color: var(--ink-inv-3);
+  color: var(--ink-inv-2);
 }
 
 /* Hung under the node: the LP's four intelligence-layer claims, cycling
@@ -2101,6 +2101,7 @@ a.biz:focus-visible .biz__ic::after {
   mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
   mask-composite: exclude;
   animation: mech-orbit 8s linear infinite;
+  display: none;   /* orbiting beam retired 29 Nov with the glow */
 }
 @keyframes mech-orbit {
   to { --mech-orbit: 360deg; }
@@ -2135,7 +2136,7 @@ a.biz:focus-visible .biz__ic::after {
   border-top: 0;
   padding-top: 0;
 }
-.mech__points.feat__mini h4 { color: var(--ink-inv); }
+.mech__points.feat__mini :is(h3, h4) { color: var(--ink-inv); }
 .mech__points.feat__mini p { color: var(--ink-inv-3); }
 
 @media (max-width: 991px) {
@@ -2285,12 +2286,21 @@ a.biz:focus-visible .biz__ic::after {
 .compare__cell--feat  { grid-column: 1; }
 .compare__cell--aira  { grid-column: 2; }
 .compare__cell--other { grid-column: 3; }
-.compare__board > .compare__cell:nth-child(-n+3)               { grid-row: 1; }
-.compare__board > .compare__cell:nth-child(n+4):nth-child(-n+6)  { grid-row: 2; }
-.compare__board > .compare__cell:nth-child(n+7):nth-child(-n+9)  { grid-row: 3; }
-.compare__board > .compare__cell:nth-child(n+10):nth-child(-n+12) { grid-row: 4; }
-.compare__board > .compare__cell:nth-child(n+13):nth-child(-n+15) { grid-row: 5; }
-.compare__board > .compare__cell:nth-child(n+16):nth-child(-n+18) { grid-row: 6; }
+/* ROW WRAPPERS (29 Nov, technical audit, Low: "The comparison board uses
+   ARIA table roles incorrectly"). index.html groups each three cells in a
+   role="row" element so the table's accessibility tree is well formed (it
+   was 23 W3C errors and Lighthouse's Agentic Browsing fail). The wrapper is
+   display: contents, so the cells stay items of the board's grid and the
+   layout is unchanged; these rules pin rows by the wrapper's position.
+   (The old flat nth-child pins went with index-v2 and index-v3, the only
+   pages still carrying unwrapped cells, deleted 29 Nov.) */
+.compare__row { display: contents; }
+.compare__board > .compare__row:nth-child(1) > .compare__cell { grid-row: 1; }
+.compare__board > .compare__row:nth-child(2) > .compare__cell { grid-row: 2; }
+.compare__board > .compare__row:nth-child(3) > .compare__cell { grid-row: 3; }
+.compare__board > .compare__row:nth-child(4) > .compare__cell { grid-row: 4; }
+.compare__board > .compare__row:nth-child(5) > .compare__cell { grid-row: 5; }
+.compare__board > .compare__row:nth-child(6) > .compare__cell { grid-row: 6; }
 
 .compare__cell--feat {
   gap: var(--sp-3);
@@ -2356,7 +2366,7 @@ a.biz:focus-visible .biz__ic::after {
 }
 
 /* Last row: the board's edge, not a divider. */
-.compare__board > .compare__cell:nth-last-child(-n+4):not(.compare__brandbg) {
+.compare__board > .compare__row:nth-last-child(2) > .compare__cell {
   border-bottom: 0;
 }
 
@@ -2729,7 +2739,7 @@ a.biz:focus-visible .biz__ic::after {
 }
 .chat__tool-m {
   flex: none;
-  font-family: var(--font-mono);
+  font-family: var(--font-code);
   font-size: var(--t-mono);
   color: var(--ink-3);
 }
@@ -2750,7 +2760,7 @@ a.biz:focus-visible .biz__ic::after {
 }
 .chat__ver {
   padding: 2px 8px;
-  font-family: var(--font-mono);
+  font-family: var(--font-code);
   font-size: var(--t-mono);
   color: var(--ink-3);
   border: 1px solid var(--border);
@@ -2773,11 +2783,9 @@ a.biz:focus-visible .biz__ic::after {
   color: var(--hold);
 }
 .chat__kpi-l {
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: var(--t-mono);
   font-weight: 500;
-  letter-spacing: var(--tr-mono);
-  text-transform: uppercase;
   color: var(--ink-3);
 }
 .chat__kpi-n {

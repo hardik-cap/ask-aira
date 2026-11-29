@@ -726,10 +726,9 @@
    micro-label's whole spec, 12px/500/+0.09em, because at 12px without the
    tracking the brackets close on the digits. */
 .holds__n {
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: var(--t-mono);
   font-weight: 500;
-  letter-spacing: var(--tr-mono);
   line-height: 1.3;
   font-variant-numeric: tabular-nums;
   color: var(--accent-on-light);

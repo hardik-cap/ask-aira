@@ -53,6 +53,9 @@ _harness.html
 _scroll.html
 *.log
 
+# Technical audit workbook: internal working document, stays local.
+*technical audit*.xlsx
+
 # OS / editor
 *.code-workspace
 .DS_Store
@@ -78,5 +81,16 @@ archive/
 # Page generator for the retail category pages. The content it reads
 # (content/retail/*.json) ships; the script that stamps it into HTML is
 # build tooling, and this repo deploys whatever it contains.
-tools/
+# tools/build.sh and tools/make-image-variants.py are the exceptions: the
+# deploy build and its image step, committed so anyone can run them (they
+# never ship: the build leaves tools/ out).
+tools/*
+!tools/build.sh
+!tools/make-image-variants.py
 
+
+# Client SEO audit export (Google Sheet as HTML). Working material, never deployed.
+/askaira technical audit/
+
+# Cloudflare Pages build output (tools/build.sh). Never committed.
+/dist/

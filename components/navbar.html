@@ -21,6 +21,8 @@
   </button>
 </div>
 <header class="nav" id="site-nav" data-nav>
+  <!-- Skip link (29 Nov, technical audit, Low): hidden until it takes keyboard focus. Every page's <main> carries id="main". -->
+  <a class="skip-link" href="#main">Skip to content</a>
   <div class="padding-global">
     <div class="container nav__inner">
 
@@ -175,17 +177,6 @@
         </div>
 
         <div class="nav__actions">
-          <!-- The V1/V2/V3 switcher came out of the nav on 21 Sep ("remove
-               toggle from navbar, keep the pages for now"). index-v2.html and
-               index-v3.html still ship and still work; nothing links to them
-               any more, so they are reached by typing the URL. Its styles and
-               initVersionTabs() are parked in place, so restoring it is
-               pasting this div back:
-                 <div class="nav__versions" aria-label="Homepage design versions">
-                   <a href="/" data-version="v1">V1</a>
-                   <a href="/index-v2.html" data-version="v2">V2</a>
-                   <a href="/index-v3.html" data-version="v3">V3</a>
-                 </div> -->
           <a class="btn btn--primary btn--sm" href="/book">Book a working session</a>
         </div>
       </nav>

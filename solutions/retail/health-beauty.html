@@ -1,18 +1,19 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <script>document.documentElement.classList.add('js')</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Health &amp; Beauty | aiRA</title>
-  <meta name="description" content="Replenishment you can date, two margin models under one roof, and the strictest data rules in retail. aiRA answers what health and beauty teams ask, then builds the move and waits for approval.">
+  <meta name="description" content="Health and beauty replenishment runs on dates you can predict. aiRA answers what these teams ask, inside the strictest data rules in retail.">
   <link rel="canonical" href="https://askaira.ai/solutions/retail/health-beauty">
 
   <!-- Social card. The image is shared by every page for now (user, 28 Sep);
        the title, description and url are the page's own, so a shared link
        says what that page is. -->
   <meta property="og:title" content="Health &amp; Beauty | aiRA">
-  <meta property="og:description" content="Replenishment you can date, two margin models under one roof, and the strictest data rules in retail. aiRA answers what health and beauty teams ask, then builds the move and waits for approval.">
-  <meta property="og:image" content="https://askaira.ai/assets/og/og-image.png">
+  <meta property="og:description" content="Health and beauty replenishment runs on dates you can predict. aiRA answers what these teams ask, inside the strictest data rules in retail.">
+  <meta property="og:image" content="https://askaira.ai/assets/og/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="aiRA, the on-demand insights and analytics agent for customer data, shown beside its workspace: a question, the reasoning it ran, and the dashboard it built.">
@@ -21,13 +22,12 @@
   <meta property="og:url" content="https://askaira.ai/solutions/retail/health-beauty">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Health &amp; Beauty | aiRA">
-  <meta name="twitter:description" content="Replenishment you can date, two margin models under one roof, and the strictest data rules in retail. aiRA answers what health and beauty teams ask, then builds the move and waits for approval.">
-  <meta name="twitter:image" content="https://askaira.ai/assets/og/og-image.png">
+  <meta name="twitter:description" content="Health and beauty replenishment runs on dates you can predict. aiRA answers what these teams ask, inside the strictest data rules in retail.">
+  <meta name="twitter:image" content="https://askaira.ai/assets/og/og-image.jpg">
   <link rel="icon" href="/assets/brand/aira-mark.svg" type="image/svg+xml">
-  <!-- Fonts load without blocking first paint (4 Oct, PageSpeed): the
-       stylesheet is preloaded and switched on when it lands; display=swap
-       already swaps text in when the files arrive. Weights trimmed to the
-       400..700 the CSS uses (Google Sans Flex 117KB to 82KB). -->
+  <!-- Fonts are self-hosted (22 Oct): @font-face sits at the top of
+       tokens.css with font-display: swap. They are deliberately NOT preloaded:
+       a preload made the font files compete with the CSS and measured slower. -->
 
   <link rel="stylesheet" href="/style/tokens.css">
   <link rel="stylesheet" href="/style/global.css">
@@ -38,14 +38,67 @@
 
   <script src="/js/components.js" defer></script>
   <script src="/js/reveal.js" defer></script>
-  <script src="/js/eyebrow-scramble.js" defer></script>
   <script src="/js/qbar.js" defer></script>
+  <!-- Breadcrumb + WebPage (26 Nov, technical audit, High: "Eighteen pages have no structured data at all"). Mirrors the visible "Retail / ..." breadcrumb, with Home in front. Name and description are this page's own title and meta description: keep them in step. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://askaira.ai/solutions/retail/health-beauty#webpage",
+        "url": "https://askaira.ai/solutions/retail/health-beauty",
+        "name": "aiRA for Health & Beauty retail",
+        "description": "Replenishment you can date, two margin models under one roof, and the strictest data rules in retail. aiRA answers what health and beauty teams ask, then builds the move and waits for approval.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://askaira.ai/#website"
+        },
+        "about": {
+          "@id": "https://askaira.ai/#app",
+          "name": "aiRA"
+        },
+        "audience": {
+          "@type": "BusinessAudience",
+          "audienceType": "Health & Beauty retailers"
+        },
+        "breadcrumb": {
+          "@id": "https://askaira.ai/solutions/retail/health-beauty#breadcrumb"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://askaira.ai/solutions/retail/health-beauty#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://askaira.ai/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Retail",
+            "item": "https://askaira.ai/solutions/retail"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Health & Beauty",
+            "item": "https://askaira.ai/solutions/retail/health-beauty"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body class="page-solutions page-category">
 
   <div id="navbar-placeholder"></div>
 
-  <main>
+  <main id="main">
 
     <!-- ================= BREADCRUMB ================= -->
     <section class="section crumb-strip">

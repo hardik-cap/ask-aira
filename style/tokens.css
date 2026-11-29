@@ -453,6 +453,13 @@
                'Segoe UI', sans-serif;
   --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo,
                'Liberation Mono', monospace;
+  /* GEIST MONO IS FOR SECTION EYEBROWS ONLY since 29 Nov (user). Real code
+     and data values (the SQL card, tool timings, version chips) use the
+     system monospace through --font-code, so no extra file loads for them.
+     Every other former mono label is the display face's caps micro-label
+     or plain Inter. */
+  --font-code: ui-monospace, SFMono-Regular, Menlo, Consolas,
+               'Liberation Mono', monospace;
   /* Google Sans Flex (16 Sep), replacing Instrument Sans. SIL OFL, so it is
      free to ship. Loaded with the opsz axis as well as wght, which Instrument
      Sans had no equivalent for: the 70px hero and a 16px card title now get

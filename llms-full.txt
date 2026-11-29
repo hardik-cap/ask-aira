@@ -1,0 +1,3069 @@
+# aiRA by Capillary
+
+> aiRA is an on-demand insights and analytics agent for customer data, built by Capillary Technologies, the loyalty platform behind 393 brands in 46 countries. Teams ask questions about customer and marketing data in plain language and get the answer, the reasoning behind it, and a recommended action (a segment or a complete journey) built and waiting for a person to approve. It reads data where it already sits, in Databricks, Snowflake, BigQuery or Redshift, sandboxed and read-only.
+
+Key facts:
+
+- Who it is for: eCommerce, growth, marketing, CRM, loyalty, and data and BI teams.
+- Industries: retail (eight categories), restaurants and QSR, travel and hospitality, telecom.
+- Approval: nothing reaches a customer until a person approves it. There is no autonomous execution.
+- Data: processed through Anthropic Claude on AWS Bedrock inside the customer's own region, with PII masked before every call, zero retention, and no training on customer data. SOC 2 Type II, ISO 27001, PCI DSS, GDPR, CCPA and PDPA.
+- Pricing: usage-based credits, consumed when aiRA runs an analysis or builds an action. No per-seat licence and unlimited users on every plan. Pricing on request.
+- Time to value: a pilot on real customer data takes two to four weeks.
+- Used by: NASCAR, Shell, Hertz, Rack Room Shoes, ASICS, IndiGo, Arvind, Redtag, Aditya Birla Lifestyle Brands, Kanmo Group, Indian Terrain and Cochran.
+- Contact: book a 30-minute working session at https://askaira.ai/book. The team replies within one business day.
+
+This file is the full text of every page on askaira.ai except the legal pages, in the order of https://askaira.ai/llms.txt.
+
+---
+
+# aiRA: The insights and analytics agent for customer data
+
+URL: https://askaira.ai/
+
+> aiRA reads the customer data you already own and answers questions asked in plain language, showing its reasoning and a recommended move to approve.
+
+Introducing aiRA by Capillary
+
+## On-demand insights and analytics agent for eCommerce, growth, marketing, CRM, loyalty, and data and BI teams.
+
+Ask questions about your customer and marketing data in plain language. Get real-time insights, the reasoning behind them, and a recommended move built and waiting on your approval.
+
+Book a working session
+
+### Customer brands live with aiRA
+
+Brands already using aiRA
+
+- NASCAR
+- Shell
+- Hertz
+- Rack Room Shoes
+- ASICS
+- IndiGo
+- Arvind
+- Redtag
+- Aditya Birla Lifestyle Brands
+- Kanmo Group
+- Indian Terrain
+- Cochran
+
+Solutions
+
+### Every industry asks its own questions.
+
+A grocer's week looks nothing like a carrier's or a hotel's. aiRA knows each industry down to its categories, and the questions that come with them.
+
+Retail:
+
+Restaurants & QSR:
+
+Travel & Hospitality:
+
+Telecom:
+
+Grocery & Supermarket: Weekly trips, thin margins. Small basket and frequency shifts move the whole number.
+
+Fashion & Apparel: Drops and seasons spike demand, returns eat margin. Repeat buyers decide the year.
+
+Specialty & Outdoor Retail: Big-ticket enthusiasts who shop in seasons. Who returns between peaks matters most.
+
+Home & Furniture: High tickets, years between purchases. The work is staying relevant in the gap.
+
+Convenience & Fuel: One customer, two datasets: forecourt and store. The margin lives inside the shop.
+
+Health & Beauty: Replenishment you can set a clock by. A missed refill window is churn seen early.
+
+Department & Discount: Wide assortments, thin margins. Cross-category movement decides who becomes loyal.
+
+Other Retail: Electronics, marketplaces and D2C. Different catalogues, same need: answers fast.
+
+Quick Service: Speed is the product. Frequency is counted in visits a week, not trips a month.
+
+Fast Casual: Higher ticket, same hurry. The app is where the relationship actually lives.
+
+Casual Dining: Occasion-led and booking-led. The regular who stops coming rarely says why.
+
+Family Dining: Groups, not covers. One household going quiet takes four seats with it.
+
+Fine Dining: Few visits, high value. Being recognised matters more than any discount.
+
+Coffee & Beverage: A daily habit on a tiny ticket. The model rests on the streak holding.
+
+Bakery & Dessert: Impulse and occasion in one basket. Demand moves with the calendar.
+
+Franchise Groups: One brand, many owners. The data is split before anyone can read it whole.
+
+Hotels & Resorts: Nights, not transactions. Status and rate plan decide what a guest is worth.
+
+Casinos & Gaming: Play, stay and dine on one card. The tier is the whole relationship.
+
+Airlines: Miles outlive the trip. Status chasing is the most predictable behaviour there is.
+
+Cruise: One booking a year at most. The gap between sailings is where loyalty is lost.
+
+Theme Parks: Season passes and single-day visitors behave nothing alike.
+
+Car Rental: Booked late and compared hard. Loyalty here is convenience before affinity.
+
+Vacation Ownership: Bought once, used for decades. Engagement is the product after the sale.
+
+Hospitality Groups: Many flags, one guest. Recognising them across brands is the hard part.
+
+Cable & Broadband: One line per household. Churn arrives as a phone call, not as a trend.
+
+Fiber: Overbuild and switch. The first ninety days decide the next five years.
+
+Wireless Carriers: Devices, plans and family lines. ARPU moves for reasons the plan never shows.
+
+MVNO: Thin margins on prepaid habits. A missed top-up is a customer half gone.
+
+Satellite: Coverage where nothing else reaches. Retention is the only growth lever.
+
+- Find the members who installed the app and have never paid with it.
+- What is a fuel-only customer worth against one who also shops inside?
+- Find the online customers who have never been matched to a store visit.
+- Which customers have dropped a department they used to buy every quarter?
+- Which first orders are likely to be returned in full before we ship them?
+- Is the base moving out of formalwear into casual and active, and how fast?
+- Which delivery slots are filling with baskets too small to pay for the van?
+- Of the shoppers we won back last quarter, what did they actually respond to?
+- Reconcile front-of-store sales against the loyalty ledger for last week.
+- Which repeat purchases move online and which stay in store, by category?
+- Find the buyers who furnished one room and never came back for the next.
+- Which past buyers are most likely to be starting a second room this year?
+- Where does repeat purchase stall first: price, range or delivery?
+- What counts as an active customer under our current programme rules?
+- Which online-first buyers later bought in store, and what brought them in?
+- Separate the enthusiasts from the gift buyers in last season's customer file.
+
+Customer story
+
+### NASCAR gets fan insights in minutes, not weeks.
+
+NASCAR's marketing and CRM teams use aiRA, which already understands their fans, their data and the rhythm of a race season. Analysis that used to take weeks now takes minutes, so the team spends less time explaining and more time acting.
+
+Play the NASCAR story
+
+Against the category
+
+### Where aiRA sits against the category.
+
+Compared on
+
+aiRA by Capillary
+
+Horizontal AI analytics platforms
+
+Bought by
+
+Marketing, CRM, growth and insights leaders at consumer brands
+
+The data platform team, then rolled out to the business
+
+Before the first answer
+
+Industry playbooks ship pre-built. Your business context layered on in days
+
+You model the semantic layer first, typically two to four months
+
+Where it ends
+
+The recommended move, built and pending your approval
+
+A chart, a narrative and an export. The action is a separate brief
+
+Autonomy
+
+An agent that proposes. A person decides, on an audit trail
+
+Increasingly autonomous investigation, with reading governed more tightly than acting
+
+How you pay
+
+Credits, charged on work done. No per-seat license
+
+Per seat or committed capacity, agreed upfront
+
+Pricing
+
+### No per-seat pricing. Pay based on usage.
+
+A credit is consumed when aiRA runs an analysis or builds an action. Nobody pays for a login they never use, and adding the tenth marketer costs nothing.
+
+#### Unlimited users, every plan
+
+Every plan seats your whole team from day one. What grows with use is the credit pool, never the headcount.
+
+#### Overage with a ceiling
+
+Usage past your pool is billed quarterly at your rate. Past 120%, access can pause until you approve, so a busy month never becomes a surprise bill.
+
+#### An immutable credit ledger
+
+Every credit aiRA spends is written to a ledger that cannot be edited, so usage is auditable line by line.
+
+Events
+
+### We’ll see you on tour.
+
+Hands-on workshops, dinners and conference sessions where customer teams meet aiRA in person.
+
+See all events
+
+From Day One NYC Downtown: Marketing Thu 3 Dec2026 New YorkNY Event details
+
+FAQ
+
+### Frequently asked, plainly answered.
+
+The questions that come up before every evaluation: what aiRA is, where your data goes, what it costs, and what a pilot actually runs on.
+
+Yours is more specific? Bring it to a working session.
+
+#### What is aiRA?
+
+aiRA is an on-demand insights and analytics agent. You ask in plain language, it reads your warehouse, comes back with reasoning, and hands back insights or the segment of customers you wanted or the complete marketing journey with hyper-personalised messaging, waiting for your approval.
+
+#### Does our data have to move?
+
+No. aiRA reads it where it already sits, in Databricks, Snowflake, BigQuery or Redshift. No migration, no rebuild, and every query runs sandboxed and read-only.
+
+#### Can aiRA change anything on its own?
+
+No. Every customer-impacting move stops at an approval gate, on an audit trail. aiRA proposes, a person decides, and that holds for every playbook it runs.
+
+#### Where is our data processed?
+
+Through Anthropic Claude on AWS Bedrock inside your own region, with PII masked ahead of every call. Zero retention, stateless, and Capillary never trains on your data. SOC 2 Type II, ISO 27001, PCI DSS, GDPR, CCPA and PDPA.
+
+#### How long until the first answer?
+
+Days, not months. Industry playbooks ship pre-built and your business context layers on rather than being modelled from scratch. A pilot on your real customer data takes two to four weeks.
+
+#### How is it priced?
+
+Credits, charged on work done. A credit is consumed when aiRA runs an analysis or builds an action, every credit is written to an immutable ledger, and there is no per-seat license.
+
+#### Which industries does aiRA know?
+
+Retail, restaurants and QSR, travel and hospitality, telecom, fuel and convenience, and airlines, on top of the industries Capillary already runs loyalty for. Each one arrives with the vocabulary and the playbooks of that industry rather than a blank prompt box, and retail goes a level deeper again into its categories. If yours is not on the list, the setup does not change: aiRA reads your warehouse in week one and learns your own business context from there.
+
+#### What does the pilot run on?
+
+On your real customer data, with your business context loaded. No engineering headcount from your side.
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Product
+
+URL: https://askaira.ai/product
+
+> aiRA reads the warehouse you already have, answers with its reasoning shown, and builds the move for a person to approve. Live in two to four weeks.
+
+## The answer, and the move it implies.
+
+Ask in plain language. aiRA reads the warehouse you already have, shows its reasoning, and builds the move for a person to approve.
+
+Book a working session
+
+The aiRA workspace: a thread on the left showing the question “Show me customer insights for April 2026”, the schema discovery and SparkSQL it ran, and a versioned headline-KPI artifact; on the right, the Customer Insights dashboard it produced, with a spend chart and a cohort table carrying a suggested action per cohort.
+
+What it does
+
+### aiRA does not reply. It builds you something.
+
+Not a report, and not a chat. The answer arrives with the reasoning that produced it and the move it implies, built against your own data and held for a decision.
+
+#### One thread
+
+Ask in your own words and get the answer in the same sitting. No ticket, no queue.
+
+#### The move
+
+The segment and the journey are built in the same thread, then held until a person approves.
+
+#### Your business context
+
+Playbooks ship pre-built, and your own rules layer on in days rather than months of modelling.
+
+- Connect warehouse, read-only: Day 1
+- Load the retail playbook: Day 2
+- Define “active member”: Day 3
+- Map your tier names: Day 4
+- First answer on your data: Day 5
+
+#### Its working
+
+The query, the assumptions and the sources come back with every answer.
+
+#### Your domain
+
+It reads loyalty terms like lapsed, liability and tier the way your programme means them.
+
+How it fits
+
+### aiRA sits between your data and your channels.
+
+You already own the warehouse. You already own the channels. What is missing is the judgement in between, and today that runs on analyst tickets and Monday meetings.
+
+System of record
+
+Databricks
+
+Snowflake
+
+Google BigQuery
+
+Amazon Redshift
+
+Reads where your data already sits
+
+aiRA
+
+The intelligence layer
+
+System of action
+
+Braze
+
+Adobe
+
+Salesforce Marketing Cloud
+
+Capillary Engage+
+
+Executes anywhere, in any channel
+
+#### Zero copy
+
+aiRA reads your data in place. No migration, no rebuild.
+
+#### Nothing to rip out
+
+It plugs into what you already own and pushes to what you already run.
+
+#### A person approves
+
+Every move waits on your approval before it goes live.
+
+Security
+
+### Your data stays where it is, and nothing writes without you.
+
+- The model is Anthropic Claude on AWS Bedrock, running inside your own region, stateless and with zero retention. Capillary never trains on brand data.
+- Four layers before the model sees a row: database access control, RBAC scoping, masked-by-default views and payload truncation.
+- Retrieval is tenant and brand isolated, so cross-brand analysis is architecturally impossible rather than disallowed by policy.
+- Queries run SELECT-only in a sandbox with no outbound network, and every customer-impacting write stops at a person, on an audit trail.
+
+AICPA SOC
+
+SOC 2 Type II
+
+CCPA compliant
+
+CCPA
+
+GDPR compliant
+
+GDPR
+
+Also ISO 27001 and PCI DSS certified, and PDPA compliant. HIPAA-capable under a BAA. Aligned to the NIST AI Risk Management Framework and the EU AI Act.
+
+Getting started
+
+### Live on your own data in two to four weeks.
+
+Four phases with a named output each, run by a Capillary success manager. Your team is needed in the first and the third.
+
+Phase 01
+
+#### Business requirements
+
+Your business context, your tiers and the questions your team actually asks.
+
+Output A signed-off requirements document
+
+Phase 02
+
+#### Training and testing
+
+aiRA is pointed at your warehouse and trained on your context. Read access is all it needs.
+
+Output A configured instance on your data
+
+Phase 03
+
+#### Brand testing
+
+Around thirty representative questions, checked against your own numbers until the gap closes.
+
+Output A parity report you sign off
+
+Phase 04
+
+#### Go live
+
+Seats get access, the approval gate is wired to the people who own it, and the credit ledger starts.
+
+Output aiRA live for your teams
+
+The parity gate
+
+99% agreement, minimum
+
+aiRA is not switched on for a brand until it reproduces your own reporting at least that closely, so the first answer your team sees is one you can check against a number you already trust.
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# About
+
+URL: https://askaira.ai/about
+
+> aiRA is the on-demand insights and analytics agent from Capillary Technologies, the loyalty platform behind 393 brands in 46 countries.
+
+## Built by the company that already runs loyalty for 393 brands in 46 countries.
+
+aiRA is an on-demand insights and analytics agent for customer data. It is a Capillary product built by Capillary's team: one company, one story, and no separate startup behind it.
+
+NASCAR
+
+Shell
+
+Hertz
+
+Rack Room Shoes
+
+ASICS
+
+IndiGo
+
+Arvind
+
+Redtag
+
+Aditya Birla Lifestyle Brands
+
+Kanmo Group
+
+### What is aiRA?
+
+aiRA is an on-demand insights and analytics agent for customer data. You ask in plain language, it reads the warehouse you already have, comes back with the reasoning shown, and builds the segment or the journey that answer calls for. Nothing reaches a customer until a person approves it.
+
+You already know the question. You probably knew it last week. What you do not have is anyone free to write the query, so it waits behind other people's questions and comes back answering a slightly different one.
+
+aiRA puts the asking back in your hands. It reads the warehouse you already have, shows its working so you can check the answer, and builds the move that answer calls for. You get it back in minutes.
+
+Our mission
+
+#### Nobody should wait in a queue to understand their own customers.
+
+### It started inside a loyalty platform.
+
+aiRA began as analytics inside Capillary's loyalty platform, under a name that said exactly what it was: Artificially Intelligent Retail Analytics. It is a product in its own right now.
+
+Before any of it was built we put the idea in front of thirty senior buyers. Nobody asked for another dashboard. What they described was data sitting across too many systems, hard to trust when it arrives, and hard to act on even once you do.
+
+The first thing they raised was security, and they raised it before we asked. Eleven of the thirty brought it up unprompted.
+
+So aiRA reads the warehouse where it already sits, shows its working so the answer can be checked, and builds nothing that reaches a customer until a person approves it. And we will tell you where it is the wrong fit. It happens.
+
+### Four things we will not trade away.
+
+01
+
+##### A person approves every move.
+
+aiRA proposes and a human decides. There is no autonomous execution against your customers, not as a setting and not as a roadmap item, and every proposed move arrives holding for approval.
+
+02
+
+##### Every answer shows its working.
+
+You get the reasoning, the query and the sources alongside the number, because an answer you cannot check is one you cannot take to a meeting. Every credit spent is written to a ledger that cannot be edited.
+
+03
+
+##### Your data stays where it is.
+
+aiRA reads your warehouse in place, inside your own region. No PII reaches the model, inputs are masked before processing, cross-brand analysis is prohibited outright, and Capillary never trains on your data.
+
+04
+
+##### We say where aiRA is the wrong fit.
+
+Some questions are not ones aiRA should answer, and some teams are not ready for it. We will tell you which in the first session rather than the third month. It happens, and saying so early is cheaper for everyone.
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Book a working session
+
+URL: https://askaira.ai/book
+
+> Bring one real question to a thirty-minute working session and watch aiRA answer it live. We reply within one business day.
+
+## The question your team is still waiting on, answered in thirty minutes.
+
+Marketing, CRM, eCommerce, BI or growth: whoever on your side is queued behind an analyst brings the question, and aiRA works it live. No deck, and no discovery calls stacked in front of it.
+
+- Your question answered live, with the reasoning shown and the move built
+- The security and architecture brief arrives before the session, not after
+- A reply within one business day, with a time on it
+- We will tell you where aiRA is the wrong fit. It happens.
+
+By submitting this form you agree to Capillary contacting you about aiRA. See the privacy policy.
+
+### Customer brands live with aiRA
+
+Brands already using aiRA
+
+NASCAR
+
+Shell
+
+Hertz
+
+Rack Room Shoes
+
+ASICS
+
+IndiGo
+
+Arvind
+
+Redtag
+
+Aditya Birla Lifestyle Brands
+
+Kanmo Group
+
+---
+
+# Retail
+
+URL: https://askaira.ai/solutions/retail
+
+> aiRA answers the questions retail teams ask every week, across eight kinds of retail, then builds the move and waits for your approval.
+
+## What retail teams ask every week.
+
+aiRA reads the warehouse you already have, answers in plain language with the reasoning shown, and hands back the segment or the journey already built, waiting on your approval. No migration, no rebuild, no ticket.
+
+Book a working session
+
+See use cases
+
+Eight kinds of retail
+
+### Grocery is not fashion. Fuel is not furniture.
+
+A weekly shop and a sofa bought once a decade are different businesses wearing the same word. Pick the one that is yours.
+
+Grocery & Supermarket: Weekly trips, thin margins. Small basket and frequency shifts move the whole number.
+
+Fashion & Apparel: Drops and seasons spike demand, returns eat margin. Repeat buyers decide the year.
+
+Specialty & Outdoor Retail: Big-ticket enthusiasts who shop in seasons. Who returns between peaks matters most.
+
+Home & Furniture: High tickets, years between purchases. The work is staying relevant in the gap.
+
+Convenience & Fuel: One customer, two datasets: forecourt and store. The margin lives inside the shop.
+
+Health & Beauty: Replenishment you can set a clock by. A missed refill window is churn seen early.
+
+Department & Discount: Wide assortments, thin margins. Cross-category movement decides who becomes loyal.
+
+Other Retail: Electronics, marketplaces and D2C. Different catalogues, same need: answers fast.
+
+Asked in retail
+
+### One question, taken all the way to a decision.
+
+Every answer arrives with the reasoning shown, earns the next question, and ends as a move built and waiting on a person.
+
+01 Analyse Grounded in your own warehouse: See what is happening, and why, with the reasoning shown. 02 Decide Narrowed to the names worth it: Pick the offer and the audience, saved as a real segment. 03 Act Built, and held for approval: The move is built and launches only once a person approves it.
+
+Which lapsed buyers are worth winning back before the festive window?
+
+Reading the warehouse you already have, and ranking the list by the margin each name carried.
+
+Keep the full-price buyers only. What is the list worth if one in five returns?
+
+Held to full-price buyers. The list narrows, the margin holds.
+
+The move comes back built. Nothing sends until a person approves it.
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Restaurants & QSR
+
+URL: https://askaira.ai/solutions/restaurants-qsr
+
+> aiRA reads your POS, app and loyalty data, answers by daypart and location, then builds the win-back before a weekly regular becomes a lapsed one.
+
+## Loyalty at the speed of lunch.
+
+A lapsed customer in retail misses a season. A lapsed regular here misses fifty visits a year. aiRA answers by daypart and location, and builds the win-back in the same conversation, pending your approval.
+
+Book a working session
+
+See use cases
+
+Why it is different here
+
+### Marketing in QSR is not marketing in retail.
+
+The frequency is daily, the menu changes monthly, and half the P&Ls belong to franchisees. Three things aiRA is built around here.
+
+#### The visit is a habit
+
+Lapse shows in weeks, not quarters, so the win-back has to move at the same speed. aiRA flags the weekly regular who went quiet at thirty days, with the journey already drafted.
+
+#### Dayparts are different customers
+
+The breakfast regular and the Friday dinner family share a loyalty card and nothing else. Menu drops, offers and locations all read by daypart, not just by week.
+
+#### One brand, many P&Ls
+
+Franchisees need answers about their own trade area without a central analyst queue. Any pull becomes a report a location can read itself.
+
+Asked in restaurants
+
+### One question, taken all the way to a decision.
+
+Every answer arrives with the reasoning shown, earns the next question, and ends as a move built and waiting on a person.
+
+01 Analyse Grounded in your own warehouse: See what is happening, and why, with the reasoning shown. 02 Decide Narrowed to the names worth it: Pick the offer and the audience, saved as a real segment. 03 Act Built, and held for approval: The move is built and launches only once a person approves it.
+
+Which weekly regulars have missed two weeks in a row?
+
+Reading POS and app orders by store and daypart, with each guest's rhythm beside the name.
+
+Keep the lunch crowd. Which stores are losing them fastest?
+
+Held to lunch regulars, ranked by the stores losing them fastest.
+
+The move comes back built. Nothing sends until a person approves it.
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Travel & Hospitality
+
+URL: https://askaira.ai/solutions/travel-hospitality
+
+> Two bookings a year, high tickets, long silences. aiRA reads booking and loyalty data together and builds the play for the window when it matters.
+
+## The loyalty math of two trips a year.
+
+Travel is a low-frequency industry: the relationship has to survive the long quiet between bookings. aiRA reads booking pace and loyalty together, and times the play to the window when a member is actually deciding.
+
+Book a working session
+
+See use cases
+
+Why it is different here
+
+### The year has two bookings in it.
+
+Daily-frequency playbooks fail here. Three things aiRA is built around when the purchase cycle is measured in seasons.
+
+#### Loyalty has to survive the silence
+
+Months of no contact is the normal state, not a churn signal. Lapse is read against booking windows and seasons, so the win-back lands when the member is deciding, not when a timer fires.
+
+#### One booking carries the quarter
+
+With tickets this size, a mispriced offer is expensive. Every proposed campaign shows its reasoning and waits for approval before anything sends.
+
+#### Status is the product
+
+The member one stay short of keeping status is your most persuadable customer, and the easiest to lose. aiRA keeps that segment current without anyone asking for it.
+
+What it runs here
+
+### Fifteen things aiRA runs on airline and hotel data.
+
+In the order you would actually use them, with what each one gives back.
+
+01
+
+#### Analyse
+
+See what is happening, and why.
+
+RCA Deep Dive
+
+The real reasons stays, bookings or add-on revenue changed.
+
+Route & Property Analysis
+
+How members actually travel, by route, cabin, property and market.
+
+Status & Lapse Risk
+
+Who is about to miss a tier, and who is drifting away from rebooking.
+
+Fraud Detection
+
+Unusual earn and redemption activity, including retro-claim abuse.
+
+Reconciliation
+
+Keeps miles and rewards balanced across partners and properties.
+
+02
+
+#### Decide
+
+Pick the offer and the audience.
+
+Campaign Strategy
+
+Picks the members and the offer that fit how they already travel.
+
+Earn & Burn Design
+
+Earning and redemption by night, stay or flown segment, modelled first.
+
+Tier Fast-track
+
+Clear milestones to the next tier, and the upgrades that come with it.
+
+Ancillary Attach
+
+Seat, bag, lounge, dining and spa offers aimed at the trips that take them.
+
+Direct-booking Incentive
+
+A reward-led shift away from the OTA, costed against the commission it saves.
+
+03
+
+#### Act
+
+Launch it. You approve before it goes live.
+
+Promotions
+
+Earn, burn and bonus offers, ready to approve.
+
+Milestones
+
+Status runs and fast-track qualification, built for you.
+
+Win-back Journey
+
+A flow that triggers when a member stops booking.
+
+Audiences
+
+Segments by route, cabin, property and status.
+
+Campaigns
+
+One message across every channel a traveller uses.
+
+Asked in travel
+
+### One question, taken all the way to a decision.
+
+Every answer arrives with the reasoning shown, earns the next question, and ends as a move built and waiting on a person.
+
+01 Analyse Grounded in your own warehouse: See what is happening, and why, with the reasoning shown. 02 Decide Narrowed to the names worth it: Pick the offer and the audience, saved as a real segment. 03 Act Built, and held for approval: The move is built and launches only once a person approves it.
+
+Which members are inside their booking window right now?
+
+Reading booking pace and loyalty together, ranked by the value of the next likely trip.
+
+Keep the ones who slipped a tier this year. What would a points top-up cost?
+
+Held to slipped tiers still inside the window, with the top-up cost shown first.
+
+The move comes back built. Nothing sends until a person approves it.
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Telecom
+
+URL: https://askaira.ai/solutions/telecom
+
+> Contract end dates are already in your data. aiRA ranks the base by churn risk and builds the save journey before the window opens.
+
+## Churn is a date. Get there first.
+
+The relationship is a contract, so the end is on the calendar before the customer knows it. aiRA reads usage, plan and billing signals together and builds the save journey ranked by risk, pending your approval.
+
+Book a working session
+
+See use cases
+
+Why it is different here
+
+### The base already knows who is leaving.
+
+Contracts, plans and usage give telecom something no other industry has: the signals arrive early. Three things aiRA is built around here.
+
+#### Churn has a date on it
+
+Contract ends are known months out. The save journey is built and ranked by churn risk before the window opens, not after the port-out request.
+
+#### Usage speaks before the customer does
+
+Data usage halving is the goodbye, weeks early. Those subscribers surface as a segment on their own, with the reasoning shown.
+
+#### The upgrade nobody offered
+
+Customers who hit their cap every month and were never offered the next plan are revenue sitting in the base. aiRA finds them and drafts the move.
+
+Asked in telecom
+
+### One question, taken all the way to a decision.
+
+Every answer arrives with the reasoning shown, earns the next question, and ends as a move built and waiting on a person.
+
+01 Analyse Grounded in your own warehouse: See what is happening, and why, with the reasoning shown. 02 Decide Narrowed to the names worth it: Pick the offer and the audience, saved as a real segment. 03 Act Built, and held for approval: The move is built and launches only once a person approves it.
+
+Which contracts end in the next 60 days, ranked by churn risk?
+
+Reading usage, plan and billing together, and scoring every line inside the window.
+
+Hold the high-value lines only. What save offer does each one justify?
+
+Held to high-value lines. Each offer sized to what the line is worth.
+
+The move comes back built. Nothing sends until a person approves it.
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Grocery & Supermarket
+
+URL: https://askaira.ai/solutions/retail/grocery-supermarket
+
+> A grocery customer who is lapsing shows it within days. aiRA answers what grocery teams ask every week and builds the move for your approval.
+
+Retail
+
+Grocery & Supermarket
+
+## A habit this regular tells you when it breaks.
+
+No other kind of retail sees its customer this often, so a change in behaviour shows up in days rather than quarters. aiRA reads the warehouse you already have, answers in plain language with the reasoning shown, and hands back the segment or the journey already built.
+
+Book a working session
+
+See use cases
+
+The shape of it
+
+### The richest record in retail, and the thinnest identity.
+
+Four things about grocery data that make a generic analytics answer the wrong answer.
+
+#### Frequency
+
+Weekly, often more. The upside is the richest behavioural record in retail. The cost is volume: every question is asked against millions of small transactions rather than a few large ones.
+
+#### Margin
+
+Among the thinnest anywhere. Promotional depth and supplier funding decide the quarter, so the real question is rarely whether a promotion sold units, but whether it sold units that were not coming anyway.
+
+#### Seasonality
+
+A weekly rhythm sitting under the annual one: the big shop, the top-up, the weekend. Fresh and ambient move on different clocks, and an average across both describes neither.
+
+#### What the data misses
+
+Baskets are rich and identity is thin. Unscanned trips, one card shared across a household and cash at the kiosk all mean the person behind the basket is often inferred rather than known.
+
+The questions
+
+### Asked in grocery and supermarket.
+
+Five real shapes of ask in this category's vocabulary. Each comes back answered, with the reasoning shown and the move built, waiting on approval.
+
+Which of last week's promotions grew units, and which pulled forward sales we were going to get anyway?
+
+Ad hoc analytics
+
+Run a basket analysis on shoppers who bought the front-page line: what else moved with it, and at what margin?
+
+Advanced analytics
+
+Which households have missed their normal weekly shop three weeks running?
+
+Predictive models
+
+Find the households that switched to own label in one category but stayed with brands everywhere else.
+
+Audience builder
+
+Set up a win-back for the three-week absentees and hold it for my sign-off.
+
+Journey orchestration
+
+What it runs here
+
+### Fifteen things aiRA runs on grocery data.
+
+In the order you would actually use them, with what each one gives back.
+
+01
+
+#### Analyse
+
+See what is happening, and why.
+
+RCA Deep Dive
+
+The real reasons baskets or visits moved, not just the fact that they did.
+
+Category Affinity
+
+Which aisles a shopper has never bought from, and which ones usually travel together.
+
+Churn Propensity
+
+Flags the members whose weekly rhythm is slowing before the gap shows in a report.
+
+Data Quality Review
+
+Cleans the messy data first, so you are not acting on a broken join.
+
+Fraud Detection
+
+Spots points and coupon abuse early, by store.
+
+02
+
+#### Decide
+
+Pick the offer and the audience.
+
+Campaign Strategy
+
+Picks the audience and the offer most likely to work, with the reasoning shown.
+
+Basket-builder Promotion
+
+Spend-more and buy-more mechanics aimed at basket size rather than footfall.
+
+Category Cross-sell
+
+Bonus points built to move a shopper into an aisle they have never used.
+
+Private-label Push
+
+Targeted offers to grow own label without discounting the brands that fund you.
+
+Redemption Forecast
+
+Estimates uptake and cost before you launch, not after.
+
+03
+
+#### Act
+
+Launch it. You approve before it goes live.
+
+Promotions
+
+The offer built and waiting for your sign-off.
+
+Personalised Coupons
+
+Codes on the items each shopper actually buys most.
+
+Win-back Journey
+
+A flow that triggers when the weekly shop stops.
+
+Audiences
+
+The exact segment, built conversationally and saved.
+
+SmartJourneys
+
+The lifecycle view, with the next step named for each stage.
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Fashion & Apparel
+
+URL: https://askaira.ai/solutions/retail/fashion-apparel
+
+> Returns land weeks after the sale, so a drop's real result shows up late. aiRA answers what fashion teams ask and builds the move for approval.
+
+Retail
+
+Fashion & Apparel
+
+## Full price has an expiry date.
+
+Every week a style sits is margin coming off, and returns take a second bite after the sale is already booked. aiRA reads the warehouse you already have, answers in plain language with the reasoning shown, and hands back the segment or the journey already built.
+
+Book a working session
+
+See use cases
+
+The shape of it
+
+### The clock starts the day a line lands.
+
+Four things about apparel data that make a generic analytics answer the wrong answer.
+
+#### Frequency
+
+A few times a year, clustered around drops and sale. A customer can be loyal and still be invisible for five months, which makes a standard lapse window fire on people who never left.
+
+#### Margin
+
+Decided the day a line stops selling at full price. Markdown is the lever everyone reaches for, and returns take a second bite after the sale has already been counted.
+
+#### Seasonality
+
+Collections set the calendar. It repeats but the assortment never does, so last year's comparison is against product that no longer exists.
+
+#### What the data misses
+
+Fit and intent. A return meaning the item was wrong and a return from someone who ordered three sizes to keep one look identical in the data, and bracketing inflates apparent demand.
+
+The questions
+
+### Asked in fashion and apparel.
+
+Five real shapes of ask in this category's vocabulary. Each comes back answered, with the reasoning shown and the move built, waiting on approval.
+
+Which styles are tracking behind their sell-through curve with four weeks of the season left?
+
+Ad hoc analytics
+
+Run a basket analysis on the launch buyers: what attached, and did it hold margin?
+
+Advanced analytics
+
+Which customers are genuinely lapsing rather than just between seasons?
+
+Predictive models
+
+Build the reactivation audience for members who lapsed after a single full-price order.
+
+Audience builder
+
+Create a win-back for that group that does not open with a discount.
+
+Journey orchestration
+
+What it runs here
+
+### Fifteen things aiRA runs on apparel data.
+
+In the order you would actually use them, with what each one gives back.
+
+01
+
+#### Analyse
+
+See what is happening, and why.
+
+RCA Deep Dive
+
+The real reasons full-price sell-through or repeat visits shifted.
+
+Style & Size Affinity
+
+The categories and the fits each shopper keeps coming back to.
+
+Churn Propensity
+
+Flags the shoppers drifting toward inactive, read against your season, not a rolling window.
+
+Data Quality Review
+
+Cleans profiles and purchase history before anyone segments on them.
+
+Reconciliation
+
+Keeps reward cost balanced across systems while returns are still settling.
+
+02
+
+#### Decide
+
+Pick the offer and the audience.
+
+Campaign Strategy
+
+Builds the audience and the offer out of what past launches actually did.
+
+Visit Milestones
+
+Third and fifth visit rewards, sized on your own repeat curve.
+
+Seasonal Drop Plan
+
+The new collection aimed at the shoppers most likely to buy it at full price.
+
+Full-price Protection
+
+Reward-led demand in place of a blanket markdown.
+
+Tier Early-access
+
+Who gets first look at a drop, and what that early look is worth.
+
+03
+
+#### Act
+
+Launch it. You approve before it goes live.
+
+Milestones
+
+Visit rewards built and ready to approve.
+
+Promotions
+
+Drop and VIP-access offers, built for you.
+
+Audiences
+
+Segments by style and by fit, saved and reusable.
+
+Post-purchase Journeys
+
+Cross-sell and replenishment flows that start after the parcel lands.
+
+Creatives
+
+On-brand campaign banners generated alongside the plan.
+
+Proof
+
+### Head to head with a dedicated analytics agency.
+
+aiRA beat a specialist analytics agency on eight of nine KPIs across a five-week Ramadan campaign.
+
+- SAR 233M Net sales, up 4% year on year
+- +29.4% New customers
+- +11.6% Revenue per delivered contact
+- 2.2 pts Regional growth gap, closed from 9.6 points behind
+- 6.7x Less erosion in average transaction value
+
+Value-fashion retailer, Saudi Arabia. 14.7 million customer base, weeks 34 to 38.
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Health & Beauty
+
+URL: https://askaira.ai/solutions/retail/health-beauty
+
+> Health and beauty replenishment runs on dates you can predict. aiRA answers what these teams ask, inside the strictest data rules in retail.
+
+Retail
+
+Health & Beauty
+
+## A missed refill is churn you can date.
+
+A thirty-day supply runs out on a day you can calculate, which makes the next purchase the most predictable in retail and a missed one the clearest signal. aiRA reads the warehouse you already have, answers in plain language with the reasoning shown, and hands back the segment or the journey already built.
+
+Book a working session
+
+See use cases
+
+The shape of it
+
+### The next purchase already has a date on it.
+
+Four things about health and beauty data that make a generic analytics answer the wrong answer.
+
+#### Frequency
+
+The product sets the interval. Replenishment cycles are countable, so the next purchase has a date on it and a late one is a dated event rather than a rolling average.
+
+#### Margin
+
+Two businesses under one roof. Beauty carries the margin and moves on newness; the dispensary and everyday health lines are regulated, thin and not up for negotiation.
+
+#### Seasonality
+
+Routines set the pace. Demand moves when a customer changes what they use, and that follows their own calendar rather than the trading year.
+
+#### What the data misses
+
+What you are not permitted to use. This is the most restricted customer data in retail, so the boundary has to hold in the tooling rather than in a policy document, on every single query.
+
+The questions
+
+### Asked in health and beauty.
+
+Five real shapes of ask in this category's vocabulary. Each comes back answered, with the reasoning shown and the move built, waiting on approval.
+
+Which launches last year found genuinely new customers rather than moving existing ones across?
+
+Ad hoc analytics
+
+Run a basket analysis on the customers who bought into the new range: what did it replace?
+
+Advanced analytics
+
+Which customers are overdue on a repeat purchase we can time from their last one?
+
+Predictive models
+
+Build a segment of members whose regimen has dropped a product in the last three months.
+
+Audience builder
+
+Create the refill reminder for the overdue group and hold it for my approval.
+
+Journey orchestration
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Home & Furniture
+
+URL: https://askaira.ai/solutions/retail/home-furniture
+
+> One home project shows up in the data as fifteen unrelated sales, years before the next. aiRA answers what home and furniture teams ask.
+
+Retail
+
+Home & Furniture
+
+## You sell a project. The data records orders.
+
+A kitchen is one decision and fifteen transactions across months and channels, and the data records only the transactions. aiRA reads the warehouse you already have, answers in plain language with the reasoning shown, and hands back the segment or the journey already built.
+
+Book a working session
+
+See use cases
+
+The shape of it
+
+### Out of market for years, then urgent for a fortnight.
+
+Four things about home and furniture data that make a generic analytics answer the wrong answer.
+
+#### Frequency
+
+Years between purchases. Most of the file is out of market on any given day, and the few who are in market look identical to everyone else until roughly a week before they buy.
+
+#### Margin
+
+High ticket, eaten from both ends. Delivery, assembly, bulky returns and financing all sit between the price on the tag and what actually lands.
+
+#### Seasonality
+
+Tied to life events more than to the trading calendar: moving, renovating, a new arrival. The peaks are real, but the trigger is personal and invisible in the sales data.
+
+#### What the data misses
+
+The project. One renovation shows up as a series of unrelated orders across months, channels and sometimes two names, so the most valuable unit of demand is the one nothing in the stack records.
+
+The questions
+
+### Asked in home and furniture.
+
+Five real shapes of ask in this category's vocabulary. Each comes back answered, with the reasoning shown and the move built, waiting on approval.
+
+What did the customers who bought a sofa last quarter do in the eight weeks before?
+
+Ad hoc analytics
+
+Which showrooms convert quotes into delivered orders best, and what do they do differently?
+
+Advanced analytics
+
+Which customers are showing the pattern that usually comes before a room purchase?
+
+Predictive models
+
+Build a segment of customers who bought a bed and no mattress, or a table and no chairs.
+
+Audience builder
+
+Create the attach journey for the incomplete rooms and hold it for sign-off.
+
+Journey orchestration
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Specialty & Outdoor Retail
+
+URL: https://askaira.ai/solutions/retail/specialty-outdoor
+
+> In specialty retail the gift buyer looks nothing like the enthusiast beside them. aiRA answers what your teams ask about both and builds the move.
+
+Retail
+
+Specialty & Outdoor Retail
+
+## Four months to sell what took a year to buy.
+
+Depth of range is the reason enthusiasts come to you, and it is also capital sitting still through the off-season. aiRA reads the warehouse you already have, answers in plain language with the reasoning shown, and hands back the segment or the journey already built.
+
+Book a working session
+
+See use cases
+
+The shape of it
+
+### An enthusiast and a gift buyer, through the same door.
+
+Four things about specialty data that make a generic analytics answer the wrong answer.
+
+#### Frequency
+
+Bunched into a short season. A customer can buy four times inside one season and nothing for the next nine months, so a rolling twelve-month average describes a person who does not exist.
+
+#### Margin
+
+Healthy per item and slow to release. The range depth that earns the customer's trust is the same range depth that holds capital on a shelf until the season comes round again.
+
+#### Seasonality
+
+Short and unforgiving. A season that opens two weeks late compresses the entire year, and the gifting peak brings a completely different buyer through the same door.
+
+#### What the data misses
+
+Who the product is for. Gifting breaks the link between the buyer and the user, and club, team or trade purchases sit under one account that behaves like nobody in particular.
+
+The questions
+
+### Asked in specialty and outdoor retail.
+
+Five real shapes of ask in this category's vocabulary. Each comes back answered, with the reasoning shown and the move built, waiting on approval.
+
+Compare this season's opening weeks with last year's, adjusted for when the season actually started.
+
+Ad hoc analytics
+
+Run a basket analysis on the opening weeks of the season: what predicts a second trip?
+
+Advanced analytics
+
+Which customers missed the opening of a season they have bought in every year?
+
+Predictive models
+
+Separate the enthusiasts from the gift buyers in last season's customer file.
+
+Audience builder
+
+Set up the pre-season reminder for the lapsed season-openers.
+
+Journey orchestration
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Convenience & Fuel
+
+URL: https://askaira.ai/solutions/retail/convenience-fuel
+
+> Forecourt customers visit more often than any other retail shopper and buy the least. aiRA shows where the shop margin is and builds the move.
+
+Retail
+
+Convenience & Fuel
+
+## The volume is at the pump. The margin is inside.
+
+A customer who only ever buys fuel can be a large number in the accounts and close to nothing in profit. aiRA reads the warehouse you already have, answers in plain language with the reasoning shown, and hands back the segment or the journey already built.
+
+Book a working session
+
+See use cases
+
+The shape of it
+
+### Two minutes, twice a week, every week.
+
+Four things about forecourt data that make a generic analytics answer the wrong answer.
+
+#### Frequency
+
+The highest in retail, attached to the smallest baskets in retail. Several visits a week, a couple of items each, and the whole decision made in under two minutes.
+
+#### Margin
+
+Fuel moves the volume and the shop makes the money. Ranking customers by spend puts the least profitable ones at the top, which is why fuel volume is a misleading loyalty metric.
+
+#### Seasonality
+
+The clock matters more than the calendar. Morning coffee, lunch, the evening top-up and the weekend trip are four different businesses running through one site.
+
+#### What the data misses
+
+The link between the pump and the till. Fuel-only transactions are often anonymous, so the same person can appear as a loyal member inside the shop and a stranger on the forecourt.
+
+The questions
+
+### Asked in convenience and fuel.
+
+Five real shapes of ask in this category's vocabulary. Each comes back answered, with the reasoning shown and the move built, waiting on approval.
+
+Which sites under-performed the national coffee promotion, and what do they have in common?
+
+Ad hoc analytics
+
+What is a fuel-only customer worth against one who also shops inside?
+
+Advanced analytics
+
+Which members have dropped from four visits a week to one?
+
+Predictive models
+
+Find the members who buy fuel every week and have never bought anything inside.
+
+Audience builder
+
+Draft the offer that gets the fuel-only group through the door, and show me the margin first.
+
+Journey orchestration
+
+What it runs here
+
+### Fifteen things aiRA runs on forecourt data.
+
+In the order you would actually use them, with what each one gives back.
+
+01
+
+#### Analyse
+
+See what is happening, and why.
+
+RCA Deep Dive
+
+The real reasons fill-ups or shop visits changed, site by site.
+
+Attach-rate Analysis
+
+Which drivers also come inside, at which hour, and which never do.
+
+Fleet Profiling
+
+The volume and the value behind each fleet account.
+
+Fraud Detection
+
+Spots unusual pump and points activity before it compounds.
+
+Data Quality Review
+
+Cleans pump, app and card data so the three agree on one customer.
+
+02
+
+#### Decide
+
+Pick the offer and the audience.
+
+Campaign Strategy
+
+Picks the drivers and the fill incentive that works, with the reasoning shown.
+
+Fill-frequency Reward
+
+Earn per litre or per visit, modelled before it is set.
+
+Fuel-grade Upsell
+
+Incentives built to move a driver up a grade.
+
+C-store Attach Offer
+
+Bundles the fill with what is inside, priced on real margin.
+
+Fleet Tiering
+
+Bigger rewards for bigger accounts, sized against what each one actually burns.
+
+03
+
+#### Act
+
+Launch it. You approve before it goes live.
+
+Promotions
+
+Earn rules and app or card auto-earn, ready to approve.
+
+Location Targeting
+
+Offers by station and by route rather than nationally.
+
+Fleet Loyalty
+
+B2B rewards, and the accounts worth aiming them at.
+
+Campaigns
+
+One message across every channel a driver uses.
+
+Win-back Journey
+
+A flow that triggers when the fill-ups stop.
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Department & Discount
+
+URL: https://askaira.ai/solutions/retail/department-discount
+
+> The customer who shops across departments belongs to nobody's report. aiRA answers what department and discount teams ask about them.
+
+Retail
+
+Department & Discount
+
+## Every department thinks it owns them.
+
+The customer who crosses the store is the most valuable one you have, and the one your reporting is least able to see. aiRA reads the warehouse you already have, answers in plain language with the reasoning shown, and hands back the segment or the journey already built.
+
+Book a working session
+
+See use cases
+
+The shape of it
+
+### Your best customer belongs to no department.
+
+Four things about department and discount data that make a generic analytics answer the wrong answer.
+
+#### Frequency
+
+Regular, but never the same trip twice. One customer arrives for a birthday present, a school uniform and a set of towels, and each visit reads like a different person in the data.
+
+#### Margin
+
+Thin and highly mixed. Margin varies more between your own departments than between you and a competitor, so a growing basket can still be a shrinking contribution.
+
+#### Seasonality
+
+A few weeks carry most of the year. A large share of it lands in a handful of weeks, and the rest of the calendar is judged mostly on whether it set those weeks up.
+
+#### What the data misses
+
+The shopper across departments. Buying is organised by department and so is the reporting, so the customer who crosses is the one no report is built to find and no budget is built to win.
+
+The questions
+
+### Asked in department and discount retail.
+
+Five real shapes of ask in this category's vocabulary. Each comes back answered, with the reasoning shown and the move built, waiting on approval.
+
+Give me last week by department, like for like, adjusted for ranges we no longer carry.
+
+Ad hoc analytics
+
+Run a basket analysis across departments: which pairs actually travel together?
+
+Advanced analytics
+
+Which customers have dropped a department they used to buy every quarter?
+
+Predictive models
+
+Find the customers who shop three or more departments, and size them.
+
+Audience builder
+
+Draft the cross-department offer for single-department regulars and show the margin first.
+
+Journey orchestration
+
+Proof
+
+### A multi-category retailer, running promotions without engineering.
+
+Promotion creation time cut in half, with no configuration errors across the period.
+
+- 50% Reduction in promotion creation time
+- 20+ Promotional templates a month, built without engineering
+- 30 min Saved on every test-to-production migration
+- Zero Configuration errors across the period
+
+Multi-category consumer superapp. 20.6 million active customers, more than 500 stores.
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Other Retail
+
+URL: https://askaira.ai/solutions/retail/other-retail
+
+> Electronics, marketplaces, D2C and specialty formats sell different things to customers with the same questions. aiRA answers them and builds the move.
+
+Retail
+
+Other Retail
+
+## Different catalogues. The same questions.
+
+Electronics, marketplaces, D2C and the specialty formats each run a different model, and all of them need to know which customers are worth keeping. aiRA reads the warehouse you already have, answers in plain language with the reasoning shown, and hands back the segment or the journey already built.
+
+Book a working session
+
+See use cases
+
+The shape of it
+
+### The model decides what a good customer is.
+
+Four things these formats have in common that make a generic analytics answer the wrong answer.
+
+#### Frequency
+
+No single pattern, which is the point. Electronics buy on long replacement cycles, a marketplace sees the same customer weekly, and a subscription sees them without a decision being made at all.
+
+#### Margin
+
+Set by the model more than the product. A marketplace take rate, a hardware margin and a rental contract are three different businesses with three different ideas of a good customer.
+
+#### Seasonality
+
+Launches and sale events set the peaks. The peak follows a product or a sale event, and it can move by weeks from one year to the next.
+
+#### What the data misses
+
+Usually the join. Multi-brand groups, marketplaces and D2C lines tend to hold the same customer in more than one place, so the first honest answer needs two systems reconciled before it exists.
+
+The questions
+
+### Asked across the rest of retail.
+
+Five real shapes of ask from retailers outside the big categories. Each comes back answered, with the reasoning shown and the move built, waiting on approval.
+
+Which of last month's campaigns delivered incremental revenue rather than pulling it forward?
+
+Ad hoc analytics
+
+Model what a change to the reward threshold would do to redemption and to margin.
+
+Advanced analytics
+
+Which customers are approaching the end of a normal replacement cycle for what they bought?
+
+Predictive models
+
+Find the customers who bought the previous generation and have not upgraded.
+
+Audience builder
+
+Draft the upgrade offer for that group and show me the margin before it sends.
+
+Journey orchestration
+
+Proof
+
+### A consumer durables brand, against a target already tripled.
+
+A one-month push delivered 38 crore against a 35 crore target that was already three times the previous year.
+
+- 38 Cr Delivered against a 35 crore target
+- 3x The target itself, against the prior year
+- 50% Less campaign creation time
+- Zero Configuration errors across the push
+
+Electrical and consumer durables retailer, India.
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Events
+
+URL: https://askaira.ai/events
+
+> The Future of AI in Customer Analytics, live across the US: hands-on sessions for marketing, CRM, analytics and ecommerce teams. Next: New York, 3 Dec.
+
+aiRA by Capillary presents
+
+## The Future of AI in Customer Analytics
+
+Live across US
+
+- Sep 29 Nashville, TN (completed)
+- Nov 05 Los Angeles, CA (completed)
+- Nov 09 Chicago, IL (completed)
+- Nov 12 Dallas, TX (completed)
+
+Dec 03 New York, NY
+
+2027 · New York · Atlanta · San Francisco · Los Angeles
+
+### All events
+
+All Upcoming Past
+
+Organised by From Day One
+
+Upcoming Conference + Panel From Day One NYC Downtown: Marketing: Thu 3 Dec · 8:30 AM ET New York, NY Event details
+
+An Adobe event
+
+Live demo + Happy hour Journey Optimizer Loyalty Tour: Dallas: Thu 12 Nov · 2:00 PM CT Dallas, TX View event recap
+
+In association with The BIG Handshake Loyalty Chicago
+
+Workshop + Dinner The Future of AI in Customer Analytics: Chicago: Mon 9 Nov · 6:00 PM CT Chicago, IL View event recap
+
+Organised by From Day One
+
+Conference + Workshop From Day One Los Angeles: Marketing: Thu 5 Nov · 8:30 AM PT Los Angeles, CA View event recap
+
+Product Roadmap Agentic workflows in aiRA: Wed 30 Sep · 3:30 PM CT Nashville, TN View event recap
+
+Product Roadmap From answers to action: aiRA as your always on growth engine: Tue 29 Sep · 5:00 PM CT Nashville, TN View event recap
+
+Workshop + Lunch The AI Analytics Workshop: Turn Customer Data Into Decisions: Tue 29 Sep · 10:00 AM CT Nashville, TN View event recap
+
+Presented by The Product Folks
+
+Workshop + Dinner Inside the Best Consumer Retention & Growth Playbooks [Workshop]: Wed 5 Aug · 5:30 PM IST Bengaluru, KA View event recap
+
+### Meet the speakers.
+
+RaceTrac
+
+Katherine Youngblood Senior Marketing Manager, Loyalty:
+
+Walgreens
+
+Charlie Nahra Formerly Senior Director of Product Management:
+
+NASCAR
+
+Donald Baal Managing Director, Product Marketing:
+
+Hertz
+
+Ryan Mitchell Senior Director of Partnerships:
+
+ADAC SE
+
+Joost Greve Managing Director, Loyalty & Customer Engagement:
+
+#### Our partners.
+
+The organisers, hosts and community partners behind the tour’s stops.
+
+Adobe
+
+Accenture
+
+From Day One
+
+The BIG Handshake Loyalty Chicago
+
+The Product Folks
+
+North American Loyalty Association
+
+### Bring the tour to your city.
+
+The Future of AI in Customer Analytics
+
+Coming to a city near you.
+
+### From past events.
+
+A fireside chat on the Captivate 2026 stage, between an aiRA banner and the Catalyzing Growth welcome banner
+
+A speaker addressing the room from the Captivate stage
+
+An attendee typing a question into aiRA on an iPad
+
+Three attendees laughing at a table with tablets open
+
+A panel discussion on stage beside an aiRA banner
+
+A full room raising hands during a session at Captivate 2026
+
+A small round-table session beside an aiRA banner
+
+Attendees talking at the evening reception
+
+The full room at round tables during the Bengaluru session
+
+Attendees gathered round a laptop, working through an exercise together
+
+A table of attendees following along on a laptop
+
+An aiRA tote bag printed with Ask, Think, Act
+
+A speaker presenting the session's three takeaways on screen
+
+An attendee receiving an aiRA tote on stage
+
+Attendees talking over dinner after the session
+
+---
+
+# From Day One NYC Downtown: Marketing
+
+URL: https://askaira.ai/events/from-day-one-nyc-downtown-marketing
+
+> New York · Thursday, December 3, 2026. From Day One's conference for marketing, sales, advertising and CX leaders, with aiRA by Capillary on stage.
+
+Events
+
+New York
+
+A From Day One conference
+
+With aiRA by Capillary
+
+Conference Panel
+
+## NYC Downtown Live 2026: Marketing
+
+Navigating the AI Era: Find and Keep Your Customers in the New Battle for Attention.
+
+Date
+
+Thursday 3 December 2026
+
+Time
+
+8:30 AM to 5:30 PM ET
+
+Venue
+
+Convene 555, SoHo
+
+Our session
+
+A panel seat
+
+Apply to attend through From Day One
+
+Apply to attend
+
+### About Event
+
+Organised by
+
+From Day One
+
+A conference series and media outlet on how companies foster stronger relationships with their employees, customers and communities. See fromdayone.com.
+
+#### The topic
+
+Navigating the AI Era: Find and Keep Your Customers in the New Battle for Attention
+
+The days of the customer coming to you are going away. At a time of diffused attention, AI and other new technology give marketers powerful tools for getting to where the customers are, and to better appreciate what appeals to them. New approaches can show marketers where, when, and why prospective customers are making their decisions. Since human agency will always be a factor, how can marketers using algorithms also take into account the unique personal factors that go into these choices?
+
+At our conference of leaders in marketing, sales, advertising, and customer experience, we’ll explore how to blend technology with empathy to stay in tune with shifting customer sentiment on factors like value, performance, trust, prestige, and authenticity. How can marketers more accurately identify exactly what’s working, and what’s not? We’ll probe emerging methods across the diversity of customer relationships, whether it’s B2C, B2B, B2B2C, or all of the above, to find out how companies can build stronger bonds with their shoppers, partners, and communities.
+
+#### aiRA at the conference
+
+aiRA by Capillary joins the speaker line-up on one of the day’s panels. From Day One has not published the schedule yet; the panel and its time follow when it does.
+
+#### The themes
+
+- Creative, Results-Oriented Storytelling That Connects
+- AI in Marketing: Scaling Personalization Without Losing the Human Touch
+- Data-Driven Marketing, Done Right: Maximizing Insights While Respecting Privacy
+- Effective Marketing in Lean Times: Creative Approaches to Delivering Value
+- Navigating the Martech Maze: Selecting the Right Tools and Technologies
+- The Fruitful Feedback Loop: Using Customer Experience to Improve Marketing
+- Brand vs. Demand: Optimizing Long-Term Equity and Short-Term Performance
+- Creating a Multi-Channel Approach to Modern Marketing
+- Building Authentic Partnerships That Resonate
+- Brand Authenticity and Purpose: Aligning Values With Marketing Strategy
+
+#### Who’s speaking
+
+- Christina Panos Chief Marketing Officer, Corcoran
+- Carlos Ricardo Head of Integrated Marketing Campaigns, MSCI
+- Fell Gray Chief Marketing Officer, GLG
+- Neal Patrick Vice President, Marketing and Customer Analytics, L’Occitane
+- Sherry Pitkofsky SVP, Marketing, The E.W. Scripps Company
+- Justin Ollivierre AVP, Brand Engagement (La Roche-Posay), L’Oréal
+- Michael Peroutka Head of AdTech & Ad Sales, Gopuff
+- Lydia Dishman SVP, Content Strategy, Narrative and Thought Leadership, Method Communications
+- Bethany Holloway Global Head of Field Marketing, LHH
+- Khan Smith Chief Product Officer, Kana.ai
+- John Roa Chief AI Officer and GM, Raptive Intelligence
+- Diane Sadowski-Joseph Co-Founder, Clarinet
+- Stephanie McArthur Sr. Principal, GTM & ABX Expert, Demandbase
+- Marjorie McCarthy Chief Marketing Officer, ISS
+- George Huff CEO, Opal
+- Paul Gottsegen Chief Marketing Officer, ISG
+
+The line-up is From Day One’s and may change; see the conference page for the latest.
+
+NYC Downtown Live 2026: Marketing, a From Day One conference. New York, December 3, 2026, aiRA on the panel, over the New York skyline in the tour tint.
+
+#### When and where
+
+Date
+
+Thursday 3 December 2026
+
+Time
+
+8:30 AM to 5:30 PM ET
+
+Venue
+
+Convene 555, 555 Broadway, New York, NY 10012
+
+Our session
+
+A panel seat
+
+Attend
+
+Apply through From Day One
+
+Open in Google Maps
+
+#### Organised By
+
+- From Day One Conference organiser
+- aiRA by Capillary Panel
+
+#### Share this event
+
+### From past events.
+
+A fireside chat on the Captivate 2026 stage, between an aiRA banner and the Catalyzing Growth welcome banner
+
+A speaker addressing the room from the Captivate stage
+
+An attendee typing a question into aiRA on an iPad
+
+Three attendees laughing at a table with tablets open
+
+A panel discussion on stage beside an aiRA banner
+
+A full room raising hands during a session at Captivate 2026
+
+A small round-table session beside an aiRA banner
+
+Attendees talking at the evening reception
+
+The full room at round tables during the Bengaluru session
+
+Attendees gathered round a laptop, working through an exercise together
+
+A table of attendees following along on a laptop
+
+An aiRA tote bag printed with Ask, Think, Act
+
+A speaker presenting the session's three takeaways on screen
+
+An attendee receiving an aiRA tote on stage
+
+Attendees talking over dinner after the session
+
+---
+
+# Journey Optimizer Loyalty Tour: Dallas
+
+URL: https://askaira.ai/events/ai-analytics-workshop-dallas
+
+> Dallas · Thursday, November 12, 2026. An invitation-only afternoon on AI-first loyalty orchestration in practice, with Capillary, Accenture and Adobe.
+
+Events
+
+Dallas
+
+Adobe
+
+With Accenture and Capillary
+
+Live demo Happy hour
+
+## Journey Optimizer Loyalty Tour: Dallas
+
+Join us for an exclusive, invitation-only afternoon exploring what a modern, AI-first approach to loyalty orchestration looks like in practice.
+
+Date
+
+Thursday 12 November 2026
+
+Time
+
+2:00 to 5:00 PM CT
+
+Venue
+
+Dallas, TX
+
+With
+
+Happy hour and networking
+
+This event has ended
+
+See upcoming events
+
+### About Event
+
+In partnership with
+
+Adobe
+
+Accenture
+
+#### What is the Journey Optimizer Loyalty Tour?
+
+Join us for an exclusive, invitation-only afternoon exploring what a modern, AI-first approach to loyalty orchestration looks like in practice. Hear directly from Capillary, Accenture, and Adobe on where today’s loyalty programs are breaking down and the strategic decisions brands need to make now, then see it in action with a live walkthrough of Adobe Journey Optimizer Loyalty. Enjoy presentations from industry thought leaders, a live demo of Adobe Journey Optimizer Loyalty, and a happy hour to network with peers.
+
+This event is open to current and prospective Adobe customers: business owners and practitioners who own their loyalty and customer engagement programs. This event is not available to Adobe employees or partners.
+
+#### What you’ll get out of it
+
+- Get a candid on what’s breaking in loyalty today, and where your organization needs to place its bets next
+- See Adobe Journey Optimizer Loyalty live, with a “day in the life” walkthrough of how a loyalty marketer actually works inside the product
+- Join a cross-industry panel of loyalty, systems integrator, and Adobe strategy leaders on how brands are approaching loyalty modernization
+- Go deeper in a dedicated strategy session with Accenture & Capillary on the next wave of loyalty innovation
+- Network with peers, partners, and product experts over happy hour
+
+Journey Optimizer Loyalty Tour, with Adobe, Accenture and Capillary. Dallas, November 12, 2026, 2:00 to 5:00 PM CT, live demo and happy hour, over the Dallas skyline in the tour tint.
+
+#### When and where
+
+Date
+
+Thursday 12 November 2026
+
+Time
+
+2:00 to 5:00 PM CT
+
+Venue
+
+Dallas, TX
+
+With
+
+Happy hour and networking
+
+Seats
+
+Approval required
+
+Open in Google Maps
+
+#### Hosted By
+
+- Irene B
+- Hardik Gupta
+- aiRA by Capillary
+
+#### Share this event
+
+### From past events.
+
+A fireside chat on the Captivate 2026 stage, between an aiRA banner and the Catalyzing Growth welcome banner
+
+A speaker addressing the room from the Captivate stage
+
+An attendee typing a question into aiRA on an iPad
+
+Three attendees laughing at a table with tablets open
+
+A panel discussion on stage beside an aiRA banner
+
+A full room raising hands during a session at Captivate 2026
+
+A small round-table session beside an aiRA banner
+
+Attendees talking at the evening reception
+
+The full room at round tables during the Bengaluru session
+
+Attendees gathered round a laptop, working through an exercise together
+
+A table of attendees following along on a laptop
+
+An aiRA tote bag printed with Ask, Think, Act
+
+A speaker presenting the session's three takeaways on screen
+
+An attendee receiving an aiRA tote on stage
+
+Attendees talking over dinner after the session
+
+---
+
+# The Future of AI in Customer Analytics: Chicago
+
+URL: https://askaira.ai/events/ai-analytics-workshop-chicago
+
+> Chicago · Monday, November 9, 2026 · 6:00 to 9:00 PM. What if your customer data could answer your questions before the dashboard even loads?
+
+Events
+
+Chicago
+
+The BIG Handshake Loyalty Chicago
+
+With The BIG Handshake Loyalty and the North American Loyalty Association
+
+Workshop Dinner
+
+## The Future of AI in Customer Analytics: Chicago
+
+What if your customer data could answer your questions before the dashboard even loads?
+
+Date
+
+Monday 9 November 2026
+
+Time
+
+6:00 to 9:00 PM CT
+
+Venue
+
+LUXBAR 18 E. Bellevue Place, Chicago, IL 60611
+
+With
+
+Drinks, snacks and dinner
+
+This event has ended
+
+See upcoming events
+
+### About Event
+
+In association with
+
+The BIG Handshake Loyalty Chicago
+
+Loyalty’s friendliest meet-up: keynotes, debates and networking, the day after this workshop. See tbhchicago.com.
+
+Community partner
+
+North American Loyalty Association
+
+The loyalty, CRM and customer engagement membership association for the US and Canada; membership is free for brands.
+
+No waiting on an analyst. No SQL queue. No “let me pull that and get back to you.”
+
+Join us after work in Chicago for an evening on how AI is changing the way marketing, CRM, analytics, and ecommerce teams work with customer data. This isn’t another panel about the future of AI. You’ll hear from leaders who are already using it in customer analytics, ask them the hard questions, and see a live workshop on a real analytics problem, with drinks, snacks, and dinner along the way.
+
+#### What we’ll dig into
+
+- Going from a data question to an actionable finding in minutes, not days
+- Uncovering customer segments and behavioral patterns using plain language
+- Investigating the questions that matter most: engagement, redemption, retention, and growth
+- Making AI work alongside the analytics tools and workflows you already rely on
+- Closing the gap between “that’s an interesting insight” and “here’s what we’re doing about it”
+
+#### How the evening works
+
+Time What happens
+
+6:00 PM Welcome drinks: Arrive, grab a drink, and meet the other operators in the room.
+
+6:20 PM Intro and first Ask Me Anything: A quick welcome, then your first chance to put questions to a leader using AI in customer analytics.
+
+6:30 PM Workshop and live demo: We’ll work through a practical customer analytics challenge together and show how AI takes you from question to decision.
+
+7:00 PM Second round of drinks and snacks: Refill, mingle, and compare notes on what you just saw.
+
+7:30 PM Ask Me Anything, round two: More open conversation with our leaders, where the best questions of the night usually come out.
+
+7:50 PM Dinner and drinks: Sit down, settle in, and keep the conversation going until 9:00.
+
+Bring a colleague and stay for the whole evening.
+
+You’ll walk away with a clear picture of what changes when AI becomes part of your everyday analytics workflow, instead of one more tool sitting on the sidelines.
+
+#### Who should come
+
+Operators who turn customer signals into campaigns, across Marketing · CRM · Growth · Analytics & BI · Data · Ecommerce
+
+Seats are intentionally limited so everyone gets room to participate, experiment, and ask the hard questions.
+
+The Future of AI in Customer Analytics, live across US. Chicago, November 9, 2026, 6:00 to 9:00 PM CT, with The BIG Handshake Loyalty and NALA, over the Chicago skyline in the tour tint.
+
+#### When and where
+
+Date
+
+Monday 9 November 2026
+
+Time
+
+6:00 to 9:00 PM CT
+
+Venue
+
+LUXBAR 18 E. Bellevue Place, Chicago, IL 60611
+
+With
+
+Drinks, snacks and dinner
+
+Seats
+
+Approval required
+
+Open in Google Maps
+
+#### Hosted By
+
+- Jack Ready
+- Megan Fiorendino
+- Hardik Gupta
+
+#### Share this event
+
+### From past events.
+
+A fireside chat on the Captivate 2026 stage, between an aiRA banner and the Catalyzing Growth welcome banner
+
+A speaker addressing the room from the Captivate stage
+
+An attendee typing a question into aiRA on an iPad
+
+Three attendees laughing at a table with tablets open
+
+A panel discussion on stage beside an aiRA banner
+
+A full room raising hands during a session at Captivate 2026
+
+A small round-table session beside an aiRA banner
+
+Attendees talking at the evening reception
+
+The full room at round tables during the Bengaluru session
+
+Attendees gathered round a laptop, working through an exercise together
+
+A table of attendees following along on a laptop
+
+An aiRA tote bag printed with Ask, Think, Act
+
+A speaker presenting the session's three takeaways on screen
+
+An attendee receiving an aiRA tote on stage
+
+Attendees talking over dinner after the session
+
+---
+
+# From Day One Los Angeles: Marketing
+
+URL: https://askaira.ai/events/from-day-one-los-angeles-marketing
+
+> Los Angeles · Thursday, November 5, 2026. From Day One's conference for marketing, sales, advertising and CX leaders, with aiRA by Capillary on stage.
+
+Events
+
+Los Angeles
+
+A From Day One conference
+
+With aiRA by Capillary
+
+Conference Workshop
+
+## Los Angeles Live 2026: Marketing
+
+Navigating the AI Era: Find and Keep Your Customers in the New Battle for Attention.
+
+Date
+
+Thursday 5 November 2026
+
+Time
+
+8:30 AM to 5:30 PM PT
+
+Venue
+
+Hudson Loft, Los Angeles
+
+Our session
+
+Workshop, 11:35 AM to 12:20 PM PT
+
+This event has ended
+
+See upcoming events
+
+### About Event
+
+Organised by
+
+From Day One
+
+A conference series and media outlet on how companies foster stronger relationships with their employees, customers and communities. See fromdayone.com.
+
+#### The topic
+
+Navigating the AI Era: Find and Keep Your Customers in the New Battle for Attention
+
+The days of the customer coming to you are going away. At a time of diffused attention, AI and other new technology give marketers powerful tools for getting to where the customers are, and to better appreciate what appeals to them. New approaches can show marketers where, when, and why prospective customers are making their decisions. Since human agency will always be a factor, how can marketers using algorithms also take into account the unique personal factors that go into these choices?
+
+At our conference of leaders in marketing, sales, advertising, and customer experience, we’ll explore how to blend technology with empathy to stay in tune with shifting customer sentiment on factors like value, performance, trust, prestige, and authenticity. How can marketers more accurately identify exactly what’s working, and what’s not? We’ll probe emerging methods across the diversity of customer relationships, whether it’s B2C, B2B, B2B2C, or all of the above, to find out how companies can build stronger bonds with their shoppers, partners, and communities.
+
+#### aiRA at the conference
+
+aiRA by Capillary runs a workshop from 11:35 AM to 12:20 PM PT, one of three that run in parallel in that slot. From Day One has yet to publish its title.
+
+#### The day
+
+Time (PT) Session Room
+
+8:30 – 9:30 AM Breakfast: 1st Floor
+
+9:30 – 9:35 AM Opening Remarks: 2nd Floor
+
+9:35 – 10:00 AM Why Not Making Ads Can Be the Best Marketing (Fireside Chat): Dan Murphy, Liquid Death · moderated by Benjamin Diedering, BDX Media 2nd Floor
+
+10:00 – 10:25 AM The Single Player AI Trap: How AI is Making Marketing More Siloed, and the Only Way to Break Out (Thought Leadership Spotlight): George Huff, Opal 2nd Floor
+
+10:25 – 11:05 AM AI in Marketing: Scaling Personalization Without Losing the Human Touch (Panel): Boldyn, YouTube, Suvoda, Iterable and Audience Path by Dailymotion · moderated by Faith Pinho 2nd Floor
+
+11:05 – 11:35 AM Coffee Break: 1st Floor
+
+11:35 AM – 12:20 PM Workshop Our session: aiRA by Capillary
+
+11:35 AM – 12:20 PM Before You Scale: A Strategic Framework for AI Readiness in Marketing Operations (Workshop): Ariana Keil, Canto
+
+12:20 – 1:20 PM Lunch: 1st Floor
+
+1:20 – 2:05 PM Modern Market Research: Getting Closer to What Customers Actually Think (Panel): Teradata, Providence, Motive and Listen Labs · moderated by Stacy Perman, Los Angeles Times 2nd Floor
+
+2:05 – 2:30 PM A Thought Leadership Spotlight by Social Native: 2nd Floor
+
+2:30 – 3:00 PM Coffee Break: 1st Floor
+
+3:00 – 3:45 PM Brand Authenticity: Aligning Values and Expectations With Marketing Strategy (Panel): FOX, Getty Images, Henkel, GatherHQ and Writer · moderated by Nick Wolny, CNET
+
+3:45 – 4:10 PM Thought Leadership Spotlight: 2nd Floor
+
+4:10 – 4:35 PM Fireside Chat: 2nd Floor
+
+4:35 – 4:40 PM Closing Remarks: 2nd Floor
+
+4:40 – 5:10 PM Evening Reception: 1st Floor
+
+#### Who’s speaking
+
+- Dan Murphy SVP, Marketing, Liquid Death
+- Abhijeet Kumar Executive Director, Head of Marketing Analytics, Providence
+- Lucas Aragon SVP, Creative, FOX
+- Rachel Castro SVP, Business Banking Partnerships and Channel Growth, U.S. Bank
+- Pamela King Head of Growth Marketing for NFL Sunday Ticket, YouTube
+- Jeanetta Skorzewski SVP, Head of US Institutional and Retirement Marketing, PIMCO
+- Caroline Klaas Vice President of Marketing, Henkel
+- Anne Flanagan Vice President, Brand & Communications, Getty Images
+- Aditi Uppal Vice President, Corporate and Growth Marketing, Teradata
+- Brian Robertson Vice President of Marketing, Motive
+- Nick Wolny Managing Editor, CNET Group
+- Gabriel McIntosh Vice President, Digital Marketing, Suvoda
+- Benjamin Diedering Founder and CEO, BDX MEDIA
+- Stacy Perman Staff Writer, Los Angeles Times
+- Faith Pinho Journalist, Former reporter, Los Angeles Times
+- Brie Harvey Special Correspondent & Conference Host, From Day One
+- Priya Gill CMO, Iterable
+- Mayank Mehta CEO, Gather HQ
+- Jin Baik Head of Marketing, Listen Labs
+- Andrew Racine VP, Demand Generation & Growth, Writer
+- Jeannie Weaver Global Chief Marketing Officer, Boldyn Networks
+- Sean Black GM/SVP of Sales, Audience Path by Dailymotion
+- George Huff CEO, Opal
+- Ariana Keil Senior Growth Marketing Manager, Canto
+
+The line-up is From Day One’s and may change; see the conference page for the latest.
+
+Los Angeles Live 2026: Marketing, a From Day One conference. Los Angeles, November 5, 2026, aiRA workshop at 11:35 AM PT, over the Los Angeles skyline in the tour tint.
+
+#### When and where
+
+Date
+
+Thursday 5 November 2026
+
+Time
+
+8:30 AM to 5:30 PM PT
+
+Venue
+
+Hudson Loft, 1200 S Hope St, Los Angeles, CA 90015
+
+Our session
+
+Workshop, 11:35 AM to 12:20 PM PT
+
+Attend
+
+Apply through From Day One
+
+Open in Google Maps
+
+#### Organised By
+
+- From Day One Conference organiser
+- aiRA by Capillary Workshop
+
+#### Share this event
+
+### From past events.
+
+A fireside chat on the Captivate 2026 stage, between an aiRA banner and the Catalyzing Growth welcome banner
+
+A speaker addressing the room from the Captivate stage
+
+An attendee typing a question into aiRA on an iPad
+
+Three attendees laughing at a table with tablets open
+
+A panel discussion on stage beside an aiRA banner
+
+A full room raising hands during a session at Captivate 2026
+
+A small round-table session beside an aiRA banner
+
+Attendees talking at the evening reception
+
+The full room at round tables during the Bengaluru session
+
+Attendees gathered round a laptop, working through an exercise together
+
+A table of attendees following along on a laptop
+
+An aiRA tote bag printed with Ask, Think, Act
+
+A speaker presenting the session's three takeaways on screen
+
+An attendee receiving an aiRA tote on stage
+
+Attendees talking over dinner after the session
+
+---
+
+# Agentic workflows in aiRA
+
+URL: https://askaira.ai/events/agentic-workflows-in-aira
+
+> Capillary Captivate 2026, Nashville · September 30, 2026. Harsh Deo and Jack Ready on moving from tasks to agentic workflows in aiRA.
+
+Events
+
+Agentic workflows in aiRA
+
+Product Roadmap
+
+## Agentic workflows in aiRA
+
+The person with the problem is now the person who can solve it.
+
+Date
+
+Wednesday 30 September 2026
+
+Time
+
+3:30 to 3:45 PM CT
+
+Venue
+
+Nashville, TN
+
+Part of
+
+Capillary Captivate 2026
+
+Ryman Ballroom ABDE
+
+This event has ended
+
+See upcoming events
+
+### About the talk
+
+On Day 2 of Captivate 2026 in Nashville, Harsh Deo and Jack Ready took the stage with one line of travel: from tasks to agentic workflows. It started with what loyalty teams are already building for themselves with aiRA, Capillary’s AI agent. It ended with where aiRA is headed next: running a whole job end to end, across your teams and systems, with your approvals built in.
+
+#### It starts with apps
+
+The first step is already here. With aiRA, teams describe what they want in the words they’d use with a colleague. No form, no spec, no ticket. What comes back is a working app or dashboard their team can open.
+
+Between July 3 and September 20, 2026, teams built about 500 apps and dashboards, with around 270 shared and live. 59% were built by marketers, not developers.
+
+#### Next: agentic workflows
+
+An app is the small version of the idea. You still open it, and it does one thing the same way every time. Agentic workflows apply the same idea to work that doesn’t fit on a screen: one instruction, the whole sequence, with your approval inside it.
+
+#### The day at Captivate
+
+Wednesday 30 September · all times CDT (event local time)
+
+Time Session Room
+
+8:00 – 8:45 AM Breakfast: The Cascades
+
+8:45 – 9:00 AM Setting the stage for Day 2: Ryman Ballroom ABDE
+
+9:00 – 9:45 AM The Balanced Loyalty Quotient Report, 2026: The Half You're Missing: Don Smith (Capillary) Ryman Ballroom ABDE
+
+9:45 – 10:30 AM Panel · Global Loyalty, Local Lessons: What Markets Can Learn from Each Other: Will Powers (The Cheesecake Factory), Eugene Macey (Simon-Kucher), Diego Higuera (Arcos Dorados / McDonald's) · Moderator: JP Lips (Capillary) Ryman Ballroom ABDE
+
+10:30 – 10:45 AM Coffee Break & BLQ Report Handouts:
+
+10:45 – 11:00 AM Spin, Streak, Win: How Marketing Ships Loyalty Experiences in Minutes: Balaji Vanjinathan & Bill Swift (Capillary) Ryman Ballroom ABDE
+
+11:00 – 11:20 AM Customer Showcase · Blain's: Aly Blawat (Blain's Farm & Fleet) Ryman Ballroom ABDE
+
+11:20 – 11:40 AM Customer Showcase · Hertz: Ryan Mitchell (Hertz) Ryman Ballroom ABDE
+
+11:40 AM – 12:00 PM ValueCraft: Crafting sustainable market value: Bala Visalatha (HDS Global) Ryman Ballroom ABDE
+
+12:00 – 1:00 PM Lunch & Networking: Foyer
+
+1:00 – 1:15 PM Product Intro · Rewards+: Alan Zrado (Capillary) Ryman Ballroom ABDE
+
+1:15 – 1:55 PM Panel · Beyond Points: Partnerships, Ecosystems & Rewards Customers Actually Value: Katie Dalton (Audience Rewards), Aaron Dauphinee (The Wise Marketer), Jacob Pullia (Shark Ninja) · Moderator: Dena Escobedo (Capillary) Ryman Ballroom ABDE
+
+1:55 – 2:15 PM Customer Showcase · ADAC: Joost Greve (ADAC) Ryman Ballroom ABDE
+
+2:15 – 3:00 PM Panel: What Healthcare Can Teach Every Brand About Human Behavior: Tamara Bruns (CalOptima Health), Bridget Harper (BCH Marketing & Design), Mel Slade · Moderator: Susan Miller (Capillary) Ryman Ballroom ABDE
+
+3:00 – 3:15 PM Launch of Empower+: Susan Miller (Capillary) Ryman Ballroom ABDE
+
+3:15 – 3:30 PM Coffee Break:
+
+3:30 – 3:45 PM Agentic workflows in aiRA This session: Harsh Deo & Jack Ready (Capillary) Ryman Ballroom ABDE
+
+3:45 – 4:30 PM Panel · AI in Marketing: Separating What's Real vs. What's Hype: Donald Baal (NASCAR), Ryan Mitchell (Hertz), Eric Pace (The Remade Agency), Sumit Kumar (Capillary) · Moderator: Siddhant Jain (Capillary) Ryman Ballroom ABDE
+
+4:30 – 5:00 PM Loyalty as a Growth Catalyst: Showcasing Innovation Across Capillary Clients: Don Smith (Capillary) Ryman Ballroom ABDE
+
+5:00 – 6:30 PM Networking Happy Hour · Bandana & Bolo Tie Bar Experience: Ryman Ballroom ABDE
+
+7:00 – 10:30 PM Whiskey River Saloon · Dinner, Drinks & Country Music: Transportation arranged Whiskey River Saloon, Downtown Nashville
+
+#### Speakers at Captivate 2026
+
+- Cooper Manning Keynote Speaker
+- Ryan Mitchell Senior Director of Partnerships, Hertz
+- Donald Baal Managing Director, Product Marketing, NASCAR
+- Joost Greve Managing Director, Loyalty & Customer Engagement, ADAC SE
+
+#### When and where
+
+Date
+
+Wednesday 30 September 2026
+
+Time
+
+3:30 to 3:45 PM CT
+
+Venue
+
+Nashville, TN
+
+Part of
+
+Capillary Captivate 2026
+
+Room
+
+Ryman Ballroom ABDE
+
+Open in Google Maps
+
+#### Hosted By
+
+- Harsh Deo
+- Jack Ready
+
+#### Share this event
+
+### From the room.
+
+At Capillary Captivate 2026, Nashville.
+
+A fireside chat on the Captivate 2026 stage, between an aiRA banner and the Catalyzing Growth welcome banner
+
+A speaker addressing the room from the Captivate stage
+
+An attendee typing a question into aiRA on an iPad
+
+Three attendees laughing at a table with tablets open
+
+A panel discussion on stage beside an aiRA banner
+
+A full room raising hands during a session at Captivate 2026
+
+A small round-table session beside an aiRA banner
+
+Attendees talking at the evening reception
+
+---
+
+# From answers to action
+
+URL: https://askaira.ai/events/from-answers-to-action
+
+> Capillary Captivate 2026, Nashville · Tuesday, September 29, 2026 · 5:00 to 5:15 PM CT. Harsh Deo and Alexis Kvamme.
+
+Events
+
+From answers to action
+
+Product Roadmap
+
+## From answers to action: aiRA as your always on growth engine
+
+A talk at Capillary Captivate 2026, Nashville.
+
+Date
+
+Tuesday 29 September 2026
+
+Time
+
+5:00 to 5:15 PM CT
+
+Venue
+
+Nashville, TN
+
+Part of
+
+Capillary Captivate 2026
+
+Magnolia Mezzanine 9-10
+
+This event has ended
+
+See upcoming events
+
+### About the talk
+
+A fifteen-minute talk on Day 1 of Capillary Captivate 2026 in Nashville, the same day as the AI Analytics Workshop.
+
+From the Captivate 2026 agenda.
+
+See the day’s agenda
+
+#### The day at Captivate
+
+Tuesday 29 September · all times CDT (event local time)
+
+Time Session Room
+
+9:00 AM – 1:00 PM Customer Advisory Board (CAB): Invite only Ryman Studio 15
+
+10:00 – 11:30 AM aiRA Workshop: Get hands on with this AI agent for CRM & Analytics Teams: Capillary Product Team Magnolia Mezzanine 9-10
+
+12:00 – 2:00 PM Lunch for early attendees: Magnolia pre-function area
+
+3:30 – 4:00 PM Conference Kick-off by the CEO: Aneesh Reddy (Capillary) Magnolia Mezzanine 9-10
+
+4:00 – 5:00 PM Keynote · Cooper Manning: Cooper Manning, with Dena Escobedo & Jim Sturm Magnolia Mezzanine 9-10
+
+5:00 – 5:15 PM From answers to action: aiRA as your always on growth engine This session: Harsh Deo & Alexis Kvamme (Capillary) Magnolia Mezzanine 9-10
+
+5:15 – 6:00 PM Panel · What's Actually Working: Loyalty-enabled Growth in 2026: Lanna O'Connor (RaceTrac), Tom Carter (Adobe), Luke Estep (OSJL) · Moderator: Kunwar Keshav (Capillary) Magnolia Mezzanine 9-10
+
+6:00 – 6:30 PM The New Loyalty Economy: A Conversation with Bilt: Sam Bakhshandehpour (Bilt), Kunwar Keshav (Capillary) Magnolia Mezzanine 9-10
+
+6:30 – 7:00 PM Break, check-in and get ready for the evening:
+
+7:00 – 10:00 PM Networking Dinner & Entertainment: Live performance by Haley Bundy Crystal Gazebo, Gaylord Opryland
+
+#### Speakers at Captivate 2026
+
+- Cooper Manning Keynote Speaker
+- Ryan Mitchell Senior Director of Partnerships, Hertz
+- Donald Baal Managing Director, Product Marketing, NASCAR
+- Joost Greve Managing Director, Loyalty & Customer Engagement, ADAC SE
+
+#### When and where
+
+Date
+
+Tuesday 29 September 2026
+
+Time
+
+5:00 to 5:15 PM CT
+
+Venue
+
+Nashville, TN
+
+Part of
+
+Capillary Captivate 2026
+
+Room
+
+Magnolia Mezzanine 9-10
+
+Open in Google Maps
+
+#### Hosted By
+
+- Harsh Deo
+- Alexis Kvamme
+
+#### Share this event
+
+### From the room.
+
+At Capillary Captivate 2026, Nashville.
+
+A fireside chat on the Captivate 2026 stage, between an aiRA banner and the Catalyzing Growth welcome banner
+
+A speaker addressing the room from the Captivate stage
+
+An attendee typing a question into aiRA on an iPad
+
+Three attendees laughing at a table with tablets open
+
+A panel discussion on stage beside an aiRA banner
+
+A full room raising hands during a session at Captivate 2026
+
+A small round-table session beside an aiRA banner
+
+Attendees talking at the evening reception
+
+---
+
+# AI Analytics Workshop, Nashville
+
+URL: https://askaira.ai/events/ai-analytics-workshop-nashville
+
+> Nashville · September 29, 2026. What if your customer data could answer your questions without waiting for a dashboard, analyst, or SQL query?
+
+Events
+
+Nashville
+
+Workshop Lunch
+
+## The AI Analytics Workshop: Turn Customer Data Into Decisions
+
+What if your customer data could answer your questions without waiting for a dashboard, analyst, or SQL query?
+
+Date
+
+Tuesday 29 September 2026
+
+Time
+
+10:00 to 11:30 AM CT
+
+Venue
+
+Nashville, TN
+
+After
+
+Followed by lunch
+
+26 went
+
+This event has ended
+
+See upcoming events
+
+### About Event
+
+Join us for a hands-on workshop exploring how AI is changing the way marketing, CRM, analytics, and ecommerce teams work with customer data.
+
+This isn’t a panel about the future of AI. You’ll actually work through a real customer analytics problem, use aiRA, our on-demand insights and analytics agent to explore the data, uncover patterns, and turn those findings into actionable decisions.
+
+#### What we’ll explore
+
+- How AI can help teams move from data questions to actionable findings faster
+- How to uncover customer segments and behavioral patterns through natural language
+- How to investigate questions around customer engagement, redemption, retention, and growth
+- How modern AI can complement the analytics tools and workflows your team already uses
+- What it takes to move from an interesting insight to an action your team can actually take
+
+#### The experience
+
+We’ll work through a practical customer analytics challenge together, with guided exercises, live demonstrations, and hands-on exploration. The session runs 10:00 to 11:30 AM and is followed by lunch, so bring a colleague and stay for the conversation afterward.
+
+You’ll leave with a clearer understanding of what’s possible when AI becomes part of the everyday analytics workflow, not just another tool sitting on the sidelines.
+
+#### Who should attend?
+
+This workshop is designed for professionals working across:
+
+Marketing · CRM · Growth · Analytics & BI · Data · Ecommerce
+
+The session is intentionally hands-on and limited in size so there is room to participate, experiment, and ask questions.
+
+The AI Analytics Workshop: Turn Customer Data Into Decisions. Nashville, Tennessee, September 29, over the Nashville skyline at night, with the Capillary mark.
+
+#### When and where
+
+Date
+
+Tuesday 29 September 2026
+
+Time
+
+10:00 to 11:30 AM CT
+
+Venue
+
+Nashville, TN
+
+After
+
+Followed by lunch
+
+Attendance
+
+26 went
+
+Open in Google Maps
+
+#### Hosted By
+
+- Irene B
+- Hardik Gupta
+- aiRA by Capillary
+
+#### Share this event
+
+### From the room.
+
+At Capillary Captivate 2026, Nashville.
+
+A fireside chat on the Captivate 2026 stage, between an aiRA banner and the Catalyzing Growth welcome banner
+
+A speaker addressing the room from the Captivate stage
+
+An attendee typing a question into aiRA on an iPad
+
+Three attendees laughing at a table with tablets open
+
+A panel discussion on stage beside an aiRA banner
+
+A full room raising hands during a session at Captivate 2026
+
+A small round-table session beside an aiRA banner
+
+Attendees talking at the evening reception
+
+---
+
+# Retention & Growth Playbooks, Bengaluru
+
+URL: https://askaira.ai/events/retention-growth-playbooks-bengaluru
+
+> What are the best doing for retention and growth in 2026? How do they go from adoption to retention to revenue? Where does AI fit into their stack?
+
+Events
+
+Bengaluru
+
+Workshop Dinner
+
+## Inside the Best Consumer Retention & Growth Playbooks [Workshop]
+
+What are the best doing for retention and growth in 2026? How do they go from adoption to retention to revenue? Where does AI fit into their stack?
+
+Date
+
+Wednesday 5 August 2026
+
+Time
+
+5:30 to 9:30 PM IST
+
+Venue
+
+Bengaluru, India
+
+Presented by
+
+The Product Folks
+
+60 went
+
+This event has ended
+
+See upcoming events
+
+### About Event
+
+Presented by
+
+The Product Folks
+
+This room is for forward-thinking growth teams who want to level up their game. Who want to keep their customers coming back for more, and win-back the ones who don’t.
+
+In this workshop, product leaders from Capillary are going into the weeds of retention, revenue, and growth. They’ll take you through how the best consumer brands are identifying and converting customer signals into revenue.
+
+#### What to expect
+
+- Practical use cases across churn prevention, cross-sell, upsell, repeat purchase and win-back
+- Live AI workflows-from customer signals to activated campaigns in minutes
+- Seamless activation into platforms like Braze, Klaviyo, Snowflake, Databricks and more
+- AI-powered audience discovery and prioritization
+
+You’ll leave with new campaign ideas and use cases you can apply to your own customer base right away.
+
+And a network of sharp growth enthusiasts driving best practices in their organizations.
+
+#### About The Product Folks
+
+The Product Folks is one of the world’s largest volunteer-driven communities of product builders, leaders and founders who want to shape the future and grow together. We host events, mixers, dinners & more across 30+ cities globally.
+
+Limited to 30 seats.
+
+Registrations are subject to approval.
+
+Retention & Growth 2026: inside playbooks of the best consumer brands. Workshop + dinner, 5 August 2026, 5:30 PM onwards, with the Capillary mark.
+
+#### When and where
+
+Date
+
+Wednesday 5 August 2026
+
+Time
+
+5:30 to 9:30 PM IST
+
+Venue
+
+Bengaluru, India
+
+Presented by
+
+The Product Folks
+
+Attendance
+
+60 went
+
+Open in Google Maps
+
+#### Hosted By
+
+- Capillary Technologies
+- Irene B
+- Hardik Gupta
+- Hipin Jain
+- Eepsita Gupta
+
+#### Share this event
+
+### From the room.
+
+The full room at round tables during the Bengaluru session
+
+Attendees gathered round a laptop, working through an exercise together
+
+A table of attendees following along on a laptop
+
+An aiRA tote bag printed with Ask, Think, Act
+
+A speaker presenting the session's three takeaways on screen
+
+An attendee receiving an aiRA tote on stage
+
+Attendees talking over dinner after the session

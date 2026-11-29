@@ -54,10 +54,11 @@
     var rate = num(host.getAttribute('data-glyph-rate'), 0.03);
     var wait = num(host.getAttribute('data-glyph-interval'), 150);
 
-    /* Geist Mono, the drawn-illustration face. The glyph is drawn at three
-       quarters of the pitch so it sits inside its own cell with air around
-       it; at the 16px default that is 12px, the site's floor. */
-    var font = '500 ' + Math.round(cell * 0.75) + 'px "Geist Mono", ui-monospace, monospace';
+    /* The system monospace (29 Nov: Geist Mono is for section eyebrows
+       only; this matches --font-code in tokens.css). The glyph is drawn at
+       three quarters of the pitch so it sits inside its own cell with air
+       around it; at the 16px default that is 12px, the site's floor. */
+    var font = '500 ' + Math.round(cell * 0.75) + 'px ui-monospace, SFMono-Regular, Menlo, monospace';
     /* Read, not hard-coded: the host sets `color` to a token and this picks
        it up. Canvas does not resolve `currentColor` reliably, so it is
        resolved here and re-read whenever the box changes. */

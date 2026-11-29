@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <script>document.documentElement.classList.add('js')</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Restaurants &amp; QSR | aiRA</title>
@@ -12,7 +13,7 @@
        says what that page is. -->
   <meta property="og:title" content="Restaurants &amp; QSR | aiRA">
   <meta property="og:description" content="aiRA reads your POS, app and loyalty data, answers by daypart and location, then builds the win-back before a weekly regular becomes a lapsed one.">
-  <meta property="og:image" content="https://askaira.ai/assets/og/og-image.png">
+  <meta property="og:image" content="https://askaira.ai/assets/og/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="aiRA, the on-demand insights and analytics agent for customer data, shown beside its workspace: a question, the reasoning it ran, and the dashboard it built.">
@@ -22,12 +23,11 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Restaurants &amp; QSR | aiRA">
   <meta name="twitter:description" content="aiRA reads your POS, app and loyalty data, answers by daypart and location, then builds the win-back before a weekly regular becomes a lapsed one.">
-  <meta name="twitter:image" content="https://askaira.ai/assets/og/og-image.png">
+  <meta name="twitter:image" content="https://askaira.ai/assets/og/og-image.jpg">
   <link rel="icon" href="/assets/brand/aira-mark.svg" type="image/svg+xml">
-  <!-- Fonts load without blocking first paint (4 Oct, PageSpeed): the
-       stylesheet is preloaded and switched on when it lands; display=swap
-       already swaps text in when the files arrive. Weights trimmed to the
-       400..700 the CSS uses (Google Sans Flex 117KB to 82KB). -->
+  <!-- Fonts are self-hosted (22 Oct): @font-face sits at the top of
+       tokens.css with font-display: swap. They are deliberately NOT preloaded:
+       a preload made the font files compete with the CSS and measured slower. -->
 
   <link rel="stylesheet" href="/style/tokens.css">
   <link rel="stylesheet" href="/style/global.css">
@@ -37,14 +37,61 @@
 
   <script src="/js/components.js" defer></script>
   <script src="/js/reveal.js" defer></script>
-  <script src="/js/eyebrow-scramble.js" defer></script>
   <script src="/js/askstory.js" defer></script>
+  <!-- Breadcrumb + WebPage (26 Nov, technical audit, High: "Eighteen pages have no structured data at all"). Says machine-readably that this page is about aiRA (#app, the homepage product block) for this industry. Name and description are this page's own title and meta description: keep them in step. There is no /solutions hub page, so the trail is Home > industry. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://askaira.ai/solutions/restaurants-qsr#webpage",
+        "url": "https://askaira.ai/solutions/restaurants-qsr",
+        "name": "aiRA for Restaurants & QSR",
+        "description": "aiRA reads your POS, app and loyalty data, answers by daypart and location, then builds the win-back before a weekly regular becomes a lapsed one.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://askaira.ai/#website"
+        },
+        "about": {
+          "@id": "https://askaira.ai/#app",
+          "name": "aiRA"
+        },
+        "audience": {
+          "@type": "BusinessAudience",
+          "audienceType": "Restaurant and QSR brands"
+        },
+        "breadcrumb": {
+          "@id": "https://askaira.ai/solutions/restaurants-qsr#breadcrumb"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://askaira.ai/solutions/restaurants-qsr#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://askaira.ai/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Restaurants & QSR",
+            "item": "https://askaira.ai/solutions/restaurants-qsr"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body class="page-solutions page-industry">
 
   <div id="navbar-placeholder"></div>
 
-  <main>
+  <main id="main">
 
     <!-- ================= HERO ================= -->
     <section class="section hero-ind">
