@@ -1,0 +1,18 @@
+# Cloudflare Pages response headers for STATIC files (29 Nov, technical
+# audit, Low: "Static assets are cached for four hours with weak ETags").
+#
+# Pages does not apply this file to responses a Function serves, and since
+# the edge nav/footer change every page is one: page headers live in
+# functions/_middleware.js. This file only reaches what _routes.json keeps
+# away from Functions (/assets, /js, /style, /components).
+#
+# ONLY THE FONTS TAKE A LONG CACHE. A year-long immutable cache is safe only
+# for a file that never changes at its path, and the fonts are the one kind
+# of asset here that does not. CSS, JS and images are regularly replaced IN
+# PLACE (the NASCAR poster, the tour creatives, every stylesheet), and with
+# no build step there is no hashed filename to bust a long cache, so they
+# keep Pages' default (4 hours, revalidated). Giving them a long cache
+# needs versioned URLs, which is a build-step decision, not a header.
+
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable

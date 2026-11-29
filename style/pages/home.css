@@ -480,10 +480,9 @@
 .hero__asks-label {
   text-align: center;
   margin-bottom: var(--sp-4);
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   font-size: var(--t-mono);
   font-weight: 500;
-  letter-spacing: var(--tr-mono);
   line-height: 1;
   color: var(--brand);
 }
@@ -768,15 +767,15 @@
    grid and mech points h4s and the two feature-column h3s. The heading
    flexes only when it holds one, so V2/V3's icon-above markup keeps its
    stacked shape from the base rules. */
-.feat__mini h4:has(> .feat__icon),
-.price__tile h4:has(> .feat__icon),
+.feat__mini :is(h3, h4):has(> .feat__icon),
+.price__tile :is(h3, h4):has(> .feat__icon),
 .feat__title:has(> .feat__icon) {
   display: flex;
   align-items: center;
   gap: var(--sp-3);
 }
-.feat__mini h4 > .feat__icon,
-.price__tile h4 > .feat__icon,
+.feat__mini :is(h3, h4) > .feat__icon,
+.price__tile :is(h3, h4) > .feat__icon,
 .feat__title > .feat__icon {
   display: inline-flex;
   margin-bottom: 0;
@@ -791,13 +790,17 @@
 .section--inv .feat__icon { color: var(--primary-200); }
 
 .feat__title,
-.feat__mini h4 {
+.feat__mini :is(h3, h4) {
   font-size: var(--t-title-sm);
   font-weight: 600;
   letter-spacing: var(--tr-title);
   color: var(--ink);
   margin-bottom: var(--sp-2);
 }
+/* h4 to h3 (29 Nov, technical audit: heading levels skipped h2 to h4). The
+   h3 base rule sets line-height 1.22; these titles always inherited the
+   body line height as h4s, so they keep it. */
+.feat__mini :is(h3, h4) { line-height: inherit; }
 .feat__body {
   font-size: var(--t-body-sm);
   line-height: 1.65;
@@ -1234,10 +1237,10 @@
 
 .feat__stat-label {
   margin-top: var(--sp-2);
-  font-family: var(--font-mono);
+  font-family: var(--font-display);
   font-size: var(--t-mono);
-  font-weight: 500;
-  letter-spacing: var(--tr-mono);
+  font-weight: 600;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--ink-faint);
 }
@@ -1270,10 +1273,10 @@
   background: var(--surface-2);
   border: 1px solid var(--border);
   border-radius: var(--r-md) var(--r-md) 0 0;
-  font-family: var(--font-mono);
+  font-family: var(--font-display);
   font-size: var(--t-mono);
-  font-weight: 500;
-  letter-spacing: var(--tr-mono);
+  font-weight: 600;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--ink-3);
 }
@@ -1724,11 +1727,12 @@
 }
 /* Same anatomy as the questions grid and the mech points: 20px duotone
    icon, 16px/600 title, muted body. */
-.price__tile h4,
-.sec__tile h4 {
+.price__tile :is(h3, h4),
+.sec__tile :is(h3, h4) {
   font-family: var(--font-display);
   font-size: var(--t-title-sm);
   font-weight: 600;
+  line-height: inherit;
   letter-spacing: var(--tr-title);
   color: var(--ink-inv);
   margin-bottom: var(--sp-2);

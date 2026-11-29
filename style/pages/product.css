@@ -536,12 +536,12 @@
   color: var(--brand);
 }
 .feat__icon svg { width: 20px; height: 20px; }
-.feat__mini h4:has(> .feat__icon) {
+.feat__mini :is(h3, h4):has(> .feat__icon) {
   display: flex;
   align-items: center;
   gap: var(--sp-3);
 }
-.feat__mini h4 > .feat__icon { display: inline-flex; margin-bottom: 0; }
+.feat__mini :is(h3, h4) > .feat__icon { display: inline-flex; margin-bottom: 0; }
 .section--inv .feat__icon { color: var(--primary-200); }
 
 .feat__mini {
@@ -552,9 +552,10 @@
   padding-top: var(--sp-10);
 }
 .feat__mini > li { display: flex; flex-direction: column; }
-.feat__mini h4 {
+.feat__mini :is(h3, h4) {
   font-size: var(--t-title-sm);
   font-weight: 600;
+  line-height: inherit;
   letter-spacing: var(--tr-title);
   color: var(--ink);
   margin-bottom: var(--sp-2);
@@ -739,10 +740,10 @@
    rather than the standard. It is the eyebrow's own spec, so the row's type
    is the section's type. */
 .cert__name {
-  font-family: var(--font-mono);
+  font-family: var(--font-display);
   font-size: var(--t-mono);
-  font-weight: 500;
-  letter-spacing: var(--tr-mono);
+  font-weight: 600;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--ink-inv-3);
   text-align: center;
@@ -1037,6 +1038,13 @@
 /* Drawings sit ABOVE the dot layer: it is absolutely placed, so it would
    otherwise paint over any drawing that is not positioned itself. */
 .bento__fig--art > * { position: relative; }
+/* The move's focus card (Journey) is its lowest card, so its pane fades
+   later: the fade may take a drawing's tail, never the thing in focus
+   (29 Nov, docs/ILLUSTRATION.md 3). */
+.bento__fig--art:has(.omove) {
+  -webkit-mask-image: linear-gradient(to bottom, #000 90%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 90%, transparent 100%);
+}
 .bento__fig--art::before {
   content: '';
   position: absolute;
@@ -1079,10 +1087,15 @@
   white-space: nowrap;
   justify-content: space-between;
   gap: var(--sp-3);
-  font-family: var(--font-mono);
-  font-size: var(--t-mono);
+  /* Inter-family product face, not mono (29 Nov, docs/ILLUSTRATION.md 14:
+     mono only for data or code). */
+  font-size: var(--t-caption);
   color: var(--ink-faint);
 }
+/* The ticket's foot is skeleton (rule 3): the ticket is context, so only
+   its title and its state are words. */
+.oth__bar { display: block; height: 6px; width: 72px; border-radius: var(--r-pill); background: var(--slate-200); }
+.oth__bar--s { width: 44px; }
 .oth__ticket-t {
   margin: 6px 0 var(--sp-3) !important;
   font-size: var(--t-caption);
@@ -1090,10 +1103,9 @@
   color: var(--ink-3);
 }
 .oth__queued {
-  padding: 0 8px;
-  border-radius: var(--r-pill);
+  /* State is colour on the label, never a filled pill (rule 10). */
+  font-weight: 500;
   color: var(--hold);
-  background: var(--hold-bg);
 }
 
 /* NO CARD since 3 Oct (user: "show this message bubble as floaty, not in a
@@ -1136,6 +1148,15 @@
   box-shadow: var(--shadow-md);
 }
 .oth__a .chat__tool { margin: 0; }
+/* Neutral tool glyph: the brand is spent once, on the answer's line. */
+.oth__a .chat__tool-ic { color: var(--ink-3); }
+/* The KPI label is a label, not data, so it drops the shared mono caps. */
+.oth .chat__kpi-l {
+  font-family: inherit;
+  font-size: var(--t-caption);
+  letter-spacing: 0;
+  text-transform: none;
+}
 .oth__kpi {
   flex: 1;
   display: grid;
@@ -1175,9 +1196,11 @@
      (slate-200 on slate-100): at the card's own grey it vanished into it.
      The done rows take the card's grey, a step lighter, on the white
      panel. */
-  background: var(--slate-200);
-  border: 1px solid var(--border-strong);
-  border-radius: 22px;
+  /* A WHITE CARD with a hairline since 29 Nov (rule 9); the slate shell
+     and its inset panel are in git. */
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
   box-shadow: var(--shadow-md);
   font-family: var(--font-product);
   text-align: left;
@@ -1187,7 +1210,8 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 12px 16px 14px;
+  padding: 12px 16px 12px;
+  border-bottom: 1px solid var(--border);
   font-size: var(--t-body);
   font-weight: 600;
   color: var(--ink);
@@ -1204,8 +1228,6 @@
   display: grid;
   gap: 4px;
   padding: 8px;
-  background: var(--surface);
-  border-radius: 16px;
 }
 /* Every row is a toggle since 3 Oct (user: "these need to be interactive,
    so i can check uncheck any i like, with smooth animation"). The button
@@ -1230,7 +1252,7 @@
   cursor: pointer;
   transition: background-color 0.25s var(--ease);
 }
-.odata__item:hover { background: color-mix(in srgb, var(--surface-2) 55%, transparent); }
+.odata__item:hover .odata__t { color: var(--ink); }
 .odata__item:focus-visible { outline: 2px solid var(--brand); outline-offset: 1px; }
 .odata__d { font-size: var(--t-caption); color: var(--ink-3); font-variant-numeric: tabular-nums; }
 .odata__ck { width: 18px; height: 18px; overflow: visible; }
@@ -1257,8 +1279,8 @@
   background: linear-gradient(var(--ink-faint), var(--ink-faint)) no-repeat 0 55% / 0% 1px;
   transition: background-size 0.35s var(--ease), color 0.25s var(--ease);
 }
-/* Done: a grey ground, the ring green, the tick drawn, the words struck. */
-.odata__rows .is-done .odata__item { background: var(--surface-2); }
+/* Done: the ring green, the tick drawn, the words struck. No ground fill
+   (29 Nov, rule 10: state is colour on the label or edge). */
 .odata__rows .is-done .odata__ck circle { stroke: var(--approve); fill: var(--approve-bg); }
 .odata__rows .is-done .odata__ck path { stroke-dashoffset: 0; }
 .odata__rows .is-done .odata__t { color: var(--ink-3); background-size: 100% 1px; }
@@ -1268,6 +1290,10 @@
   40% { transform: scale(1.22); }
   to  { transform: scale(1); }
 }
+/* THE ONE THING IN FOCUS: the first open row is today's step, so its ring
+   takes the brand. Rows after it fade toward skeleton (rule 3). */
+.odata__rows .is-done + li:not(.is-done) .odata__ck circle { stroke: var(--brand); stroke-width: 1.6; }
+.odata__rows li:not(.is-done) + li:not(.is-done) .odata__item { opacity: 0.45; }
 @media (prefers-reduced-motion: reduce) {
   .odata__item, .odata__ck circle, .odata__ck path, .odata__t { transition: none; }
   .odata__rows .is-pop .odata__ck { animation: none; }
@@ -1293,23 +1319,24 @@
 }
 :where(.omove) p, :where(.omove) ol { margin: 0; padding: 0; list-style: none; }
 
-.omove__step--t { --acc: var(--tertiary-600);  --acc-bg: var(--tertiary-50); }
-.omove__step--p { --acc: var(--brand);         --acc-bg: var(--primary-50); }
-.omove__step--s { --acc: var(--secondary-500); --acc-bg: var(--secondary-50); }
+/* NEUTRAL OUTPUTS, ONE IN FOCUS since 29 Nov (docs/ILLUSTRATION.md 3 and
+   10): Answer and Segment are grey; the Journey, the move held for a
+   person's approval, is the one thing the brand marks. The three accent
+   ramps they wore are in git. */
+.omove__step { --acc: var(--ink-3); --acc-bg: var(--surface-2); }
+.omove__step--s { --acc: var(--brand); --acc-bg: var(--primary-50); border-color: var(--brand-line); }
 
-/* Wires: a grey base, then each branch's dashes in its accent. */
+/* Wires: 1px grey hairlines; only the Journey's branch carries the moving
+   brand dash. */
 .omove__wires { position: absolute; inset: 0; width: 100%; height: 100%; }
-.omove__w { stroke: var(--border-strong); stroke-width: 1.5; }
+.omove__w { stroke: var(--border-strong); stroke-width: 1; }
 .omove__dash { stroke-width: 1.5; stroke-dasharray: 6 26; stroke-linecap: round; }
-.omove__dash--t { stroke: var(--tertiary-600); }
-.omove__dash--p { stroke: var(--brand); }
-.omove__dash--s { stroke: var(--secondary-500); }
-/* The dashes travel toward the outputs. At rest (reduced motion) they
-   simply stand on the wire, which is how the reference draws them anyway. */
+.omove__dash--t, .omove__dash--p { display: none; }
+.omove__dash--s { stroke: var(--brand); }
+/* The dash travels toward the Journey. At rest (reduced motion) it simply
+   stands on the wire. */
 @media (prefers-reduced-motion: no-preference) {
   .omove__dash { animation: omove-flow 1.4s linear infinite; }
-  .omove__dash--p { animation-delay: -0.45s; }
-  .omove__dash--s { animation-delay: -0.9s; }
 }
 @keyframes omove-flow { to { stroke-dashoffset: -32; } }
 
@@ -1336,18 +1363,21 @@
 }
 .omove__src b { font-size: var(--t-body); font-weight: 600; line-height: 1.35; color: var(--ink); }
 
-/* The hub: aiRA, a white disc on the junction. */
+/* The hub: a SMALL BLACK TILE with the aiRA mark in white (29 Nov, rule
+   11), so the eye lands where the inputs meet. It was a white disc. */
 .omove__hub {
   position: absolute;
-  left: 210px;
-  top: 110px;
-  width: 60px;
-  height: 60px;
+  left: 214px;
+  top: 114px;
+  width: 52px;
+  height: 52px;
   display: grid;
   place-items: center;
-  border-radius: 50%;
+  border-radius: var(--r-md);
+  background: var(--black);
+  border-color: var(--black);
 }
-.omove__hub img { width: 26px; height: 26px; }
+.omove__hub img { width: 24px; height: 24px; filter: brightness(0) invert(1); }
 
 /* The three outputs, stacked on the right edge where the wires land. */
 .omove__steps {
@@ -1386,6 +1416,9 @@
 .omove__tx { display: grid; gap: 1px; min-width: 0; }
 .omove__tx b { font-size: var(--t-body); font-weight: 500; color: var(--ink); }
 .omove__d { font-size: var(--t-caption); color: var(--ink-3); white-space: nowrap; }
+/* Skeleton descriptors on the two outputs out of focus (rule 3). */
+.omove__bar { display: block; height: 6px; width: 92px; margin-top: 6px; border-radius: var(--r-pill); background: var(--slate-200); }
+.omove__step--s .omove__d { color: var(--brand-ink); }
 
 
 /* Zoomed to the well by width; the drawing never re-lays itself out. */
@@ -1421,6 +1454,10 @@
 }
 
 /* ---- The method: a dark query ---------------------------------------
+   KEPT DARK AND IN GEIST MONO, tabs included, by the user's call (29 Nov:
+   "darker terminal look was nice with color coded code and tabs can remain
+   geist mono here"): the one named exception to the white-card rule and to
+   Geist-Mono-for-eyebrows-only. A terminal is the real thing it draws.
    The one dark surface in the block. The two lines carrying the source and
    the assumption are lit. Its floating notes came off 3 Oct (user: "remove
    ometh__notes and make ometh larger"), and the panel took their room: 440
@@ -1522,7 +1559,7 @@
   left: 26px;
   top: 0;
   bottom: 37px;       /* stops where the last elbow turns */
-  border-left: 1.5px dashed var(--ink-faint);
+  border-left: 1px solid var(--ink-faint);   /* hairline, not dashed (29 Nov, rule 12); --border-strong vanished on the grey card */
 }
 .odom__row {
   --acc: var(--brand);
@@ -1542,13 +1579,14 @@
   top: calc(50% - 10px);
   width: 26px;
   height: 10px;
-  border-left: 1.5px dashed var(--ink-faint);
-  border-bottom: 1.5px dashed var(--ink-faint);
+  border-left: 1px solid var(--ink-faint);
+  border-bottom: 1px solid var(--ink-faint);
   border-bottom-left-radius: 10px;
 }
-.odom__row--t { --acc: var(--tertiary-600); }
-.odom__row--p { --acc: var(--brand); }
-.odom__row--s { --acc: var(--secondary-500); }
+/* Neutral icons since 29 Nov (rule 10); the first term is the one in
+   focus, so it alone takes the brand, on its icon and its edge. */
+.odom__row--t, .odom__row--p, .odom__row--s { --acc: var(--ink-3); }
+.odom__row:first-child { --acc: var(--brand); border-color: var(--brand-line); }
 .odom__ic { display: grid; flex: none; color: var(--acc); }
 .odom__ic svg { width: 20px; height: 20px; }
 .odom__tx { display: grid; gap: 1px; }
@@ -2118,10 +2156,10 @@
 .rollout__pill-k {
   display: block;
   margin-bottom: 2px;
-  font-family: var(--font-mono);
+  font-family: var(--font-display);
   font-size: var(--t-mono);
-  font-weight: 500;
-  letter-spacing: var(--tr-mono);
+  font-weight: 600;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--brand-ink);
 }
@@ -2210,10 +2248,10 @@
   align-items: center;
   gap: var(--sp-2);
   margin: 0;
-  font-family: var(--font-mono);
+  font-family: var(--font-display);
   font-size: var(--t-mono);
-  font-weight: 500;
-  letter-spacing: var(--tr-mono);
+  font-weight: 600;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--brand-ink);
 }

@@ -11,10 +11,9 @@
   <meta name="description" content="Your working session request is in. The aiRA team replies within one business day with a time for it.">
   <link rel="canonical" href="https://askaira.ai/book/thanks">
   <link rel="icon" href="/assets/brand/aira-mark.svg" type="image/svg+xml">
-  <!-- Fonts load without blocking first paint (4 Oct, PageSpeed): the
-       stylesheet is preloaded and switched on when it lands; display=swap
-       already swaps text in when the files arrive. Weights trimmed to the
-       400..700 the CSS uses (Google Sans Flex 117KB to 82KB). -->
+  <!-- Fonts are self-hosted (22 Oct): @font-face sits at the top of
+       tokens.css with font-display: swap. They are deliberately NOT preloaded:
+       a preload made the font files compete with the CSS and measured slower. -->
 
   <link rel="stylesheet" href="/style/tokens.css">
   <link rel="stylesheet" href="/style/global.css">
@@ -28,7 +27,7 @@
 
   <div id="navbar-placeholder"></div>
 
-  <main>
+  <main id="main">
 
     <!-- ================= CONFIRMATION ================= -->
     <!-- /book/thanks (4 Oct). The three steps restate /book's own promises

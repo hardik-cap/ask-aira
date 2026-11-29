@@ -113,13 +113,69 @@ const RETIRED = {
   '/catalysing-growth': '/',
   '/qsr-restaurants': '/solutions/restaurants-qsr',
   '/customers/nascar': '/',
-  '/solutions': '/#industries'
+  '/solutions': '/#industries',
+  /* The two homepage experiments and the style guide (29 Nov, technical
+     audit, Low: "Draft homepages and the style guide are live in
+     production"). Deleted from the site the same day; the style guide now
+     lives in the gitignored docs/ folder. Kept here so any old link lands
+     home instead of on the 404. */
+  '/index-v2': '/',
+  '/index-v3': '/',
+  '/style-guide': '/'
 };
 
-function retiredTarget(path) {
-  const key = path.toLowerCase().replace(/\.html$/, '').replace(/\/+$/, '') || '/';
-  return Object.prototype.hasOwnProperty.call(RETIRED, key) ? RETIRED[key] : null;
+function normalise(path) {
+  return path.toLowerCase().replace(/\.html$/, '').replace(/\/+$/, '') || '/';
 }
+
+function retiredTarget(path) {
+  const key = normalise(path);
+  if (Object.prototype.hasOwnProperty.call(RETIRED, key)) return RETIRED[key];
+  return null;
+}
+
+/* PAGE HEADERS (29 Nov, technical audit: "HSTS, CSP, X-Frame-Options and
+   Permissions-Policy are missing" and "The site cannot be discovered
+   through any agent protocol"). Set HERE rather than in _headers because
+   Cloudflare does not apply _headers to responses a Function serves, and
+   every page is one now. HSTS itself is switched on in the Cloudflare
+   dashboard (SSL/TLS > Edge Certificates), which covers every response.
+
+   - Link advertises llms.txt and the sitemap to agents that read headers.
+   - The CSP is REPORT-ONLY: it blocks nothing, it only logs violations in
+     the browser console. Watch the console on staging for a week (open the
+     video, the map, the /book form with Turnstile, an event page), then
+     rename the header to Content-Security-Policy to enforce it. The one
+     inline script on the site is the html.js line in every <head>; it is
+     allowed by its hash, so if that line ever changes the hash must be
+     recomputed:
+       printf "%s" "<script body>" | openssl dgst -sha256 -binary | base64
+     JSON-LD blocks are data, not script, and need no entry.
+   - Luma's checkout script is listed although no live page loads it today:
+     it comes back with the next Luma event.
+   - HTML responses no longer carry Pages' default
+     Access-Control-Allow-Origin: *, which a document never needs. */
+const CSP = [
+  "default-src 'self'",
+  "script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' https://challenges.cloudflare.com https://static.cloudflareinsights.com https://embed.lu.ma https://www.youtube.com https://s.ytimg.com",
+  "style-src 'self' 'unsafe-inline' https://embed.lu.ma",
+  "img-src 'self' data: https:",
+  "font-src 'self'",
+  "media-src 'self'",
+  "connect-src 'self' https://submit-form.com https://cloudflareinsights.com https://*.lu.ma",
+  "frame-src https://challenges.cloudflare.com https://www.google.com https://www.youtube.com https://www.youtube-nocookie.com https://luma.com https://lu.ma https://embed.lu.ma",
+  "form-action 'self' https://submit-form.com",
+  "frame-ancestors 'self'",
+  "base-uri 'self'",
+  "object-src 'none'"
+].join('; ');
+
+const PAGE_HEADERS = {
+  'Link': '</llms.txt>; rel="llms-txt"; type="text/plain", </sitemap.xml>; rel="sitemap"; type="application/xml"',
+  'X-Frame-Options': 'SAMEORIGIN',
+  'Permissions-Policy': 'camera=(), microphone=(), geolocation=(), browsing-topics=()',
+  'Content-Security-Policy-Report-Only': CSP
+};
 
 export async function onRequest({ request, next, env }) {
   const method = request.method;
@@ -142,6 +198,17 @@ export async function onRequest({ request, next, env }) {
     return new Response(null, { status, headers: { Location: dest.toString() } });
   }
 
+  /* /api/* is machine data (the tour poll's vote counts), and Semrush
+     already lists /api/tour-poll as a linked URL. Keep it out of every
+     index (technical audit, Low: "security.txt and a public API endpoint
+     are missing or exposed"). */
+  if (url.pathname.startsWith('/api/')) {
+    const r = await next();
+    const h = new Headers(r.headers);
+    h.set('X-Robots-Tag', 'noindex, nofollow');
+    return new Response(r.body, { status: r.status, statusText: r.statusText, headers: h });
+  }
+
   if (method !== 'GET' && method !== 'HEAD') return next();
 
   // Ask for the full page, never a 304: whether the visitor's copy is still
@@ -159,12 +226,17 @@ export async function onRequest({ request, next, env }) {
     p = await loadParts(env, new URL(request.url).origin);
   } catch (err) {
     console.error('[aira] edge components unavailable, serving placeholders', err);
-    return res;
+    const h = new Headers(res.headers);
+    h.delete('Access-Control-Allow-Origin');
+    for (const [k, v] of Object.entries(PAGE_HEADERS)) h.set(k, v);
+    return new Response(res.body, { status: res.status, statusText: res.statusText, headers: h });
   }
 
   const out = new Headers(res.headers);
   out.delete('Last-Modified');
   out.delete('Content-Length');
+  out.delete('Access-Control-Allow-Origin');
+  for (const [k, v] of Object.entries(PAGE_HEADERS)) out.set(k, v);
   const base = (res.headers.get('ETag') || '').replace(/^W\//, '').replace(/"/g, '');
   const etag = base ? 'W/"' + base + '-' + p.version + '"' : '';
   if (etag) out.set('ETag', etag); else out.delete('ETag');

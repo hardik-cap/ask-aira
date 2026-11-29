@@ -2,7 +2,8 @@
 #
 # Everything is crawlable. The pages that must not be indexed say so
 # themselves, in a robots meta tag, and that is deliberate rather than an
-# omission: /404, /style-guide, /index-v2 and /index-v3 all carry noindex.
+# omission: /404 and /book/thanks carry noindex. (/index-v2, /index-v3 and
+# /style-guide were deleted on 29 Nov and now 301 to the homepage.)
 #
 # DO NOT ADD Disallow LINES FOR THOSE. A disallowed URL is never fetched, so
 # the noindex inside it is never read, and a page that picks up an inbound link
@@ -14,8 +15,16 @@
 # allowed by the rule below. That is a business decision, not a technical
 # default: for a marketing site, being quotable in an AI answer is
 # distribution. Narrow it here if Capillary decides otherwise.
+#
+# Content-Signal (contentsignals.org) states the same policy to crawlers
+# that read it: yes to search indexing, yes to use as live input for AI
+# answers, yes to model training. ai-train is the one to revisit if that
+# decision changes; set it to no without touching the other two.
+# KEEP CLOUDFLARE'S "MANAGED robots.txt" OFF: it would prepend its own
+# block to this file.
 
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 Sitemap: https://askaira.ai/sitemap.xml

@@ -317,27 +317,6 @@
     if (window.visualViewport) window.visualViewport.addEventListener('resize', queue);
   }
 
-  /* ---- Version switcher (review-only) ----------------------------------- */
-
-  /* Marks the current homepage experiment in the nav's V1/V2/V3 switcher.
-     PARKED 21 Sep with the markup, so this now no-ops on every page. It stays
-     because the switcher may come back: V2 and V3 still ship, they are just
-     unlinked. Delete it with the CSS in global.css if it is retired for
-     good. */
-  function initVersionTabs() {
-    var wrap = document.querySelector('.nav__versions');
-    if (!wrap) return;
-    var path = window.location.pathname;
-    var v = 'v1';
-    if (path.indexOf('index-v2') !== -1) v = 'v2';
-    else if (path.indexOf('index-v3') !== -1) v = 'v3';
-    var current = wrap.querySelector('[data-version="' + v + '"]');
-    if (current) {
-      current.classList.add('is-current');
-      current.setAttribute('aria-current', 'page');
-    }
-  }
-
   /* ---- Boot ----------------------------------------------------------- */
 
   /* The NAVBAR IS SET UP THE MOMENT ITS MARKUP LANDS, not once the footer
@@ -351,7 +330,6 @@
     initNav();
     initNavScroll();
     initNavDarkSync();
-    initVersionTabs();
   }
 
   /* ---- 3a. Tour announcement bar (22 Oct) ------------------------------

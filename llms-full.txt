@@ -21,7 +21,7 @@ This file is the full text of every page on askaira.ai except the legal pages, i
 
 URL: https://askaira.ai/
 
-> aiRA reads the customer data you already own and pushes to the channels you already run. Ask in plain language, get the insight, the reasoning and a recommended move built and waiting on your approval.
+> aiRA reads the customer data you already own and answers questions asked in plain language, showing its reasoning and a recommended move to approve.
 
 Introducing aiRA by Capillary
 
@@ -191,15 +191,15 @@ Pricing
 
 A credit is consumed when aiRA runs an analysis or builds an action. Nobody pays for a login they never use, and adding the tenth marketer costs nothing.
 
-##### Unlimited users, every plan
+#### Unlimited users, every plan
 
 Every plan seats your whole team from day one. What grows with use is the credit pool, never the headcount.
 
-##### Overage with a ceiling
+#### Overage with a ceiling
 
 Usage past your pool is billed quarterly at your rate. Past 120%, access can pause until you approve, so a busy month never becomes a surprise bill.
 
-##### An immutable credit ledger
+#### An immutable credit ledger
 
 Every credit aiRA spends is written to a ledger that cannot be edited, so usage is auditable line by line.
 
@@ -341,15 +341,15 @@ Capillary Engage+
 
 Executes anywhere, in any channel
 
-##### Zero copy
+#### Zero copy
 
 aiRA reads your data in place. No migration, no rebuild.
 
-##### Nothing to rip out
+#### Nothing to rip out
 
 It plugs into what you already own and pushes to what you already run.
 
-##### A person approves
+#### A person approves
 
 Every move waits on your approval before it goes live.
 
@@ -432,7 +432,7 @@ Book a working session
 
 URL: https://askaira.ai/about
 
-> aiRA is an on-demand insights and analytics agent from Capillary Technologies, the loyalty platform behind 393 brands in 46 countries. It started inside that platform and is now a product in its own right.
+> aiRA is the on-demand insights and analytics agent from Capillary Technologies, the loyalty platform behind 393 brands in 46 countries.
 
 ## Built by the company that already runs loyalty for 393 brands in 46 countries.
 
@@ -518,7 +518,7 @@ Book a working session
 
 URL: https://askaira.ai/book
 
-> Thirty minutes, one real question, answered live. Book a working session with aiRA: you bring the question your team is still waiting on, we reply within one business day.
+> Bring one real question to a thirty-minute working session and watch aiRA answer it live. We reply within one business day.
 
 ## The question your team is still waiting on, answered in thirty minutes.
 
@@ -561,7 +561,7 @@ Kanmo Group
 
 URL: https://askaira.ai/solutions/retail
 
-> aiRA reads the data you already have, answers what retail teams ask every week, then builds the move and waits for your approval. Eight kinds of retail, five teams.
+> aiRA answers the questions retail teams ask every week, across eight kinds of retail, then builds the move and waits for your approval.
 
 ## What retail teams ask every week.
 
@@ -823,7 +823,7 @@ Book a working session
 
 URL: https://askaira.ai/solutions/telecom
 
-> Contract ends are dates you already know. aiRA reads usage and plan data, ranks the base by churn risk, and builds the save journey before the window opens.
+> Contract end dates are already in your data. aiRA ranks the base by churn risk and builds the save journey before the window opens.
 
 ## Churn is a date. Get there first.
 
@@ -881,7 +881,7 @@ Book a working session
 
 URL: https://askaira.ai/solutions/retail/grocery-supermarket
 
-> Weekly baskets, thin margins and a lapse you can see in days. aiRA answers what grocery marketing, CRM, data, eCommerce and growth teams ask, then builds the move and waits for approval.
+> A grocery customer who is lapsing shows it within days. aiRA answers what grocery teams ask every week and builds the move for your approval.
 
 Retail
 
@@ -1039,7 +1039,7 @@ Book a working session
 
 URL: https://askaira.ai/solutions/retail/fashion-apparel
 
-> Drops, markdown cadence and returns that land weeks after the sale. aiRA answers what fashion marketing, CRM, data, eCommerce and growth teams ask, then builds the move and waits for approval.
+> Returns land weeks after the sale, so a drop's real result shows up late. aiRA answers what fashion teams ask and builds the move for approval.
 
 Retail
 
@@ -1211,7 +1211,7 @@ Book a working session
 
 URL: https://askaira.ai/solutions/retail/health-beauty
 
-> Replenishment you can date, two margin models under one roof, and the strictest data rules in retail. aiRA answers what health and beauty teams ask, then builds the move and waits for approval.
+> Health and beauty replenishment runs on dates you can predict. aiRA answers what these teams ask, inside the strictest data rules in retail.
 
 Retail
 
@@ -1285,7 +1285,7 @@ Book a working session
 
 URL: https://askaira.ai/solutions/retail/home-furniture
 
-> Years between purchases, high tickets eaten from both ends, and a project the data records as fifteen unrelated transactions. aiRA answers what home and furniture teams ask, then builds the move and waits for approval.
+> One home project shows up in the data as fifteen unrelated sales, years before the next. aiRA answers what home and furniture teams ask.
 
 Retail
 
@@ -1359,7 +1359,7 @@ Book a working session
 
 URL: https://askaira.ai/solutions/retail/specialty-outdoor
 
-> Short seasons, deep ranges, and a gift buyer who looks nothing like the enthusiast beside them. aiRA answers what specialty retail teams ask, then builds the move and waits for approval.
+> In specialty retail the gift buyer looks nothing like the enthusiast beside them. aiRA answers what your teams ask about both and builds the move.
 
 Retail
 
@@ -1433,7 +1433,7 @@ Book a working session
 
 URL: https://askaira.ai/solutions/retail/convenience-fuel
 
-> Highest frequency in retail, smallest baskets, and the margin waiting inside the shop. aiRA answers what forecourt marketing, CRM, data, eCommerce and growth teams ask, then builds the move and waits for approval.
+> Forecourt customers visit more often than any other retail shopper and buy the least. aiRA shows where the shop margin is and builds the move.
 
 Retail
 
@@ -1591,7 +1591,7 @@ Book a working session
 
 URL: https://askaira.ai/solutions/retail/department-discount
 
-> Wide assortments, thin margins, and the crossing customer nobody owns. aiRA answers what department, discount and mass merchant teams ask, then builds the move and waits for approval.
+> The customer who shops across departments belongs to nobody's report. aiRA answers what department and discount teams ask about them.
 
 Retail
 
@@ -1678,7 +1678,7 @@ Book a working session
 
 URL: https://askaira.ai/solutions/retail/other-retail
 
-> Consumer electronics, marketplaces, D2C and specialty formats. Different catalogues, the same questions about customers. aiRA answers them, then builds the move and waits for approval.
+> Electronics, marketplaces, D2C and specialty formats sell different things to customers with the same questions. aiRA answers them and builds the move.
 
 Retail
 
@@ -1765,7 +1765,7 @@ Book a working session
 
 URL: https://askaira.ai/events
 
-> The Future of AI in Customer Analytics, live across the US: hands-on sessions on how AI is changing the way marketing, CRM, analytics, and ecommerce teams work with customer data. Up next: New York on Thursday 3 December 2026.
+> The Future of AI in Customer Analytics, live across the US: hands-on sessions for marketing, CRM, analytics and ecommerce teams. Next: New York, 3 Dec.
 
 aiRA by Capillary presents
 
@@ -1894,7 +1894,7 @@ Attendees talking over dinner after the session
 
 URL: https://askaira.ai/events/from-day-one-nyc-downtown-marketing
 
-> New York · Thursday, December 3, 2026 · 8:30 AM to 5:30 PM ET. From Day One’s conference of marketing, sales, advertising, and customer experience leaders, with aiRA by Capillary on the programme.
+> New York · Thursday, December 3, 2026. From Day One's conference for marketing, sales, advertising and CX leaders, with aiRA by Capillary on stage.
 
 Events
 
@@ -2055,7 +2055,7 @@ Attendees talking over dinner after the session
 
 URL: https://askaira.ai/events/ai-analytics-workshop-dallas
 
-> Dallas · Thursday, November 12, 2026 · 2:00 to 5:00 PM CT. An exclusive, invitation-only afternoon exploring what a modern, AI-first approach to loyalty orchestration looks like in practice, with Capillary, Accenture, and Adobe.
+> Dallas · Thursday, November 12, 2026. An invitation-only afternoon on AI-first loyalty orchestration in practice, with Capillary, Accenture and Adobe.
 
 Events
 
@@ -2345,7 +2345,7 @@ Attendees talking over dinner after the session
 
 URL: https://askaira.ai/events/from-day-one-los-angeles-marketing
 
-> Los Angeles · Thursday, November 5, 2026 · 8:30 AM to 5:30 PM PT. From Day One’s conference of marketing, sales, advertising, and customer experience leaders, with aiRA by Capillary on the programme.
+> Los Angeles · Thursday, November 5, 2026. From Day One's conference for marketing, sales, advertising and CX leaders, with aiRA by Capillary on stage.
 
 Events
 
@@ -2539,7 +2539,7 @@ Attendees talking over dinner after the session
 
 URL: https://askaira.ai/events/agentic-workflows-in-aira
 
-> Capillary Captivate 2026, Nashville · Wednesday, September 30, 2026 · 3:30 to 3:45 PM CT. Harsh Deo and Jack Ready on moving from tasks to agentic workflows in aiRA.
+> Capillary Captivate 2026, Nashville · September 30, 2026. Harsh Deo and Jack Ready on moving from tasks to agentic workflows in aiRA.
 
 Events
 
@@ -2831,7 +2831,7 @@ Attendees talking at the evening reception
 
 URL: https://askaira.ai/events/ai-analytics-workshop-nashville
 
-> Nashville · September 29, 2026 · 10:00 to 11:30 AM, followed by lunch. What if your customer data could answer your questions without waiting for a dashboard, analyst, or SQL query?
+> Nashville · September 29, 2026. What if your customer data could answer your questions without waiting for a dashboard, analyst, or SQL query?
 
 Events
 

@@ -5,15 +5,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Convenience &amp; Fuel | aiRA</title>
-  <meta name="description" content="Highest frequency in retail, smallest baskets, and the margin waiting inside the shop. aiRA answers what forecourt marketing, CRM, data, eCommerce and growth teams ask, then builds the move and waits for approval.">
+  <meta name="description" content="Forecourt customers visit more often than any other retail shopper and buy the least. aiRA shows where the shop margin is and builds the move.">
   <link rel="canonical" href="https://askaira.ai/solutions/retail/convenience-fuel">
 
   <!-- Social card. The image is shared by every page for now (user, 28 Sep);
        the title, description and url are the page's own, so a shared link
        says what that page is. -->
   <meta property="og:title" content="Convenience &amp; Fuel | aiRA">
-  <meta property="og:description" content="Highest frequency in retail, smallest baskets, and the margin waiting inside the shop. aiRA answers what forecourt marketing, CRM, data, eCommerce and growth teams ask, then builds the move and waits for approval.">
-  <meta property="og:image" content="https://askaira.ai/assets/og/og-image.png">
+  <meta property="og:description" content="Forecourt customers visit more often than any other retail shopper and buy the least. aiRA shows where the shop margin is and builds the move.">
+  <meta property="og:image" content="https://askaira.ai/assets/og/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="aiRA, the on-demand insights and analytics agent for customer data, shown beside its workspace: a question, the reasoning it ran, and the dashboard it built.">
@@ -22,13 +22,12 @@
   <meta property="og:url" content="https://askaira.ai/solutions/retail/convenience-fuel">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Convenience &amp; Fuel | aiRA">
-  <meta name="twitter:description" content="Highest frequency in retail, smallest baskets, and the margin waiting inside the shop. aiRA answers what forecourt marketing, CRM, data, eCommerce and growth teams ask, then builds the move and waits for approval.">
-  <meta name="twitter:image" content="https://askaira.ai/assets/og/og-image.png">
+  <meta name="twitter:description" content="Forecourt customers visit more often than any other retail shopper and buy the least. aiRA shows where the shop margin is and builds the move.">
+  <meta name="twitter:image" content="https://askaira.ai/assets/og/og-image.jpg">
   <link rel="icon" href="/assets/brand/aira-mark.svg" type="image/svg+xml">
-  <!-- Fonts load without blocking first paint (4 Oct, PageSpeed): the
-       stylesheet is preloaded and switched on when it lands; display=swap
-       already swaps text in when the files arrive. Weights trimmed to the
-       400..700 the CSS uses (Google Sans Flex 117KB to 82KB). -->
+  <!-- Fonts are self-hosted (22 Oct): @font-face sits at the top of
+       tokens.css with font-display: swap. They are deliberately NOT preloaded:
+       a preload made the font files compete with the CSS and measured slower. -->
 
   <link rel="stylesheet" href="/style/tokens.css">
   <link rel="stylesheet" href="/style/global.css">
@@ -39,7 +38,6 @@
 
   <script src="/js/components.js" defer></script>
   <script src="/js/reveal.js" defer></script>
-  <script src="/js/eyebrow-scramble.js" defer></script>
   <script src="/js/qbar.js" defer></script>
   <!-- Breadcrumb + WebPage (26 Nov, technical audit, High: "Eighteen pages have no structured data at all"). Mirrors the visible "Retail / ..." breadcrumb, with Home in front. Name and description are this page's own title and meta description: keep them in step. -->
   <script type="application/ld+json">
@@ -100,7 +98,7 @@
 
   <div id="navbar-placeholder"></div>
 
-  <main>
+  <main id="main">
 
     <!-- ================= BREADCRUMB ================= -->
     <section class="section crumb-strip">

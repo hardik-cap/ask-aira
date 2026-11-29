@@ -16,8 +16,9 @@
   without a canonical tag until 27 Nov; it now has one (https://askaira.ai/),
   so every entry is read from its page.
 
-  WHAT IS DELIBERATELY ABSENT: /404, /style-guide, /index-v2 and /index-v3,
-  all of which carry a noindex meta. /pricing is absent too: it came back on
+  WHAT IS DELIBERATELY ABSENT: /404, which carries a noindex meta.
+  (/style-guide, /index-v2 and /index-v3 were deleted on 29 Nov.)
+  /pricing is absent too: it came back on
   3 Oct but was PARKED AGAIN on 22 Oct and returns 404, so listing it would
   hand Search Console a 404 (re-checked 27 Nov, before first submission).
   /book/thanks is noindex and absent as well.
