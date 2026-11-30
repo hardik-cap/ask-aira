@@ -83,50 +83,69 @@
   object-fit: cover;
   transition: transform var(--dur-slow) var(--ease);
 }
-/* Ink at the TOP, where the label sits: the still carries its own lower
-   third (name bottom-left, NASCAR mark bottom-right), and a label at the
-   foot collided with the burnt-in name on phones. */
+/* CLEAN POSTER, ONE PLAY PILL (30 Nov, user: "fix our video thumbnails
+   design decent ones"). The posters carried the logo and the headline,
+   which the hero already sets beside them, a centred play circle that
+   landed on each speaker's face, and a corner label fighting the logo.
+   Now the frame is the speaker alone (assets/customers/<slug>-poster.jpg,
+   cut from the films), a light ink rises from the foot, and one white pill
+   bottom-left carries the play mark, "Watch the story" and the running
+   time. Hover turns the mark brand, the homepage announcement pill's
+   gesture; nothing changes size. */
 .stfilm__btn::after {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg,
-    color-mix(in srgb, var(--black) 60%, transparent) 0%,
-    transparent 30%);
+  background: linear-gradient(0deg,
+    color-mix(in srgb, var(--black) 42%, transparent) 0%,
+    transparent 38%);
   pointer-events: none;
 }
-.stfilm__play {
+.stfilm__cta {
   position: absolute;
-  inset: 0;
-  margin: auto;
+  left: var(--sp-5);
+  bottom: var(--sp-5);
   z-index: 1;
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  width: 56px;
-  height: 56px;
-  border-radius: 50%;
-  background: color-mix(in srgb, var(--ink-inv) 92%, transparent);
+  gap: var(--sp-3);
+  padding: 6px var(--sp-4) 6px 6px;
+  border-radius: var(--r-pill);
+  background: var(--on-brand);
   color: var(--black);
-  box-shadow: 0 6px 20px color-mix(in srgb, var(--black) 34%, transparent);
-  transition: transform var(--dur) var(--ease);
-}
-.stfilm__play svg { width: 20px; height: 20px; margin-left: 2px; }
-/* TOP-RIGHT since 30 Nov: the poster (22 Oct) carries the NASCAR mark
-   top-left and its headline bottom-left, so the label sat on the mark. */
-.stfilm__label {
-  position: absolute;
-  right: var(--sp-5);
-  top: var(--sp-4);
-  z-index: 1;
-  font-size: var(--t-body);
+  box-shadow: var(--shadow-md);
+  font-size: var(--t-body-sm);
   font-weight: 500;
-  color: var(--ink-inv);
+  line-height: 1;
 }
-.stfilm__len { color: var(--ink-inv-3); margin-left: var(--sp-2); font-variant-numeric: tabular-nums; }
-.stfilm__btn:hover .stfilm__play { transform: scale(1.08); }
+.stfilm__play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--black);
+  color: var(--on-brand);
+  transition: background-color var(--dur-fast) var(--ease);
+}
+.stfilm__play svg { width: 16px; height: 16px; margin-left: 2px; }
+.stfilm__len {
+  padding-left: var(--sp-3);
+  border-left: 1px solid var(--border);
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+.stfilm__btn:hover .stfilm__play,
+.stfilm__btn:focus-visible .stfilm__play { background: var(--brand); }
 .stfilm__btn:hover .stfilm__shot { transform: scale(1.015); }
 .stfilm__btn:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; }
+@media (max-width: 640px) {
+  .stfilm__cta { left: var(--sp-3); bottom: var(--sp-3); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stfilm__shot, .stfilm__play { transition: none; }
+}
 
 /* ---- The story and its sidebar ------------------------------------------ */
 
@@ -217,6 +236,11 @@
   padding: var(--sp-6);
 }
 .stside__logo { display: block; height: 28px; width: auto; margin-bottom: var(--sp-6); }
+/* SHORT MARKS (30 Nov, Hertz and Cochran): their artwork is about half
+   NASCAR's width at the same height, so 28px reads as a smudge beside it.
+   The logo wall's own correction: a compact mark takes a band up. */
+.sthero__mark--compact,
+.stside__logo--compact { height: 40px; }
 .stside__list { margin: 0; }
 .stside__list > div + div {
   margin-top: var(--sp-4);
@@ -241,11 +265,8 @@
   .stside { position: static; margin-left: 0; }
 }
 @media (max-width: 640px) {
-  .stfilm__play { width: 48px; height: 48px; }
   .stbody__article > p { font-size: var(--t-body); }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .stfilm__shot,
-  .stfilm__play { transition: none; }
-}
+/* The "More teams working with aiRA" row (.stories) moved to components.css
+   on 30 Nov, when the homepage took it too. */

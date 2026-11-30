@@ -1033,6 +1033,15 @@ body.modal-open { overflow: hidden; }
   box-shadow: var(--shadow-lg);
   overflow: hidden;
 }
+/* The picture is clickable (play/pause via video.js); on a MOUSE the YouTube
+   iframe is not, so YouTube's own title and logo links stay dead (30 Nov,
+   Hardik: keep the viewer on the page). NOT ON TOUCH: iOS can insist the
+   first tap land on the YouTube player itself before it will play with
+   sound, so blocking taps there could leave the film unplayable. */
+.vp__stage { cursor: pointer; }
+@media (hover: hover) and (pointer: fine) {
+  .vp__stage iframe { pointer-events: none; }
+}
 .vp__stage,
 .vp__stage > * {
   position: absolute;
@@ -3149,4 +3158,187 @@ a.biz:focus-visible .biz__ic::after {
 @media (max-width: 639px) {
   .bookcta__row { width: 100%; flex-direction: column; }
   .bookcta__row .btn { width: 100%; justify-content: center; }
+}
+
+/* ---- Customer-story card (.cstory, 30 Nov) -------------------------------
+   The homepage's old NASCAR card (racetrack under an ink overlay, the claim
+   on the left, the film on the right), back with LOGO TABS under it (user:
+   "same old nascar design we had with cars, but add the tabs below"). Shared
+   by the homepage (three stories) and each /customers/<slug> page (the other
+   two). Each panel carries its own brand photograph (.cstory__bg, an <img>,
+   --pos its focal point); the Hertz and Cochran ones are stand-ins cut from
+   their films until real photos arrive. The open tab lifts to full white and
+   draws a 2px bar across its top edge over --cs-dur, and the bar's
+   animationend opens the next story (js/customer-stories.js). Paused (hover,
+   focus, off screen) freezes the bar; stopped (a click) hides it. All panels
+   share ONE grid cell so the card never changes height. Rail to rail with
+   the 20px giveback, square, from 992 (the old card's own rule). Script off:
+   tabs hidden, panels stack. */
+.cstory {
+  --cs-dur: 9s;
+  --cs-line: color-mix(in srgb, var(--on-brand) 12%, transparent);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--black);
+  color: var(--ink-inv);
+  border-radius: var(--r-lg);
+}
+@media (min-width: 992px) {
+  .cstory { margin-inline: calc(-1 * var(--sp-5)); border-radius: 0; }
+}
+.cstory-sec .section-head + .cstory { margin-top: var(--sp-10); }
+.cstory__panels { display: grid; }
+/* ONE PHOTOGRAPH, ONE COLUMN OF COPY since latest 30 Nov (user: "skip the
+   column thing ... show the background as a whole"; then, of a quote card
+   that followed: "can we just show the avatar ... and their name and role?
+   would that be enough?"). The brand photo runs under the whole panel with
+   the old card's ink, heaviest behind the copy and thinning to the right so
+   the place shows. The speaker is a BYLINE in the copy, under the sub and
+   over the button: their own headshot as a 48px disc, name and role. */
+.cstory__panel {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  align-items: center;
+  min-height: 540px;
+  padding: var(--sp-16) var(--sp-12);
+}
+.cstory__panel + .cstory__panel { border-top: 1px solid var(--cs-line); }
+.cstory.is-live .cstory__panel {
+  grid-area: 1 / 1;
+  border-top: 0;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 420ms var(--ease), visibility 0s linear 420ms;
+}
+.cstory.is-live .cstory__panel.is-on {
+  visibility: visible;
+  opacity: 1;
+  transition: opacity 420ms var(--ease) 60ms, visibility 0s;
+}
+.cstory__bg {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--pos, 50% 50%);
+}
+/* The old card's ink: heaviest behind the words, thinning to the right. */
+.cstory__panel::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(90deg,
+      color-mix(in srgb, var(--black) 86%, transparent) 0%,
+      color-mix(in srgb, var(--black) 70%, transparent) 42%,
+      color-mix(in srgb, var(--black) 22%, transparent) 100%);
+}
+.cstory__main { position: relative; z-index: 1; min-width: 0; max-width: 36rem; }
+.cstory__t { margin-bottom: var(--sp-5); }
+.cstory__sub { max-width: 32rem; }
+/* "Read the <brand> story" is a BUTTON since 30 Nov (user: "make this a
+   button component"): .btn.btn--secondary, which .section--inv retunes for
+   the dark card. Only its spacing and the arrow's size are local. */
+.cstory__more { margin-top: var(--sp-6); }
+.cstory__more svg { width: 20px; height: 20px; flex: none; }
+
+.cstory__by {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  margin-top: var(--sp-6);
+}
+.cstory__face {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid color-mix(in srgb, var(--on-brand) 24%, transparent);
+}
+.cstory__by > span { display: flex; flex-direction: column; min-width: 0; }
+.cstory__who { font-size: var(--t-body); font-weight: 600; color: var(--on-brand); }
+.cstory__role { font-size: var(--t-caption); color: color-mix(in srgb, var(--on-brand) 68%, transparent); }
+
+.cstory__tabs {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  border-top: 1px solid var(--cs-line);
+  background: var(--black);
+}
+.cstory__tabs[hidden] { display: none; }
+.cstory__tab {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 104px;
+  padding: 0 var(--sp-6);
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  transition: background-color var(--dur-fast) var(--ease);
+  -webkit-appearance: none;
+  appearance: none;
+}
+.cstory__tab + .cstory__tab { border-left: 1px solid var(--cs-line); }
+.cstory__tab img {
+  height: 26px;
+  width: auto;
+  filter: brightness(0) invert(1);
+  opacity: 0.4;
+  transition: opacity var(--dur-fast) var(--ease);
+}
+.cstory__tab--hertz img { height: 34px; }
+.cstory__tab--cochran img { height: 38px; }
+.cstory__tab:hover img { opacity: 0.7; }
+.cstory__tab.is-on { background: color-mix(in srgb, var(--on-brand) 6%, transparent); }
+.cstory__tab.is-on img { opacity: 1; }
+.cstory__tab:focus-visible { outline: 2px solid var(--primary-200); outline-offset: -4px; }
+.cstory__bar {
+  position: absolute;
+  top: -1px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--on-brand);
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  pointer-events: none;
+}
+.cstory__tab.is-on .cstory__bar { transform: scaleX(1); }
+.cstory.is-running .cstory__tab.is-on .cstory__bar { animation: cstory-bar var(--cs-dur) linear both; }
+.cstory.is-paused .cstory__bar { animation-play-state: paused; }
+@keyframes cstory-bar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+@media (max-width: 991px) {
+  .cstory__panel { min-height: 0; padding: var(--sp-10) var(--sp-6); }
+  .cstory__main { max-width: none; }
+  /* Stacked, the copy covers the whole photo, so the ink has to as well:
+     the bright showroom washed the sub out at 62% (user, 30 Nov). */
+  .cstory__panel::after {
+    background: color-mix(in srgb, var(--black) 84%, transparent);
+  }
+}
+@media (max-width: 640px) {
+  .cstory__panel { padding: var(--sp-8) var(--sp-5); }
+}
+@media (max-width: 767px) {
+  .cstory__tab { height: 72px; padding: 0 var(--sp-3); }
+  .cstory__tab img { height: 18px; }
+  .cstory__tab--hertz img { height: 24px; }
+  .cstory__tab--cochran img { height: 26px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cstory.is-live .cstory__panel,
+  .cstory.is-live .cstory__panel.is-on,
+  .cstory__tab, .cstory__tab img { transition: none; }
+  .cstory .cstory__bar { animation: none; }
 }
