@@ -1685,6 +1685,10 @@ body:not(.page-events):not(.page-event):has(#navbar-placeholder:empty) { padding
 .footer__crossing::before,
 .footer__crossing::after { background: color-mix(in srgb, var(--on-brand) 30%, var(--slate-900)); }
 .footer__line { color: var(--ft-ink-2); }
+/* The address and contact email (30 Nov). <address> is italic by default. */
+.footer__addr { font-style: normal; }
+.footer__addr a { color: var(--ft-ink-2); text-decoration: underline; text-underline-offset: 2px; text-decoration-color: var(--ft-ink-3); }
+.footer__addr a:hover { color: var(--ft-ink); }
 .footer__col-title { color: var(--ft-ink-3); }
 .footer__col-list a,
 .footer__social a,
