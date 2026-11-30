@@ -11,7 +11,7 @@ Key facts:
 - Pricing: usage-based credits, consumed when aiRA runs an analysis or builds an action. No per-seat licence and unlimited users on every plan. Pricing on request.
 - Time to value: a pilot on real customer data takes two to four weeks.
 - Used by: NASCAR, Shell, Hertz, Rack Room Shoes, ASICS, IndiGo, Arvind, Redtag, Aditya Birla Lifestyle Brands, Kanmo Group, Indian Terrain and Cochran.
-- Contact: book a 30-minute working session at https://askaira.ai/book. The team replies within one business day.
+- Contact: contact@askaira.ai, or book a 30-minute working session at https://askaira.ai/book. The team replies within one business day.
 
 The full text of every page below is in https://askaira.ai/llms-full.txt.
 
