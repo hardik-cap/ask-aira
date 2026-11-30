@@ -112,9 +112,11 @@
   transition: transform var(--dur) var(--ease);
 }
 .stfilm__play svg { width: 20px; height: 20px; margin-left: 2px; }
+/* TOP-RIGHT since 30 Nov: the poster (22 Oct) carries the NASCAR mark
+   top-left and its headline bottom-left, so the label sat on the mark. */
 .stfilm__label {
   position: absolute;
-  left: var(--sp-5);
+  right: var(--sp-5);
   top: var(--sp-4);
   z-index: 1;
   font-size: var(--t-body);

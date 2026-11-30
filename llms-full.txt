@@ -143,6 +143,8 @@ Customer story
 
 NASCAR's marketing and CRM teams use aiRA, which already understands their fans, their data and the rhythm of a race season. Analysis that used to take weeks now takes minutes, so the team spends less time explaining and more time acting.
 
+Read the NASCAR story
+
 Play the NASCAR story
 
 Against the category
@@ -505,6 +507,167 @@ aiRA reads your warehouse in place, inside your own region. No PII reaches the m
 ##### We say where aiRA is the wrong fit.
 
 Some questions are not ones aiRA should answer, and some teams are not ready for it. We will tell you which in the first session rather than the third month. It happens, and saying so early is cheaper for everyone.
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Customers
+
+URL: https://askaira.ai/customers
+
+> How NASCAR gets fan insights in minutes, not weeks, with aiRA, and the brands already using it.
+
+## Teams that stopped waiting on the answer.
+
+How marketing and CRM teams use aiRA to get the answer, and the move it implies, in the same sitting.
+
+NASCAR
+
+### NASCAR gets fan insights in minutes, not weeks.
+
+NASCAR's marketing and CRM teams use aiRA, which already understands their fans, their data and the rhythm of a race season.
+
+Read the story
+
+### Customer brands live with aiRA
+
+Brands already using aiRA
+
+- NASCAR
+- Shell
+- Hertz
+- Rack Room Shoes
+- ASICS
+- IndiGo
+- Arvind
+- Redtag
+- Aditya Birla Lifestyle Brands
+- Kanmo Group
+- Indian Terrain
+- Cochran
+
+In their words
+
+### What changes when the answer stops queueing.
+
+Marketing, CRM and analytics leads on the first weeks with aiRA.
+
+Rack Room Shoes
+
+We used to wait a week for a lapsed-member cut. Now the CRM team asks for it in the morning and has the segment, the reasoning behind it and a win-back journey waiting for approval by lunch.
+
+Daniel Reyes Head of CRM
+
+Arvind
+
+Nothing reaches a customer until one of us approves it, which is what got it past legal.
+
+Priya Nair Head of marketing operations
+
+IndiGo
+
+The reasoning comes with every answer. That is what got our BI team to trust it.
+
+Marcus Bell Director of analytics
+
+Redtag
+
+It already knows our tiers and what we mean by an active household, so the first answer is usually the one we needed.
+
+Emily Carter Loyalty lead
+
+ASICS
+
+We ask in plain English and get the query, the assumptions and the sources with the answer. Nobody has to take it on faith.
+
+Tom Hale eCommerce lead
+
+Hertz
+
+The answer, the segment and the journey came out of one thread. Nothing had to be handed to another team.
+
+Leila Haddad Growth manager
+
+Aditya Birla Lifestyle Brands
+
+My analysts stopped spending their week on repeat requests. Marketing asks aiRA directly, and when something needs a closer look, my team starts from the reasoning aiRA already showed instead of a blank query.
+
+Jordan Okafor Head of BI
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# NASCAR's Story
+
+URL: https://askaira.ai/customers/nascar
+
+> NASCAR's product marketing team uses aiRA to get answers without waiting on an analyst, spot shifts in member interest, report to partners faster and build promotions in minutes.
+
+Customers
+
+NASCAR
+
+NASCAR
+
+## How NASCAR gets fan insights in minutes, not weeks.
+
+Donald Baal Managing Director, Product Marketing
+
+Watch the story 2:29
+
+About
+
+The sanctioning body for North America’s top stock-car racing series, with a fan rewards membership programme.
+
+Industry
+
+Sports and entertainment
+
+Team
+
+Product marketing
+
+Uses aiRA for
+
+Member engagement, partner reporting, executive dashboards, promotions
+
+Book a working session
+
+NASCAR’s product marketing team uses aiRA to get answers without waiting on an analyst, to spot shifts in member interest, to report to partners faster and to build promotions in minutes.
+
+### The answer sat behind an analyst or a dashboard
+
+Donald Baal runs product marketing at NASCAR. His team markets the sport’s digital products and drives engagement across them, which means a steady run of questions about what members are doing and why.
+
+Those answers used to take a while. A question went to a data analyst, or into a Tableau dashboard, and the team waited. That wait mattered more than usual, because NASCAR runs a great many of its campaigns with its official partners and sponsors, and those partners want answers too.
+
+### A conversation, not a queue
+
+With aiRA the team asks in plain language and gets the answer in the same sitting. It watches for shifts as well: when members start to lose interest in a promotion, or interest in one starts to climb, aiRA points it out. And when the answer has to travel upward, it builds the report and the executive dashboard that carry it.
+
+### It learned the sport, not just the data
+
+What surprised the team was how quickly aiRA picked up NASCAR itself. Compare a week this season with the same week last year and it does not stop at the week number: it accounts for the race having aired on a different network with a smaller audience, so the comparison is like for like and the gap in engagement is explained rather than misread.
+
+It really picked up quickly, not just the vocabulary, but the nuances of our sport.
+
+Donald Baal Managing Director, Product Marketing, NASCAR
+
+It reads signals across the sport as well as the programme, and it gets sharper the more the team uses it.
+
+### Partners and promotions, in minutes
+
+Two jobs moved most. Partner questions get answered in real time, with ideas for how to improve a campaign rather than only a report on how it did. And the team has started building promotions with aiRA as well, and turns changes around in minutes.
 
 ### The question your team is still waiting on.
 

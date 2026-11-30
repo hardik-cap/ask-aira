@@ -10,7 +10,7 @@
 
   <meta property="og:title" content="NASCAR&#39;s Story | aiRA">
   <meta property="og:description" content="NASCAR's product marketing team uses aiRA to get answers without waiting on an analyst, spot shifts in member interest, report to partners faster and build promotions in minutes.">
-  <meta property="og:image" content="https://askaira.ai/assets/og/og-image.png">
+  <meta property="og:image" content="https://askaira.ai/assets/og/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="aiRA, the on-demand insights and analytics agent for customer data, shown beside its workspace: a question, the reasoning it ran, and the dashboard it built.">
@@ -20,28 +20,59 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="NASCAR&#39;s Story | aiRA">
   <meta name="twitter:description" content="NASCAR's product marketing team uses aiRA to get answers without waiting on an analyst, spot shifts in member interest, report to partners faster and build promotions in minutes.">
-  <meta name="twitter:image" content="https://askaira.ai/assets/og/og-image.png">
+  <meta name="twitter:image" content="https://askaira.ai/assets/og/og-image.jpg">
   <link rel="icon" href="/assets/brand/aira-mark.svg" type="image/svg+xml">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Geist+Mono:wght@400;500;600&family=Google+Sans+Flex:opsz,wght@6..144,400..700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Geist+Mono:wght@400;500;600&family=Google+Sans+Flex:opsz,wght@6..144,400..700&display=swap"></noscript>
+  <!-- Fonts are self-hosted (22 Oct): @font-face sits at the top of
+       tokens.css with font-display: swap. They are deliberately NOT preloaded:
+       a preload made the font files compete with the CSS and measured slower. -->
 
   <link rel="stylesheet" href="/style/tokens.css">
   <link rel="stylesheet" href="/style/global.css">
   <link rel="stylesheet" href="/style/components.css">
-  <link rel="stylesheet" href="/archive/style/pages/story.css">
+  <link rel="stylesheet" href="/style/pages/story.css">
 
   <script src="/js/components.js" defer></script>
   <script src="/js/reveal.js" defer></script>
   <script src="/js/video.js" defer></script>
+  <!-- Breadcrumb for search results (26 Nov, technical audit, High: "Eighteen pages have no structured data at all"). Mirrors the page's place on the site; the name is the page's own title or visible breadcrumb. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://askaira.ai/customers/nascar#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://askaira.ai/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Customers",
+            "item": "https://askaira.ai/customers"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "NASCAR",
+            "item": "https://askaira.ai/customers/nascar"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body class="page-story">
 
   <div id="navbar-placeholder"></div>
 
-  <main>
+  <main id="main">
 
     <!-- ================= HERO ================= -->
     <!-- /customers/nascar (4 Oct), supercut.ai/customers/granola's shape:
@@ -198,29 +229,24 @@
     <div class="joint" aria-hidden="true"></div>
 
     <!-- ================= BOOK CTA ================= -->
-    <section class="section section--wash book">
+    <!-- The site-wide dark close (30 Nov, unparked), same markup and copy as
+         /about and /product; it runs into the dark footer. -->
+    <section class="section section--inv bookcta" data-nav-dark>
+      <div class="bookcta__ground" aria-hidden="true"></div>
       <div class="padding-global">
         <div class="container">
-          <div class="book__frame reveal">
-            <div class="book__card book__card--split">
-              <div class="book__body">
-                <h2 class="book__title">The question your team is still waiting on.</h2>
-                <p class="book__sub">
-                  Thirty minutes, one real question, answered live. We reply within
-                  one business day with a time and the security brief.
-                </p>
-                <a class="btn btn--lg book__cta" href="/book">Book a working session</a>
-              </div>
-              <div class="book__shot" aria-hidden="true">
-                <img src="/assets/product/workspace.png" alt="" width="2560" height="1598" loading="lazy" decoding="async">
-              </div>
+          <div class="bookcta__in reveal">
+            <h2 class="section-heading bookcta__t">The question your team is still waiting on.</h2>
+            <p class="section-sub bookcta__sub">Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.</p>
+            <div class="bookcta__row">
+              <a class="btn btn--primary btn--lg" href="/book">Book a working session</a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <div class="joint" aria-hidden="true"></div>
+    <div class="joint joint--to-footer" aria-hidden="true"></div>
 
   </main>
 
