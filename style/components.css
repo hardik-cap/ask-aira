@@ -3167,15 +3167,13 @@ a.biz:focus-visible .biz__ic::after {
    by the homepage (three stories) and each /customers/<slug> page (the other
    two). Each panel carries its own brand photograph (.cstory__bg, an <img>,
    --pos its focal point); the Hertz and Cochran ones are stand-ins cut from
-   their films until real photos arrive. The open tab lifts to full white and
-   draws a 2px bar across its top edge over --cs-dur, and the bar's
-   animationend opens the next story (js/customer-stories.js). Paused (hover,
-   focus, off screen) freezes the bar; stopped (a click) hides it. All panels
+   their films until real photos arrive. Tabs switch on CLICK ONLY (user, 30
+   Nov: "remove progress timer"); the open tab lifts to full white with a
+   static 2px rule along its top (js/customer-stories.js). All panels
    share ONE grid cell so the card never changes height. Rail to rail with
    the 20px giveback, square, from 992 (the old card's own rule). Script off:
    tabs hidden, panels stack. */
 .cstory {
-  --cs-dur: 9s;
   --cs-line: color-mix(in srgb, var(--on-brand) 12%, transparent);
   position: relative;
   isolation: isolate;
@@ -3235,13 +3233,19 @@ a.biz:focus-visible .biz__ic::after {
   z-index: -1;
   background:
     linear-gradient(90deg,
-      color-mix(in srgb, var(--black) 86%, transparent) 0%,
-      color-mix(in srgb, var(--black) 70%, transparent) 42%,
-      color-mix(in srgb, var(--black) 22%, transparent) 100%);
+      color-mix(in srgb, var(--black) 94%, transparent) 0%,
+      color-mix(in srgb, var(--black) 86%, transparent) 38%,
+      color-mix(in srgb, var(--black) 40%, transparent) 70%,
+      color-mix(in srgb, var(--black) 20%, transparent) 100%);
 }
 .cstory__main { position: relative; z-index: 1; min-width: 0; max-width: 36rem; }
 .cstory__t { margin-bottom: var(--sp-5); }
 .cstory__sub { max-width: 32rem; }
+/* White on the photograph (user, 30 Nov: "make text white"): the section's
+   greyed inverse inks lose against a busy photo. Class doubled to beat
+   .section--inv .eyebrow / .section-sub. */
+.cstory.cstory .eyebrow,
+.cstory.cstory .cstory__sub { color: var(--on-brand); }
 /* "Read the <brand> story" is a BUTTON since 30 Nov (user: "make this a
    button component"): .btn.btn--secondary, which .section--inv retunes for
    the dark card. Only its spacing and the arrow's size are local. */
@@ -3264,7 +3268,7 @@ a.biz:focus-visible .biz__ic::after {
 }
 .cstory__by > span { display: flex; flex-direction: column; min-width: 0; }
 .cstory__who { font-size: var(--t-body); font-weight: 600; color: var(--on-brand); }
-.cstory__role { font-size: var(--t-caption); color: color-mix(in srgb, var(--on-brand) 68%, transparent); }
+.cstory__role { font-size: var(--t-caption); color: color-mix(in srgb, var(--on-brand) 85%, transparent); }
 
 .cstory__tabs {
   display: grid;
@@ -3314,9 +3318,6 @@ a.biz:focus-visible .biz__ic::after {
   pointer-events: none;
 }
 .cstory__tab.is-on .cstory__bar { transform: scaleX(1); }
-.cstory.is-running .cstory__tab.is-on .cstory__bar { animation: cstory-bar var(--cs-dur) linear both; }
-.cstory.is-paused .cstory__bar { animation-play-state: paused; }
-@keyframes cstory-bar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 
 @media (max-width: 991px) {
   .cstory__panel { min-height: 0; padding: var(--sp-10) var(--sp-6); }
@@ -3324,7 +3325,7 @@ a.biz:focus-visible .biz__ic::after {
   /* Stacked, the copy covers the whole photo, so the ink has to as well:
      the bright showroom washed the sub out at 62% (user, 30 Nov). */
   .cstory__panel::after {
-    background: color-mix(in srgb, var(--black) 84%, transparent);
+    background: color-mix(in srgb, var(--black) 86%, transparent);
   }
 }
 @media (max-width: 640px) {
@@ -3340,5 +3341,4 @@ a.biz:focus-visible .biz__ic::after {
   .cstory.is-live .cstory__panel,
   .cstory.is-live .cstory__panel.is-on,
   .cstory__tab, .cstory__tab img { transition: none; }
-  .cstory .cstory__bar { animation: none; }
 }
