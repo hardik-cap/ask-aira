@@ -270,3 +270,63 @@
 
 /* The "More teams working with aiRA" row (.stories) moved to components.css
    on 30 Nov, when the homepage took it too. */
+
+/* ---- The hero's brand photograph (30 Nov) ----------------------------------
+   User: "in internal page hero ... show the background image as well but
+   within the max width". The story's own brand photo (the one its customer
+   card uses) sits under the hero BETWEEN THE RAILS (--frame-x), so the page
+   frame's verticals stand on its edges; square on desktop like the card,
+   rounded inside the phone gutter. A dark ink keeps the copy readable, so the
+   hero's own inks go white here, stated as primitives (--on-brand), since
+   the page around it is light. The logo is knocked white like the card's. */
+.sthero--photo { position: relative; isolation: isolate; }
+.sthero__ground {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--frame-x);
+  right: var(--frame-x);
+  z-index: 0;
+  overflow: hidden;
+  background: var(--black);
+}
+.sthero__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--pos, 50% 50%);
+}
+.sthero__ground::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg,
+      color-mix(in srgb, var(--black) 86%, transparent) 0%,
+      color-mix(in srgb, var(--black) 72%, transparent) 45%,
+      color-mix(in srgb, var(--black) 50%, transparent) 100%);
+}
+.sthero--photo > .padding-global { position: relative; z-index: 2; }
+.sthero--photo .crumb,
+.sthero--photo .crumb a { color: color-mix(in srgb, var(--on-brand) 68%, transparent); }
+.sthero--photo .crumb a:hover,
+.sthero--photo .crumb__current { color: var(--on-brand); }
+.sthero--photo .sthero__mark { filter: brightness(0) invert(1); }
+.sthero--photo .sthero__t { color: var(--on-brand); }
+.sthero--photo .sthero__t em { color: var(--primary-200); }
+.sthero--photo .sthero__who { color: var(--on-brand); }
+.sthero--photo .sthero__role { color: color-mix(in srgb, var(--on-brand) 68%, transparent); }
+.sthero--photo .sthero__face { border: 2px solid color-mix(in srgb, var(--on-brand) 24%, transparent); }
+.sthero--photo .stfilm__frame { border-color: color-mix(in srgb, var(--on-brand) 16%, transparent); }
+@media (min-width: 992px) {
+  /* Breathing room inside the photo: the copy sits on the container's 20px
+     gutter, which alone puts the crumb almost on the photo's edge. */
+  .sthero--photo > .padding-global > .container { padding-inline: var(--sp-12); }
+}
+@media (max-width: 991px) {
+  .sthero__ground { border-radius: var(--r-lg); }
+  .sthero--photo > .padding-global > .container { padding-inline: var(--sp-5); }
+  .sthero__ground::after { background: color-mix(in srgb, var(--black) 80%, transparent); }
+}
