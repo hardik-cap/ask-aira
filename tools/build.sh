@@ -7,7 +7,7 @@
 # WHAT IT DOES: copies the site into dist/ and minifies every stylesheet
 # there. The repo keeps its readable, commented CSS; only the deployed copy
 # is minified. Local preview still serves the repo root (scratch/serve.py),
-# so nothing about day-to-day work changes. HTML and JS ship as they are.
+# so nothing about day-to-day work changes. HTML ships as is; JS is minified too.
 # functions/ is read by Pages from the project root, not from dist/, so it
 # is left out of the copy (and so is not served as a static file).
 #
@@ -39,6 +39,16 @@ git ls-files -z --cached --others --exclude-standard \
 find dist/style -name '*.css' -print0 \
   | xargs -0 npx -y esbuild@0.24.2 --minify --log-level=warning \
       --allow-overwrite --outdir=dist/style --outbase=dist/style
+
+# JS MINIFY (30 Nov re-check, audit: "JavaScript is versioned but not
+# minified"). Same pinned esbuild, comments and whitespace only: no
+# renaming of globals beyond esbuild's safe local mangling, no bundling,
+# so every script still loads and behaves as written. js/vendor is left
+# alone (already minified third-party code). Runs BEFORE the ?v= hashing
+# below so the hash is of what actually ships.
+find dist/js -maxdepth 1 -name '*.js' -print0 \
+  | xargs -0 npx -y esbuild@0.24.2 --minify --log-level=warning \
+      --allow-overwrite --outdir=dist/js --outbase=dist/js
 
 # AVIF / WebP FOR PLAIN <img>s (29 Nov, technical audit, Medium: "Images
 # are JPEG and PNG"). tools/make-image-variants.py (run on a Mac when photos
