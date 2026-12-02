@@ -259,6 +259,11 @@
 
     /* ---- control wiring ---------------------------------------------- */
     bPlay.addEventListener('click', function () { api && api.toggle(); paint(); });
+    /* A click on the picture plays or pauses through OUR controls (30 Nov). The
+       YouTube iframe itself takes no pointer events (components.css), so its
+       paused title and logo, both links out to youtube.com, cannot be clicked:
+       Hardik wants the film watched here, not on YouTube. */
+    stage.addEventListener('click', function () { api && api.toggle(); paint(); });
     bMute.addEventListener('click', function () { api && api.mute(); paint(); });
 
     function seekFromInput() {

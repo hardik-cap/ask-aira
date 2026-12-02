@@ -93,8 +93,8 @@ const APEX = 'https://askaira.ai';
 /* RETIRED URLS (26 Nov, technical audit, High: "Eight retired URLs are
    still indexed and return 404"). Pages from the previous site that Bing
    (and so ChatGPT search and Copilot) still lists with titles and snippets,
-   plus /qsr-restaurants (ranking for "qsr analytics") and /customers/nascar
-   (has backlinks). Each goes to its live successor with a 301, so the
+   plus /qsr-restaurants (ranking for "qsr analytics"). /customers/nascar
+   was here too and came off 30 Nov, when the page itself came back. Each goes to its live successor with a 301, so the
    indexed entry, ranking and link equity carry over instead of decaying.
    /solutions is not in the audit: it was the old Solutions hub, and the
    booking thank-you page still linked to it; there is no hub now, so it
@@ -112,7 +112,6 @@ const RETIRED = {
   '/dtc-ecommerce': '/product',
   '/catalysing-growth': '/',
   '/qsr-restaurants': '/solutions/restaurants-qsr',
-  '/customers/nascar': '/',
   '/solutions': '/#industries',
   /* The two homepage experiments and the style guide (29 Nov, technical
      audit, Low: "Draft homepages and the style guide are live in
@@ -157,12 +156,12 @@ function retiredTarget(path) {
      Access-Control-Allow-Origin: *, which a document never needs. */
 const CSP = [
   "default-src 'self'",
-  "script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' https://challenges.cloudflare.com https://static.cloudflareinsights.com https://embed.lu.ma https://www.youtube.com https://s.ytimg.com",
+  "script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' https://challenges.cloudflare.com https://static.cloudflareinsights.com https://embed.lu.ma https://www.youtube.com https://s.ytimg.com https://www.googletagmanager.com https://ddwl4m2hdecbv.cloudfront.net",
   "style-src 'self' 'unsafe-inline' https://embed.lu.ma",
   "img-src 'self' data: https:",
   "font-src 'self'",
   "media-src 'self'",
-  "connect-src 'self' https://submit-form.com https://cloudflareinsights.com https://*.lu.ma",
+  "connect-src 'self' https://submit-form.com https://cloudflareinsights.com https://*.lu.ma https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.cloudfront.net https://*.rb2b.com https://*.reb2b.com",
   "frame-src https://challenges.cloudflare.com https://www.google.com https://www.youtube.com https://www.youtube-nocookie.com https://luma.com https://lu.ma https://embed.lu.ma",
   "form-action 'self' https://submit-form.com",
   "frame-ancestors 'self'",

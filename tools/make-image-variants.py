@@ -58,10 +58,25 @@ for path in sorted(wanted):
             continue
         tmp = out + '.tmp'
         if kind == 'avif':
-            cmd = ['sips', '-s', 'format', 'avif', '-s', 'formatOptions', AVIF_Q, path, '--out', tmp]
+            # sips TRAP (30 Nov): at some ODD heights (1067, 1333 seen) it
+            # writes an AVIF that decodes but PAINTS NOTHING in Chrome, so a
+            # <picture> shows an empty box. Encode from a copy cropped to even
+            # sides; one pixel off a cover-fitted photo is invisible.
+            src_for_avif = path
+            dims = subprocess.run(['sips', '-g', 'pixelWidth', '-g', 'pixelHeight', path],
+                                  capture_output=True, text=True).stdout
+            w = int(re.search(r'pixelWidth: (\d+)', dims).group(1))
+            h = int(re.search(r'pixelHeight: (\d+)', dims).group(1))
+            if w % 2 or h % 2:
+                src_for_avif = tmp + '.even' + os.path.splitext(path)[1]
+                subprocess.run(['sips', '--cropToHeightWidth', str(h - h % 2), str(w - w % 2),
+                                path, '--out', src_for_avif], capture_output=True)
+            cmd = ['sips', '-s', 'format', 'avif', '-s', 'formatOptions', AVIF_Q, src_for_avif, '--out', tmp]
         else:
             cmd = ['cwebp', '-quiet', '-q', WEBP_Q, '-m', '6', '-metadata', 'none', path, '-o', tmp]
         r = subprocess.run(cmd, capture_output=True)
+        if kind == 'avif' and src_for_avif != path and os.path.exists(src_for_avif):
+            os.remove(src_for_avif)
         if r.returncode or not os.path.exists(tmp):
             skipped.append(f'{kind} failed {path}'); continue
         n = os.path.getsize(tmp)

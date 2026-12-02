@@ -11,7 +11,7 @@
   <!-- Social card. Shared image, the page's own title, description and url. -->
   <meta property="og:title" content="Customers | aiRA">
   <meta property="og:description" content="How NASCAR gets fan insights in minutes, not weeks, with aiRA, and the brands already using it.">
-  <meta property="og:image" content="https://askaira.ai/assets/og/og-image.png">
+  <meta property="og:image" content="https://askaira.ai/assets/og/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="aiRA, the on-demand insights and analytics agent for customer data, shown beside its workspace: a question, the reasoning it ran, and the dashboard it built.">
@@ -21,17 +21,12 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Customers | aiRA">
   <meta name="twitter:description" content="How NASCAR gets fan insights in minutes, not weeks, with aiRA, and the brands already using it.">
-  <meta name="twitter:image" content="https://askaira.ai/assets/og/og-image.png">
+  <meta name="twitter:image" content="https://askaira.ai/assets/og/og-image.jpg">
   <link rel="icon" href="/assets/brand/aira-mark.svg" type="image/svg+xml">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- Fonts load without blocking first paint (4 Oct, PageSpeed): the
-       stylesheet is preloaded and switched on when it lands; display=swap
-       already swaps text in when the files arrive. Weights trimmed to the
-       400..700 the CSS uses (Google Sans Flex 117KB to 82KB). -->
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Geist+Mono:wght@400;500;600&family=Google+Sans+Flex:opsz,wght@6..144,400..700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Geist+Mono:wght@400;500;600&family=Google+Sans+Flex:opsz,wght@6..144,400..700&display=swap"></noscript>
+  <!-- Fonts are self-hosted (22 Oct): @font-face sits at the top of
+       tokens.css with font-display: swap. They are deliberately NOT preloaded:
+       a preload made the font files compete with the CSS and measured slower. -->
 
   <link rel="stylesheet" href="/style/tokens.css">
   <link rel="stylesheet" href="/style/global.css">
@@ -40,14 +35,39 @@
 
   <script src="/js/components.js" defer></script>
   <script src="/js/reveal.js" defer></script>
-  <script src="/js/eyebrow-scramble.js" defer></script>
   <script src="/js/logo-grid.js" defer></script>
+  <!-- Breadcrumb for search results (26 Nov, technical audit, High: "Eighteen pages have no structured data at all"). Mirrors the page's place on the site; the name is the page's own title or visible breadcrumb. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://askaira.ai/customers#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://askaira.ai/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Customers",
+            "item": "https://askaira.ai/customers"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body class="page-customers">
 
   <div id="navbar-placeholder"></div>
 
-  <main>
+  <main id="main">
 
     <!-- ================= HERO ================= -->
     <!-- cartesia.ai/customers' hero (user, 4 Oct): a SHORT band, the H1 on
@@ -139,7 +159,30 @@
                LOGO USE, which is not the same as how many customers aiRA has,
                and the site does not know the second number. -->
           <p class="lgrid__label">Brands already using aiRA</p>
-          <div class="lgrid__grid" data-logo-grid>
+          <!-- THE NAMES AS TEXT (26 Nov, technical audit, High: "A model
+               reading the page without JavaScript cannot answer basic company
+               questions"). The wall is images, so an assistant reading the
+               page text could not name one customer. This list is the text
+               version: every brand on the wall and on the bench below, in
+               that order. Visually hidden, so the design is unchanged; the
+               rotating grid is aria-hidden so screen readers hear the names
+               once, as a list, instead of logos moving under them.
+               ADD A LOGO, ADD ITS NAME HERE. -->
+          <ul class="sr-only">
+            <li>NASCAR</li>
+            <li>Shell</li>
+            <li>Hertz</li>
+            <li>Rack Room Shoes</li>
+            <li>ASICS</li>
+            <li>IndiGo</li>
+            <li>Arvind</li>
+            <li>Redtag</li>
+            <li>Aditya Birla Lifestyle Brands</li>
+            <li>Kanmo Group</li>
+            <li>Indian Terrain</li>
+            <li>Cochran</li>
+          </ul>
+          <div class="lgrid__grid" data-logo-grid aria-hidden="true">
             <div class="lgrid__tile">
               <span class="lgrid__logo lgrid__logo--wide">
                 <img src="/assets/logos/nascar-color.svg" alt="NASCAR" width="299" height="50">
@@ -348,30 +391,24 @@
     <div class="joint" aria-hidden="true"></div>
 
     <!-- ================= BOOK CTA ================= -->
-    <!-- The SPLIT variant shared with /product and index.html. -->
-    <section class="section section--wash book">
+    <!-- The site-wide dark close (30 Nov, unparked), same markup and copy as
+         /about and /product; it runs into the dark footer. -->
+    <section class="section section--inv bookcta" data-nav-dark>
+      <div class="bookcta__ground" aria-hidden="true"></div>
       <div class="padding-global">
         <div class="container">
-          <div class="book__frame reveal">
-            <div class="book__card book__card--split">
-              <div class="book__body">
-                <h2 class="book__title">The question your team is still waiting on.</h2>
-                <p class="book__sub">
-                  Thirty minutes, one real question, answered live. We reply within
-                  one business day with a time and the security brief.
-                </p>
-                <a class="btn btn--lg book__cta" href="/book">Book a working session</a>
-              </div>
-              <div class="book__shot" aria-hidden="true">
-                <img src="/assets/product/workspace.png" alt="" width="2560" height="1598" loading="lazy" decoding="async">
-              </div>
+          <div class="bookcta__in reveal">
+            <h2 class="section-heading bookcta__t">The question your team is still waiting on.</h2>
+            <p class="section-sub bookcta__sub">Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.</p>
+            <div class="bookcta__row">
+              <a class="btn btn--primary btn--lg" href="/book">Book a working session</a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <div class="joint" aria-hidden="true"></div>
+    <div class="joint joint--to-footer" aria-hidden="true"></div>
 
   </main>
 

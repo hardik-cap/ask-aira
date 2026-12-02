@@ -1,0 +1,383 @@
+/* ==========================================================================
+   aiRA - customer story pages (/customers/nascar, 4 Oct), after
+   supercut.ai/customers/granola: brand, headline and pull quote; the film;
+   the story beside a sticky sidebar of facts; book. LIGHT, like /customers
+   (both went light on 4 Oct, user; they ran dark for part of the day). Named for the template rather than for
+   NASCAR, so the next story reuses it. Loads after tokens -> global ->
+   components.
+   ========================================================================== */
+
+/* ---- Hero ---------------------------------------------------------------- */
+
+.sthero__crumb { margin-bottom: var(--sp-12); }
+
+.sthero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: var(--sp-12);
+  align-items: center;
+}
+.sthero__copy { min-width: 0; }
+.sthero__by {
+  margin-top: var(--sp-8);
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+}
+.sthero__face { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; flex: none; }
+.sthero__by > span { display: flex; flex-direction: column; }
+.sthero__who { font-size: var(--t-body); font-weight: 500; color: var(--ink); }
+.sthero__role { font-size: var(--t-caption); color: var(--ink-3); }
+.sthero__mark {
+  display: block;
+  height: 28px;
+  width: auto;
+  margin-bottom: var(--sp-8);
+}
+.sthero__t {
+  font-family: var(--font-display);
+  /* 48px (--t-display-1s) since 4 Oct (user: "reduce size"), down from the
+     64px content-hero step: a story's headline sits over a photograph and
+     under a crumb and a logo, and at 64 it outweighed both. */
+  font-size: var(--t-display-1s);
+  font-weight: 500;
+  line-height: 1.04;
+  letter-spacing: var(--tr-display);
+  color: var(--ink);
+  text-wrap: balance;
+}
+.sthero__t em {
+  font-style: normal;
+  color: var(--primary-400);
+}
+
+
+/* ---- The film, inside the article column ------------------------------ */
+/* blog.apify.com's case-study layout (4 Oct): the film sits in the reading
+   column at the column's own width, a framed still that opens the lightbox,
+   rather than a section of its own. */
+.stvid { margin: 0; min-width: 0; }
+.stfilm__frame {
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+.stfilm__btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: var(--black);
+  cursor: pointer;
+  overflow: hidden;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.stfilm__shot {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1354 / 794;
+  object-fit: cover;
+  transition: transform var(--dur-slow) var(--ease);
+}
+/* A LIVE FRAME WITH A GLASS PLAY BUTTON (30 Nov, user, after
+   attio.com/customers/granola: "they play muted and different version of
+   same video ... also make our button look good and remove time"). Over the
+   clean poster, a muted ~11s preview cut (.stfilm__loop, js/film-preview.js)
+   fades in once it plays; a soft dim gathers behind the centre, and one
+   frosted pill sits in the middle: a white disc with the play mark and
+   "Watch the story". No running time. Hover is colour only (the disc goes
+   brand, the glass a step brighter); nothing changes size. */
+.stfilm__loop {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 600ms var(--ease), transform var(--dur-slow) var(--ease);
+  pointer-events: none;
+}
+.stfilm__loop.is-on { opacity: 1; }
+.stfilm__btn::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 46% 40% at 50% 50%,
+      color-mix(in srgb, var(--black) 34%, transparent) 0%,
+      transparent 100%),
+    color-mix(in srgb, var(--black) 12%, transparent);
+  transition: background-color var(--dur-fast) var(--ease);
+  pointer-events: none;
+}
+.stfilm__cta {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 1;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: 6px var(--sp-5) 6px 6px;
+  border-radius: var(--r-pill);
+  border: 1px solid color-mix(in srgb, var(--on-brand) 32%, transparent);
+  background: color-mix(in srgb, var(--on-brand) 16%, transparent);
+  -webkit-backdrop-filter: blur(12px) saturate(140%);
+  backdrop-filter: blur(12px) saturate(140%);
+  color: var(--on-brand);
+  box-shadow: 0 10px 30px -10px color-mix(in srgb, var(--black) 55%, transparent);
+  font-size: var(--t-body);
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  transition: background-color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease);
+}
+.stfilm__play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--on-brand);
+  color: var(--black);
+  transition: background-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
+}
+.stfilm__play svg { width: 16px; height: 16px; margin-left: 2px; }
+.stfilm__btn:hover .stfilm__cta,
+.stfilm__btn:focus-visible .stfilm__cta {
+  background: color-mix(in srgb, var(--on-brand) 26%, transparent);
+  border-color: color-mix(in srgb, var(--on-brand) 48%, transparent);
+}
+.stfilm__btn:hover .stfilm__play,
+.stfilm__btn:focus-visible .stfilm__play { background: var(--brand); color: var(--on-brand); }
+.stfilm__btn:hover .stfilm__shot,
+.stfilm__btn:hover .stfilm__loop { transform: scale(1.015); }
+.stfilm__btn:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  .stfilm__shot, .stfilm__loop, .stfilm__play, .stfilm__cta { transition: none; }
+}
+
+/* ---- The story and its sidebar ------------------------------------------ */
+
+.stbody__grid {
+  display: grid;
+  /* attio's body (4 Oct): company details LEFT, article right, 1 : 3. The
+     article's text keeps a 46rem measure inside its column. */
+  grid-template-columns: minmax(16rem, 1fr) minmax(0, 3fr);
+  gap: var(--sp-16);
+  align-items: start;
+}
+.stbody__article { max-width: 46rem; }
+.stbody__article > p {
+  font-size: var(--t-body-lg);
+  line-height: var(--lh-body);
+  color: var(--ink-2);
+}
+.stbody__article > p + p { margin-top: var(--sp-5); }
+.stbody__h {
+  font-family: var(--font-display);
+  font-size: var(--t-title-xl);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: var(--tr-display);
+  color: var(--ink);
+  margin: var(--sp-12) 0 var(--sp-4);
+}
+.stbody__h:first-child { margin-top: 0; }
+/* Anchored headings clear the floating nav when the contents list jumps. */
+.stbody__h { scroll-margin-top: calc(var(--nav-h) + var(--nav-float) + var(--sp-6)); }
+
+.stbody__article > .stbody__lead {
+  font-size: var(--t-body-xl);
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+/* The quote, INLINE in the story it belongs to: display type under a short
+   brand rule on top (never a left border, the user's "very AI made" call on
+   23 Sep), then the speaker with his portrait. */
+.stquote { margin: var(--sp-10) 0; }
+/* Phosphor Quotes duotone at 24px (user, 4 Oct), in the brand. It replaced
+   the short brand rule that sat on top. */
+.stquote__ic {
+  display: block;
+  width: 24px;
+  height: 24px;
+  color: var(--brand);
+  margin-bottom: var(--sp-4);
+}
+.stquote blockquote { margin: 0; }
+.stquote blockquote p {
+  font-family: var(--font-display);
+  font-size: var(--t-title-xl);
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: var(--tr-display);
+  color: var(--ink);
+}
+.stquote__by {
+  margin-top: var(--sp-5);
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+}
+.stquote__face {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.stquote__by > span { display: flex; flex-direction: column; }
+.stquote__who { font-size: var(--t-body); font-weight: 500; color: var(--ink); }
+.stquote__role { font-size: var(--t-caption); color: var(--ink-3); }
+
+
+
+.stside {
+  /* TOUCHES THE LEFT RAIL (user, 4 Oct: "make it touch to sides"): it
+     takes back .container's 20px gutter, the bento's giveback, so its edge
+     sits on the frame's vertical. Unwinds below 992 with the rails. */
+  margin-left: calc(-1 * var(--sp-5));
+  position: sticky;
+  top: calc(var(--nav-h) + var(--nav-float) + var(--sp-8));
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  padding: var(--sp-6);
+}
+.stside__logo { display: block; height: 28px; width: auto; margin-bottom: var(--sp-6); }
+/* SHORT MARKS (30 Nov, Hertz and Cochran): their artwork is about half
+   NASCAR's width at the same height, so 28px reads as a smudge beside it.
+   The logo wall's own correction: a compact mark takes a band up. */
+.sthero__mark--compact,
+.stside__logo--compact { height: 40px; }
+.stside__list { margin: 0; }
+.stside__list > div + div {
+  margin-top: var(--sp-4);
+  padding-top: var(--sp-4);
+  border-top: 1px solid var(--border);
+}
+.stside__list dt { font-size: var(--t-caption); color: var(--ink-3); }
+.stside__list dd {
+  margin: var(--sp-1) 0 0;
+  font-size: var(--t-body);
+  line-height: 1.5;
+  color: var(--ink);
+}
+.stside__cta { width: 100%; justify-content: center; margin-top: var(--sp-6); }
+
+/* ---- Responsive ---------------------------------------------------------- */
+
+@media (max-width: 991px) {
+  .sthero__grid { grid-template-columns: 1fr; gap: var(--sp-8); }
+  .stbody__grid { grid-template-columns: 1fr; gap: var(--sp-10); }
+  .stbody__article { order: -1; }
+  .stside { position: static; margin-left: 0; }
+}
+@media (max-width: 640px) {
+  .stbody__article > p { font-size: var(--t-body); }
+}
+
+/* The "More teams working with aiRA" row (.stories) moved to components.css
+   on 30 Nov, when the homepage took it too. */
+
+/* ---- The hero's brand photograph (30 Nov) ----------------------------------
+   The story's own brand photo (the one its customer card uses) runs END TO
+   END and up behind the floating header, the event pages' city hero move
+   (user: "make it end to end. within max width not working out"; a version
+   held between the rails lived one turn). The section pulls itself up by the
+   header's height and pads the same back; data-nav-dark plus the rule below
+   leave the bar transparent over the photo until the page scrolls. No frame
+   rails across a photograph. A dark ink keeps the copy readable, so the
+   hero's own inks go white, stated as primitives (--on-brand), since the
+   page around it is light. The logo is knocked white like the card's. */
+.sthero--photo {
+  --nav-stack: calc(var(--nav-h) + var(--nav-float) + 2px);
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  margin-top: calc(-1 * var(--nav-stack));
+  padding-top: calc(var(--nav-stack) + var(--section-pad));
+}
+.sthero--photo::before,
+.sthero--photo::after { display: none; }
+body.page-story .nav.nav-dark:not(.nav--scrolled) {
+  background-color: transparent !important;
+  border-color: transparent;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.sthero__ground {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  background: var(--black);
+}
+.sthero__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--pos, 50% 50%);
+}
+.sthero__ground::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg,
+      color-mix(in srgb, var(--black) 55%, transparent) 0%,
+      transparent 28%),
+    linear-gradient(90deg,
+      color-mix(in srgb, var(--black) 86%, transparent) 0%,
+      color-mix(in srgb, var(--black) 72%, transparent) 45%,
+      color-mix(in srgb, var(--black) 50%, transparent) 100%);
+}
+.sthero--photo > .padding-global { position: relative; z-index: 2; }
+.sthero--photo .crumb,
+.sthero--photo .crumb a { color: color-mix(in srgb, var(--on-brand) 68%, transparent); }
+.sthero--photo .crumb a:hover,
+.sthero--photo .crumb__current { color: var(--on-brand); }
+.sthero--photo .sthero__mark { filter: brightness(0) invert(1); }
+.sthero--photo .sthero__t { color: var(--on-brand); }
+.sthero--photo .sthero__t em { color: var(--primary-200); }
+.sthero--photo .sthero__who { color: var(--on-brand); }
+.sthero--photo .sthero__role { color: color-mix(in srgb, var(--on-brand) 68%, transparent); }
+.sthero--photo .sthero__face { border: 2px solid color-mix(in srgb, var(--on-brand) 24%, transparent); }
+.sthero--photo .stfilm__frame { border-color: color-mix(in srgb, var(--on-brand) 16%, transparent); }
+@media (max-width: 991px) {
+  .sthero__ground::after { background: color-mix(in srgb, var(--black) 80%, transparent); }
+}
+
+/* ---- The quote, first and centred (30 Nov) ---------------------------------
+   User, after supercut.ai/customers/granola: "show the quote centered and
+   first". One display quote straight under the hero, centred on a ~52rem
+   measure, the Quotes duotone above it and the speaker's byline under it.
+   The article no longer carries it. */
+.stpull .container { display: flex; justify-content: center; }
+.stquote--pull {
+  margin: 0;
+  max-width: 52rem;
+  text-align: center;
+}
+.stquote--pull .stquote__ic { width: 32px; height: 32px; margin: 0 auto var(--sp-6); }
+.stquote--pull blockquote p {
+  font-size: var(--t-display-2);
+  line-height: 1.25;
+  text-wrap: balance;
+}
+.stquote--pull .stquote__by { justify-content: center; margin-top: var(--sp-8); }
+.stquote--pull .stquote__by > span { text-align: left; }
+.stquote--pull .stquote__face { width: 56px; height: 56px; }
+@media (max-width: 640px) {
+  .stquote--pull blockquote p { font-size: var(--t-title-xl); }
+}

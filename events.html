@@ -28,6 +28,7 @@
   <link rel="stylesheet" href="/style/pages/events.css">
 
   <script src="/js/components.js" defer></script>
+  <script src="/js/consent.js" defer></script>
   <script src="/js/reveal.js" defer></script>
   <script src="/js/evreel.js" defer></script>
   <script src="/js/footer-cut.js" defer></script>
@@ -529,10 +530,10 @@
 
           <!-- ONE MOVING REEL (user, 10 Oct: "a carousal of images marquee
                moving all clubbed into one"), replacing the two labelled bento
-               galleries. Sixteen photographs, Captivate's eight then
-               Bengaluru's, and EACH CARRIES ITS EVENT AS A CHIP, so mixing the
-               two shoots in one strip cannot pass a photo off as the wrong
-               event. Two identical sets and a -50% translate make the loop
+               galleries. REFRESHED 30 Nov (user: "update the photo grid
+               with some fresh photos and old photos"): Chicago (LUXBAR) and
+               From Day One Los Angeles interleaved with the best of Captivate
+               2026 and Bengaluru, 19 photos; each alt names its event. Two identical sets and a -50% translate make the loop
                seamless; the SECOND SET is aria-hidden with empty alts, so a
                screen reader meets each photo once. Paused on hover and on
                focus; under reduced motion the belt stops and the first set
@@ -541,34 +542,46 @@
             <div class="evreel__belt">
               <div class="evreel__set">
                 <div class="evreel__mod evreel__mod--full">
-                  <figure class="evreel__ph"><img src="/assets/events/captivate-2026/fireside-welcome.jpg" alt="A fireside chat on the Captivate 2026 stage, between an aiRA banner and the Catalyzing Growth welcome banner" width="1600" height="1067" loading="lazy" decoding="async"></figure>
+                  <figure class="evreel__ph"><img src="/assets/events/chicago-2026/luxbar-exterior.jpg" alt="The LUXBAR sign lit up at night, venue of the Chicago evening" width="800" height="533" loading="lazy" decoding="async"></figure>
                 </div>
                 <div class="evreel__mod evreel__mod--layout">
-                  <figure class="evreel__ph" style="--pos: 50% 40%"><img src="/assets/events/captivate-2026/speaker-stage.jpg" alt="A speaker addressing the room from the Captivate stage" width="1200" height="800" loading="lazy" decoding="async"></figure>
-                  <figure class="evreel__ph"><img src="/assets/events/captivate-2026/aira-on-ipad.jpg" alt="An attendee typing a question into aiRA on an iPad" width="1200" height="800" loading="lazy" decoding="async"></figure>
+                  <figure class="evreel__ph" style="--pos: 50% 45%"><img src="/assets/events/chicago-2026/menu-card.jpg" alt="A guest holding the LUXBAR and aiRA dinner menu in Chicago" width="1023" height="1536" loading="lazy" decoding="async"></figure>
+                  <figure class="evreel__ph"><img src="/assets/events/captivate-2026/aira-panel.jpg" alt="A panel discussion on stage beside an aiRA banner" width="1200" height="800" loading="lazy" decoding="async"></figure>
+                  <figure class="evreel__ph"><img src="/assets/events/bengaluru/hands-on-laptop.jpg" alt="Attendees gathered round a laptop, working through an exercise together" width="1200" height="800" loading="lazy" decoding="async"></figure>
+                </div>
+                <div class="evreel__mod evreel__mod--full">
+                  <figure class="evreel__ph"><img src="/assets/events/fdo-la-2026/session-hands-up.jpg" alt="A full session room raising hands at From Day One Los Angeles" width="1200" height="800" loading="lazy" decoding="async"></figure>
+                </div>
+                <div class="evreel__mod evreel__mod--stack">
+                  <figure class="evreel__ph"><img src="/assets/events/chicago-2026/group-photo.jpg" alt="Guests and the aiRA team together at LUXBAR in Chicago" width="800" height="533" loading="lazy" decoding="async"></figure>
                   <figure class="evreel__ph"><img src="/assets/events/captivate-2026/table-smiles.jpg" alt="Three attendees laughing at a table with tablets open" width="1200" height="800" loading="lazy" decoding="async"></figure>
                 </div>
+                <div class="evreel__mod evreel__mod--tall">
+                  <figure class="evreel__ph" style="--pos: 55% 50%"><img src="/assets/events/fdo-la-2026/guests-talking.jpg" alt="Two attendees in conversation at From Day One Los Angeles" width="1200" height="800" loading="lazy" decoding="async"></figure>
+                </div>
                 <div class="evreel__mod evreel__mod--full">
-                  <figure class="evreel__ph"><img src="/assets/events/captivate-2026/aira-panel.jpg" alt="A panel discussion on stage beside an aiRA banner" width="1200" height="800" loading="lazy" decoding="async"></figure>
+                  <figure class="evreel__ph"><img src="/assets/events/captivate-2026/customer-panel.jpg" alt="A customer panel on the Captivate 2026 stage beside the aiRA banner" width="1600" height="1066" loading="lazy" decoding="async"></figure>
                 </div>
                 <div class="evreel__mod evreel__mod--stack">
-                  <figure class="evreel__ph"><img src="/assets/events/captivate-2026/hands-up.jpg" alt="A full room raising hands during a session at Captivate 2026" width="1600" height="1067" loading="lazy" decoding="async"></figure>
-                  <figure class="evreel__ph"><img src="/assets/events/captivate-2026/roundtable-session.jpg" alt="A small round-table session beside an aiRA banner" width="1200" height="800" loading="lazy" decoding="async"></figure>
+                  <figure class="evreel__ph"><img src="/assets/events/bengaluru/full-room.jpg" alt="The full room at round tables during the Bengaluru session" width="1600" height="1067" loading="lazy" decoding="async"></figure>
+                  <figure class="evreel__ph"><img src="/assets/events/chicago-2026/aira-napkins.jpg" alt="aiRA-branded napkins on a dinner table in Chicago" width="800" height="533" loading="lazy" decoding="async"></figure>
+                </div>
+                <div class="evreel__mod evreel__mod--full">
+                  <figure class="evreel__ph"><img src="/assets/events/chicago-2026/table-workshop.jpg" alt="Chicago guests leaning in over the table to work through the analytics challenge" width="800" height="533" loading="lazy" decoding="async"></figure>
+                </div>
+                <div class="evreel__mod evreel__mod--stack">
+                  <figure class="evreel__ph"><img src="/assets/events/fdo-la-2026/venue-entrance.jpg" alt="The entrance hall at Hudson Loft, Los Angeles, with the From Day One welcome sign" width="1200" height="800" loading="lazy" decoding="async"></figure>
+                  <figure class="evreel__ph"><img src="/assets/events/captivate-2026/evening-reception.jpg" alt="Attendees talking at the evening reception" width="1200" height="800" loading="lazy" decoding="async"></figure>
                 </div>
                 <div class="evreel__mod evreel__mod--tall">
-                  <figure class="evreel__ph" style="--pos: 45% 50%"><img src="/assets/events/captivate-2026/evening-reception.jpg" alt="Attendees talking at the evening reception" width="1200" height="800" loading="lazy" decoding="async"></figure>
+                  <figure class="evreel__ph" style="--pos: 50% 50%"><img src="/assets/events/bengaluru/aira-tote.jpg" alt="An aiRA tote bag printed with Ask, Think, Act" width="1200" height="800" loading="lazy" decoding="async"></figure>
                 </div>
                 <div class="evreel__mod evreel__mod--full">
-                  <figure class="evreel__ph"><img src="/assets/events/bengaluru/full-room.jpg" alt="The full room at round tables during the Bengaluru session" width="1600" height="1067" loading="lazy" decoding="async"></figure>
+                  <figure class="evreel__ph"><img src="/assets/events/captivate-2026/hands-up.jpg" alt="A full room raising hands during a session at Captivate 2026" width="1600" height="1067" loading="lazy" decoding="async"></figure>
                 </div>
                 <div class="evreel__mod evreel__mod--stack">
-                  <figure class="evreel__ph"><img src="/assets/events/bengaluru/hands-on-laptop.jpg" alt="Attendees gathered round a laptop, working through an exercise together" width="1200" height="800" loading="lazy" decoding="async"></figure>
-                  <figure class="evreel__ph"><img src="/assets/events/bengaluru/table-work.jpg" alt="A table of attendees following along on a laptop" width="1200" height="800" loading="lazy" decoding="async"></figure>
-                </div>
-                <div class="evreel__mod evreel__mod--layout">
-                  <figure class="evreel__ph" style="--pos: 50% 45%"><img src="/assets/events/bengaluru/aira-tote.jpg" alt="An aiRA tote bag printed with Ask, Think, Act" width="1200" height="800" loading="lazy" decoding="async"></figure>
-                  <figure class="evreel__ph"><img src="/assets/events/bengaluru/speaker-slide.jpg" alt="A speaker presenting the session's three takeaways on screen" width="1200" height="800" loading="lazy" decoding="async"></figure>
-                  <figure class="evreel__ph"><img src="/assets/events/bengaluru/prize-handoff.jpg" alt="An attendee receiving an aiRA tote on stage" width="1200" height="800" loading="lazy" decoding="async"></figure>
+                  <figure class="evreel__ph"><img src="/assets/events/chicago-2026/team-photo.jpg" alt="Members of the aiRA team at LUXBAR in Chicago" width="800" height="533" loading="lazy" decoding="async"></figure>
+                  <figure class="evreel__ph"><img src="/assets/events/fdo-la-2026/coffee-break.jpg" alt="Attendees talking over coffee at From Day One Los Angeles" width="1200" height="800" loading="lazy" decoding="async"></figure>
                 </div>
                 <div class="evreel__mod evreel__mod--full">
                   <figure class="evreel__ph"><img src="/assets/events/bengaluru/dinner-networking.jpg" alt="Attendees talking over dinner after the session" width="1200" height="800" loading="lazy" decoding="async"></figure>
@@ -576,34 +589,46 @@
               </div>
               <div class="evreel__set" aria-hidden="true">
                 <div class="evreel__mod evreel__mod--full">
-                  <figure class="evreel__ph"><img src="/assets/events/captivate-2026/fireside-welcome.jpg" alt="" width="1600" height="1067" loading="lazy" decoding="async"></figure>
+                  <figure class="evreel__ph"><img src="/assets/events/chicago-2026/luxbar-exterior.jpg" alt="" width="800" height="533" loading="lazy" decoding="async"></figure>
                 </div>
                 <div class="evreel__mod evreel__mod--layout">
-                  <figure class="evreel__ph" style="--pos: 50% 40%"><img src="/assets/events/captivate-2026/speaker-stage.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure>
-                  <figure class="evreel__ph"><img src="/assets/events/captivate-2026/aira-on-ipad.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure>
+                  <figure class="evreel__ph" style="--pos: 50% 45%"><img src="/assets/events/chicago-2026/menu-card.jpg" alt="" width="1023" height="1536" loading="lazy" decoding="async"></figure>
+                  <figure class="evreel__ph"><img src="/assets/events/captivate-2026/aira-panel.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure>
+                  <figure class="evreel__ph"><img src="/assets/events/bengaluru/hands-on-laptop.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure>
+                </div>
+                <div class="evreel__mod evreel__mod--full">
+                  <figure class="evreel__ph"><img src="/assets/events/fdo-la-2026/session-hands-up.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure>
+                </div>
+                <div class="evreel__mod evreel__mod--stack">
+                  <figure class="evreel__ph"><img src="/assets/events/chicago-2026/group-photo.jpg" alt="" width="800" height="533" loading="lazy" decoding="async"></figure>
                   <figure class="evreel__ph"><img src="/assets/events/captivate-2026/table-smiles.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure>
                 </div>
+                <div class="evreel__mod evreel__mod--tall">
+                  <figure class="evreel__ph" style="--pos: 55% 50%"><img src="/assets/events/fdo-la-2026/guests-talking.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure>
+                </div>
                 <div class="evreel__mod evreel__mod--full">
-                  <figure class="evreel__ph"><img src="/assets/events/captivate-2026/aira-panel.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure>
+                  <figure class="evreel__ph"><img src="/assets/events/captivate-2026/customer-panel.jpg" alt="" width="1600" height="1066" loading="lazy" decoding="async"></figure>
                 </div>
                 <div class="evreel__mod evreel__mod--stack">
-                  <figure class="evreel__ph"><img src="/assets/events/captivate-2026/hands-up.jpg" alt="" width="1600" height="1067" loading="lazy" decoding="async"></figure>
-                  <figure class="evreel__ph"><img src="/assets/events/captivate-2026/roundtable-session.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure>
+                  <figure class="evreel__ph"><img src="/assets/events/bengaluru/full-room.jpg" alt="" width="1600" height="1067" loading="lazy" decoding="async"></figure>
+                  <figure class="evreel__ph"><img src="/assets/events/chicago-2026/aira-napkins.jpg" alt="" width="800" height="533" loading="lazy" decoding="async"></figure>
+                </div>
+                <div class="evreel__mod evreel__mod--full">
+                  <figure class="evreel__ph"><img src="/assets/events/chicago-2026/table-workshop.jpg" alt="" width="800" height="533" loading="lazy" decoding="async"></figure>
+                </div>
+                <div class="evreel__mod evreel__mod--stack">
+                  <figure class="evreel__ph"><img src="/assets/events/fdo-la-2026/venue-entrance.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure>
+                  <figure class="evreel__ph"><img src="/assets/events/captivate-2026/evening-reception.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure>
                 </div>
                 <div class="evreel__mod evreel__mod--tall">
-                  <figure class="evreel__ph" style="--pos: 45% 50%"><img src="/assets/events/captivate-2026/evening-reception.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure>
+                  <figure class="evreel__ph" style="--pos: 50% 50%"><img src="/assets/events/bengaluru/aira-tote.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure>
                 </div>
                 <div class="evreel__mod evreel__mod--full">
-                  <figure class="evreel__ph"><img src="/assets/events/bengaluru/full-room.jpg" alt="" width="1600" height="1067" loading="lazy" decoding="async"></figure>
+                  <figure class="evreel__ph"><img src="/assets/events/captivate-2026/hands-up.jpg" alt="" width="1600" height="1067" loading="lazy" decoding="async"></figure>
                 </div>
                 <div class="evreel__mod evreel__mod--stack">
-                  <figure class="evreel__ph"><img src="/assets/events/bengaluru/hands-on-laptop.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure>
-                  <figure class="evreel__ph"><img src="/assets/events/bengaluru/table-work.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure>
-                </div>
-                <div class="evreel__mod evreel__mod--layout">
-                  <figure class="evreel__ph" style="--pos: 50% 45%"><img src="/assets/events/bengaluru/aira-tote.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure>
-                  <figure class="evreel__ph"><img src="/assets/events/bengaluru/speaker-slide.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure>
-                  <figure class="evreel__ph"><img src="/assets/events/bengaluru/prize-handoff.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure>
+                  <figure class="evreel__ph"><img src="/assets/events/chicago-2026/team-photo.jpg" alt="" width="800" height="533" loading="lazy" decoding="async"></figure>
+                  <figure class="evreel__ph"><img src="/assets/events/fdo-la-2026/coffee-break.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure>
                 </div>
                 <div class="evreel__mod evreel__mod--full">
                   <figure class="evreel__ph"><img src="/assets/events/bengaluru/dinner-networking.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure>

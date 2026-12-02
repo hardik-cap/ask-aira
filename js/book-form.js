@@ -64,6 +64,18 @@
         var el = form.querySelector('input[name="' + n + '"]');
         if (el && !el.value) el.disabled = true;
       });
+      /* ANALYTICS (1 Dec, audit: "a form_submit event on the booking form").
+         js/consent.js defines window.gtag only after the visitor accepts
+         cookies, so with no consent nothing is sent. A beacon survives the
+         page leaving for Formspark. generate_lead is GA4's standard lead
+         event; form_submit carries the audit's name. Mark generate_lead as a
+         key event in GA4 (Admin > Events). */
+      if (typeof window.gtag === 'function') {
+        try {
+          window.gtag('event', 'form_submit', { form_id: 'book_working_session', transport_type: 'beacon' });
+          window.gtag('event', 'generate_lead', { form_id: 'book_working_session', transport_type: 'beacon' });
+        } catch (err) {}
+      }
       setBusy(true);
     });
   }
