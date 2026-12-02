@@ -1782,3 +1782,32 @@ body:not(.page-events):not(.page-event):has(#navbar-placeholder:empty) { padding
     font-weight: 500;
   }
 }
+
+/* ---- Cookie banner (1 Dec) -------------------------------------------------
+   js/consent.js. A small card bottom-left on desktop, full width on phones.
+   Primitives only, since it sits over any ground, light or dark. */
+.consent {
+  position: fixed;
+  left: var(--sp-5);
+  bottom: var(--sp-5);
+  z-index: 900;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  width: min(26rem, calc(100vw - 2 * var(--sp-5)));
+  padding: var(--sp-5);
+  border-radius: var(--r-lg);
+  background: var(--black);
+  color: var(--on-brand);
+  box-shadow: var(--shadow-lg);
+  font-size: var(--t-body-sm);
+  line-height: 1.5;
+}
+.consent__t { margin: 0; color: color-mix(in srgb, var(--on-brand) 82%, transparent); }
+.consent__t a { color: var(--on-brand); text-decoration: underline; text-underline-offset: 2px; }
+.consent__b { display: flex; gap: var(--sp-3); justify-content: flex-end; }
+.consent .btn--secondary { background: transparent; color: var(--on-brand); border-color: color-mix(in srgb, var(--on-brand) 30%, transparent); }
+.consent .btn--primary { background: var(--on-brand); color: var(--black); }
+@media (max-width: 640px) {
+  .consent { left: var(--pad-x); right: var(--pad-x); bottom: var(--pad-x); width: auto; }
+}

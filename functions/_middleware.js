@@ -156,12 +156,12 @@ function retiredTarget(path) {
      Access-Control-Allow-Origin: *, which a document never needs. */
 const CSP = [
   "default-src 'self'",
-  "script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' https://challenges.cloudflare.com https://static.cloudflareinsights.com https://embed.lu.ma https://www.youtube.com https://s.ytimg.com",
+  "script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' https://challenges.cloudflare.com https://static.cloudflareinsights.com https://embed.lu.ma https://www.youtube.com https://s.ytimg.com https://www.googletagmanager.com https://ddwl4m2hdecbv.cloudfront.net",
   "style-src 'self' 'unsafe-inline' https://embed.lu.ma",
   "img-src 'self' data: https:",
   "font-src 'self'",
   "media-src 'self'",
-  "connect-src 'self' https://submit-form.com https://cloudflareinsights.com https://*.lu.ma",
+  "connect-src 'self' https://submit-form.com https://cloudflareinsights.com https://*.lu.ma https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.cloudfront.net https://*.rb2b.com https://*.reb2b.com",
   "frame-src https://challenges.cloudflare.com https://www.google.com https://www.youtube.com https://www.youtube-nocookie.com https://luma.com https://lu.ma https://embed.lu.ma",
   "form-action 'self' https://submit-form.com",
   "frame-ancestors 'self'",
