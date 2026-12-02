@@ -112,6 +112,10 @@ const RETIRED = {
   '/dtc-ecommerce': '/product',
   '/catalysing-growth': '/',
   '/qsr-restaurants': '/solutions/restaurants-qsr',
+  // Customer story pages taken down 2 Dec (Hardik's review pending): 301 home.
+  '/customers/nascar': '/',
+  '/customers/hertz': '/',
+  '/customers/cochran': '/',
   '/solutions': '/#industries',
   /* The two homepage experiments and the style guide (29 Nov, technical
      audit, Low: "Draft homepages and the style guide are live in
