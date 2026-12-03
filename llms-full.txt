@@ -141,9 +141,31 @@ Customer story
 
 ### NASCAR gets fan insights in minutes, not weeks.
 
-NASCAR's marketing and CRM teams use aiRA, which already understands their fans, their data and the rhythm of a race season. Analysis that used to take weeks now takes minutes, so the team spends less time explaining and more time acting.
+NASCAR’s marketing and CRM teams use aiRA, which already understands their fans, their data and the rhythm of a race season. Analysis that used to take weeks now takes minutes, so the team spends less time explaining and more time acting.
+
+Read the NASCAR story
 
 Play the NASCAR story
+
+Customer story
+
+### Hertz frees up its team for more strategic work.
+
+Hertz’s loyalty team uses aiRA to take tedious, data-heavy work off its plate, dig deeper into member data than it set out to, and get suggestions on a problem before it asks for them.
+
+Read the Hertz story
+
+Play the Hertz story
+
+Customer story
+
+### Cochran turned days of reporting into minutes.
+
+Cochran’s marketing team uses aiRA to pull customer data, build dashboards and automate campaigns and customer journeys: work that used to take several days and a technical team.
+
+Read the Cochran story
+
+Play the Cochran story
 
 Against the category
 
@@ -505,6 +527,288 @@ aiRA reads your warehouse in place, inside your own region. No PII reaches the m
 ##### We say where aiRA is the wrong fit.
 
 Some questions are not ones aiRA should answer, and some teams are not ready for it. We will tell you which in the first session rather than the third month. It happens, and saying so early is cheaper for everyone.
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# NASCAR's Story
+
+URL: https://askaira.ai/customers/nascar
+
+> NASCAR's product marketing team uses aiRA to get answers without waiting on an analyst, spot shifts in member interest, report to partners faster and build promotions in minutes.
+
+Home
+
+NASCAR
+
+NASCAR
+
+## How NASCAR gets fan insights in minutes, not weeks.
+
+Donald Baal Managing Director, Product Marketing
+
+Watch the story 2:29
+
+About
+
+The sanctioning body for North America’s top stock-car racing series, with a fan rewards membership programme.
+
+Industry
+
+Sports and entertainment
+
+Team
+
+Product marketing
+
+Uses aiRA for
+
+Member engagement, partner reporting, executive dashboards, promotions
+
+Book a working session
+
+NASCAR’s product marketing team uses aiRA to get answers without waiting on an analyst, to spot shifts in member interest, to report to partners faster and to build promotions in minutes.
+
+### The answer sat behind an analyst or a dashboard
+
+Donald Baal runs product marketing at NASCAR. His team markets the sport’s digital products and drives engagement across them, which means a steady run of questions about what members are doing and why.
+
+Those answers used to take a while. A question went to a data analyst, or into a Tableau dashboard, and the team waited. That wait mattered more than usual, because NASCAR runs a great many of its campaigns with its official partners and sponsors, and those partners want answers too.
+
+### A conversation, not a queue
+
+With aiRA the team asks in plain language and gets the answer in the same sitting. It watches for shifts as well: when members start to lose interest in a promotion, or interest in one starts to climb, aiRA points it out. And when the answer has to travel upward, it builds the report and the executive dashboard that carry it.
+
+### It learned the sport, not just the data
+
+What surprised the team was how quickly aiRA picked up NASCAR itself. Compare a week this season with the same week last year and it does not stop at the week number: it accounts for the race having aired on a different network with a smaller audience, so the comparison is like for like and the gap in engagement is explained rather than misread.
+
+It really picked up quickly, not just the vocabulary, but the nuances of our sport.
+
+Donald Baal Managing Director, Product Marketing, NASCAR
+
+It reads signals across the sport as well as the programme, and it gets sharper the more the team uses it.
+
+### Partners and promotions, in minutes
+
+Two jobs moved most. Partner questions get answered in real time, with ideas for how to improve a campaign rather than only a report on how it did. And the team has started building promotions with aiRA as well, and turns changes around in minutes.
+
+### More customer stories.
+
+Customer story
+
+#### Hertz frees up its team for more strategic work.
+
+Hertz’s loyalty team uses aiRA to take tedious, data-heavy work off its plate, dig deeper into member data than it set out to, and get suggestions on a problem before it asks for them.
+
+Read the Hertz story
+
+Play the Hertz story
+
+Customer story
+
+#### Cochran turned days of reporting into minutes.
+
+Cochran’s marketing team uses aiRA to pull customer data, build dashboards and automate campaigns and customer journeys: work that used to take several days and a technical team.
+
+Read the Cochran story
+
+Play the Cochran story
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Hertz's Story
+
+URL: https://askaira.ai/customers/hertz
+
+> Hertz's loyalty team uses aiRA to speed up data-heavy work, find what it did not expect in its member data, and get proactive suggestions on the problem at hand.
+
+Home
+
+Hertz
+
+Hertz
+
+## How Hertz frees up its team for more strategic work.
+
+Ryan Mitchell Senior Director of Partnerships
+
+Watch the story 1:55
+
+About
+
+The car rental company. Capillary runs the points and status for its loyalty program’s millions of members.
+
+Industry
+
+Travel and car rental
+
+Team
+
+Loyalty, partnerships and sponsorships
+
+Uses aiRA for
+
+Data-heavy analysis, exploring member data, proactive suggestions
+
+Book a working session
+
+Hertz’s loyalty team uses aiRA to take tedious, data-heavy work off its plate, to dig deeper into member data than it set out to, and to get suggestions on a problem before it asks for them.
+
+### Open to AI, and using it a ton
+
+Ryan Mitchell heads loyalty at Hertz and works on partnerships and sponsorships as well. He has been at Hertz for seven years and in the industry for about twenty.
+
+The team was open to AI and to trying it. It is still relatively new in its journey with aiRA, but it has been using aiRA a ton, in various ways, to benefit the business.
+
+### Time back for the strategic work
+
+It really speeds things up, it drives productivity, it allows us to free up resources on some of the tedious data heavy tasks and drive more strategic value, which is great for us.
+
+Ryan Mitchell Senior Director of Partnerships, Hertz
+
+### One question leads to the next
+
+The part Ryan enjoys is that one question creates a lot more questions. Following them, the team has uncovered a lot it did not expect to find, deeper in the data.
+
+### Suggestions before you ask
+
+What stands out most is how proactive aiRA is. The team starts with a problem or a challenge; aiRA comes back with responses, and then with suggestions of its own for how to tackle it.
+
+### A head start on the data
+
+aiRA did not start from zero. Capillary already manages the points and status for all of Hertz’s millions of loyalty members, which Ryan calls a really good starting point.
+
+And it will keep getting better. As more data sources tie into it and the team fine-tunes it, aiRA gets smarter, and that is where the team’s excitement lies.
+
+### More customer stories.
+
+Customer story
+
+#### NASCAR gets fan insights in minutes, not weeks.
+
+NASCAR’s marketing and CRM teams use aiRA, which already understands their fans, their data and the rhythm of a race season. Analysis that used to take weeks now takes minutes, so the team spends less time explaining and more time acting.
+
+Read the NASCAR story
+
+Play the NASCAR story
+
+Customer story
+
+#### Cochran turned days of reporting into minutes.
+
+Cochran’s marketing team uses aiRA to pull customer data, build dashboards and automate campaigns and customer journeys: work that used to take several days and a technical team.
+
+Read the Cochran story
+
+Play the Cochran story
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Cochran's Story
+
+URL: https://askaira.ai/customers/cochran
+
+> Cochran's marketing team uses aiRA to pull customer lists, build campaign dashboards in minutes and automate campaigns and customer journeys across thirty dealerships.
+
+Home
+
+Cochran
+
+Cochran
+
+## How Cochran turned days of reporting into minutes.
+
+Dennis Criner Senior Marketing Manager
+
+Watch the story 2:38
+
+About
+
+An auto group of thirty dealerships representing twenty brands, with a loyalty program of its own.
+
+Industry
+
+Automotive retail
+
+Team
+
+Marketing
+
+Uses aiRA for
+
+Customer lists, campaign dashboards, automated campaigns and customer journeys
+
+Book a working session
+
+Cochran’s marketing team uses aiRA to pull customer data, build dashboards and automate campaigns and customer journeys: work that used to take several days and a technical team.
+
+### Thirty dealerships, one loyalty program
+
+Cochran set out to be the first in its local auto market to create a loyalty program of its own. Its thirty dealerships represent twenty brands, everything from Mercedes-Benz to Honda to Subaru, so the customer group is very vast. Dennis Criner is its senior marketing manager.
+
+### Every request took days
+
+Before aiRA, a request for specific customer data on the loyalty program was, in Dennis’s words, a heck of a challenge. The team had to tap into several software platforms to pull certain information, and into Insights+ from Capillary for more, and none of it covered everything they were looking for.
+
+Then it went to the technical team to build a customized report. That took several days and several points of communication, making sure different team members were aligned on one comprehensive report.
+
+### A game changer
+
+Once aiRA came into play, it was a game changer. The first time Dennis used it, he was impressed by how quickly it pulled the information, with only slight adjustments to his prompts.
+
+The team started with customer lists. As it got more comfortable, it branched out: building dashboards, automating marketing campaigns and automating customer journeys.
+
+### A campaign dashboard in minutes
+
+The moment that stood out was a simple prompt: build a dashboard showing how one of the auto campaigns did month over month, compared with last year. aiRA returned it in a matter of minutes, in a very visual, comprehensive and easily digestible format.
+
+Now the team can see where it is succeeding and where it is struggling, and evolve its strategy to reach the goals it set for itself.
+
+I think aiRA would be incredible for any team to have. I can’t imagine doing what we do today without aiRA.
+
+Dennis Criner Senior Marketing Manager, Cochran
+
+And Dennis knows the team is not yet using aiRA to its fullest potential, which is why he is excited about the next steps, and why he would very much recommend it.
+
+### More customer stories.
+
+Customer story
+
+#### NASCAR gets fan insights in minutes, not weeks.
+
+NASCAR’s marketing and CRM teams use aiRA, which already understands their fans, their data and the rhythm of a race season. Analysis that used to take weeks now takes minutes, so the team spends less time explaining and more time acting.
+
+Read the NASCAR story
+
+Play the NASCAR story
+
+Customer story
+
+#### Hertz frees up its team for more strategic work.
+
+Hertz’s loyalty team uses aiRA to take tedious, data-heavy work off its plate, dig deeper into member data than it set out to, and get suggestions on a problem before it asks for them.
+
+Read the Hertz story
+
+Play the Hertz story
 
 ### The question your team is still waiting on.
 
