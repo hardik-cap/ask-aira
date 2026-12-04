@@ -27,6 +27,12 @@
 /* The ticket's height, on the body because the band and the grid section
    below it both measure off it. */
 body.page-events { --tick-h: 56px; }
+/* THE TICKET IS HIDDEN WHILE NOTHING IS UPCOMING (4 Dec, user: the 2026
+   tour wrapped). Its straddle space collapses with it, so the band and
+   the grid meet at the seam as normal. Drop `hidden` from .evtick in
+   events.html when the next stop is listed. */
+.evtick[hidden] { display: none; }
+body.page-events:has(.evtick[hidden]) { --tick-h: 0px; }
 body.page-events .nav.nav-dark:not(.nav--scrolled) {
   background-color: transparent !important;
   border-color: transparent;
