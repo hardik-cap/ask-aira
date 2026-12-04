@@ -1146,8 +1146,11 @@
          (script off, it simply scrolls sideways) with arrow buttons
          js/home-events.js un-hides. Slides run in DATE ORDER.
          HAND-MAINTAINED WITH THE HUB. The LA/NYC slides link to the FDO
-         pages, so the standing FDO ship-blocker covers this section. -->
-    <section class="section hevents" id="events">
+         pages, so the standing FDO ship-blocker covers this section.
+         PARKED 4 Dec: New York (3 Dec) was the last 2026 stop and nothing is
+         upcoming. To restore it, add the next stop's slide, then remove
+         `hidden` here and on the joint after the section. -->
+    <section class="section hevents" id="events" hidden>
       <div class="padding-global">
         <div class="container">
           <div class="section-head hevents__head reveal">
@@ -1183,7 +1186,7 @@
       </div>
     </section>
 
-    <div class="joint" aria-hidden="true"></div>
+    <div class="joint" aria-hidden="true" hidden></div>
 
     <!-- ================= FAQ ================= -->
     <!-- The promptwatch two-column FAQ (20 Sep, user reference): the head and
