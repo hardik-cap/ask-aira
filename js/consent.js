@@ -93,8 +93,9 @@
     bar.setAttribute('role', 'dialog');
     bar.setAttribute('aria-label', 'Cookie preferences');
     bar.innerHTML =
-      '<p class="consent__t">We use cookies for analytics and to understand which companies visit. ' +
-      'Accept to allow them, or decline and the site works the same. ' +
+      '<p class="consent__t">We use analytics cookies to see how the site is used. ' +
+      'Accept to also let us see which companies visit. Decline and analytics stays anonymous, ' +
+      'with no cookies; the site works the same. ' +
       '<a href="/privacy-policy#website-cookies">Privacy policy</a></p>' +
       '<div class="consent__b">' +
       '<button type="button" class="btn btn--secondary btn--sm" data-c="declined">Decline</button>' +
