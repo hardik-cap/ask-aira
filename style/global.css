@@ -672,7 +672,9 @@ hr { border: 0; border-top: 1px solid var(--border); margin: 0; }
 /* Padding on the BODY, not a margin on the placeholder: the margin
    collapsed through the body, so the body itself moved 38px at the
    hand-over and still counted as a shift. */
-body:not(.page-events):not(.page-event):has(#navbar-placeholder:empty) { padding-top: var(--tourbar-h); }
+/* PARKED 4 Dec with the bar itself (navbar.html): with no bar shipping,
+   the reserved 38px would only open a gap and then close it.
+body:not(.page-events):not(.page-event):has(#navbar-placeholder:empty) { padding-top: var(--tourbar-h); } */
 .tourbar {
   box-sizing: border-box;
   min-height: var(--tourbar-h);

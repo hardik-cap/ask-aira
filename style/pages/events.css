@@ -27,6 +27,12 @@
 /* The ticket's height, on the body because the band and the grid section
    below it both measure off it. */
 body.page-events { --tick-h: 56px; }
+/* THE TICKET IS HIDDEN WHILE NOTHING IS UPCOMING (4 Dec, user: the 2026
+   tour wrapped). Its straddle space collapses with it, so the band and
+   the grid meet at the seam as normal. Drop `hidden` from .evtick in
+   events.html when the next stop is listed. */
+.evtick[hidden] { display: none; }
+body.page-events:has(.evtick[hidden]) { --tick-h: 0px; }
 body.page-events .nav.nav-dark:not(.nav--scrolled) {
   background-color: transparent !important;
   border-color: transparent;
@@ -352,6 +358,10 @@ a.evtick:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; }
 .evbar-head__lead { max-width: 40rem; }
 .evbar-head__t { margin: 0; }
 .evtools { display: flex; align-items: center; gap: var(--sp-3); }
+/* HIDDEN WHILE NOTHING IS UPCOMING (4 Dec, the 2026 tour wrapped): every
+   card is past, so the toggle would filter nothing. Drop `hidden` from
+   .evtools in events.html when the next stop is listed. */
+.evtools[hidden] { display: none; }
 
 /* SMALL, WITH A SLIDING ACTIVE STATE (user, 10 Oct: "make evfilter small,
    the active state moves and animates"). 36px tall. One black pill under

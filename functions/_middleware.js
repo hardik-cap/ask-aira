@@ -141,10 +141,9 @@ function retiredTarget(path) {
    dashboard (SSL/TLS > Edge Certificates), which covers every response.
 
    - Link advertises llms.txt and the sitemap to agents that read headers.
-   - The CSP is REPORT-ONLY: it blocks nothing, it only logs violations in
-     the browser console. Watch the console on staging for a week (open the
-     video, the map, the /book form with Turnstile, an event page), then
-     rename the header to Content-Security-Policy to enforce it. The one
+   - The CSP is ENFORCED since 6 Dec (audit, 5 Dec: a clean week of
+     report-only). A new third-party script, frame or beacon needs its
+     origin added below or the browser blocks it. The one
      inline script on the site is the html.js line in every <head>; it is
      allowed by its hash, so if that line ever changes the hash must be
      recomputed:
@@ -173,7 +172,7 @@ const PAGE_HEADERS = {
   'Link': '</llms.txt>; rel="llms-txt"; type="text/plain", </sitemap.xml>; rel="sitemap"; type="application/xml"',
   'X-Frame-Options': 'SAMEORIGIN',
   'Permissions-Policy': 'camera=(), microphone=(), geolocation=(), browsing-topics=()',
-  'Content-Security-Policy-Report-Only': CSP
+  'Content-Security-Policy': CSP
 };
 
 export async function onRequest({ request, next, env }) {

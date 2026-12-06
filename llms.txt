@@ -45,8 +45,7 @@ The full text of every page below is in https://askaira.ai/llms-full.txt.
 
 ## Events
 
-- [Events](https://askaira.ai/events): aiRA sessions and workshops, upcoming and past
-- [From Day One NYC Downtown: Marketing](https://askaira.ai/events/from-day-one-nyc-downtown-marketing): New York, 3 December 2026
+- [Events](https://askaira.ai/events): aiRA sessions and workshops; the 2026 US tour has wrapped and 2027 dates are to come
 
 ## Company
 
@@ -57,6 +56,7 @@ The full text of every page below is in https://askaira.ai/llms-full.txt.
 
 ## Optional
 
+- [Past event: From Day One NYC Downtown: Marketing](https://askaira.ai/events/from-day-one-nyc-downtown-marketing): New York, 3 December 2026
 - [Past event: Journey Optimizer Loyalty Tour, Dallas](https://askaira.ai/events/ai-analytics-workshop-dallas): 12 November 2026, with Accenture and Adobe
 - [Past event: The Future of AI in Customer Analytics, Chicago](https://askaira.ai/events/ai-analytics-workshop-chicago): 9 November 2026
 - [Past event: From Day One Los Angeles: Marketing](https://askaira.ai/events/from-day-one-los-angeles-marketing): 5 November 2026

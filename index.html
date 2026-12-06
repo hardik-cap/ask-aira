@@ -27,6 +27,8 @@
   <meta name="twitter:image" content="https://askaira.ai/assets/og/og-image.jpg">
 
   <link rel="icon" href="/assets/brand/aira-mark.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/brand/favicon-48.png">
+  <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 
   <!-- The product, for search engines and AI assistants (26 Nov, technical
        audit, High: "The homepage SoftwareApplication markup fails the Rich
@@ -1035,11 +1037,6 @@
                 Nobody pays for a login they never use, and adding the tenth marketer
                 costs nothing.
               </p>
-              <!-- The way to /pricing (4 Oct, user). A text link and not a
-                   button: the site keeps one conversion button, and this is a
-                   read-more. Same object as "Everything aiRA does in retail",
-                   relit for the dark band. -->
-              <!-- PARKED 22 Oct with /pricing: <a class="vdemo__more price__more" href="/pricing">See plans and pricing<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216,128l-72,72V56Z" opacity="0.2"/><path d="M221.66,122.34l-72-72A8,8,0,0,0,136,56v64H40a8,8,0,0,0,0,16h96v64a8,8,0,0,0,13.66,5.66l72-72A8,8,0,0,0,221.66,122.34ZM152,180.69V75.31L204.69,128Z"/></svg></a> -->
             </div>
           </div>
 
@@ -1141,8 +1138,11 @@
          (script off, it simply scrolls sideways) with arrow buttons
          js/home-events.js un-hides. Slides run in DATE ORDER.
          HAND-MAINTAINED WITH THE HUB. The LA/NYC slides link to the FDO
-         pages, so the standing FDO ship-blocker covers this section. -->
-    <section class="section hevents" id="events">
+         pages, so the standing FDO ship-blocker covers this section.
+         PARKED 4 Dec: New York (3 Dec) was the last 2026 stop and nothing is
+         upcoming. To restore it, add the next stop's slide, then remove
+         `hidden` here and on the joint after the section. -->
+    <section class="section hevents" id="events" hidden>
       <div class="padding-global">
         <div class="container">
           <div class="section-head hevents__head reveal">
@@ -1178,7 +1178,7 @@
       </div>
     </section>
 
-    <div class="joint" aria-hidden="true"></div>
+    <div class="joint" aria-hidden="true" hidden></div>
 
     <!-- ================= FAQ ================= -->
     <!-- The promptwatch two-column FAQ (20 Sep, user reference): the head and

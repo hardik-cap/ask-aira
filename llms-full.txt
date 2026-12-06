@@ -145,6 +145,8 @@ NASCAR’s marketing and CRM teams use aiRA, which already understands their fan
 
 Read the NASCAR story
 
+How NASCAR gets fan insights in minutes, not weeks
+
 Play the NASCAR story
 
 Customer story
@@ -225,16 +227,6 @@ Usage past your pool is billed quarterly at your rate. Past 120%, access can pau
 
 Every credit aiRA spends is written to a ledger that cannot be edited, so usage is auditable line by line.
 
-Events
-
-### We’ll see you on tour.
-
-Hands-on workshops, dinners and conference sessions where customer teams meet aiRA in person.
-
-See all events
-
-From Day One NYC Downtown: Marketing Thu 3 Dec2026 New YorkNY Event details
-
 FAQ
 
 ### Frequently asked, plainly answered.
@@ -283,7 +275,7 @@ Book a working session
 
 ---
 
-# Product
+# Product: how aiRA answers and acts
 
 URL: https://askaira.ai/product
 
@@ -450,7 +442,7 @@ Book a working session
 
 ---
 
-# About
+# About aiRA and Capillary
 
 URL: https://askaira.ai/about
 
@@ -861,7 +853,7 @@ Kanmo Group
 
 ---
 
-# Retail
+# Retail analytics agent for CRM and loyalty teams
 
 URL: https://askaira.ai/solutions/retail
 
@@ -874,6 +866,8 @@ aiRA reads the warehouse you already have, answers in plain language with the re
 Book a working session
 
 See use cases
+
+Inside a fashion store, clothes on rails and mannequins
 
 Eight kinds of retail
 
@@ -937,6 +931,8 @@ Book a working session
 
 See use cases
 
+A chef at work in a restaurant kitchen
+
 Why it is different here
 
 ### Marketing in QSR is not marketing in retail.
@@ -994,6 +990,8 @@ Travel is a low-frequency industry: the relationship has to survive the long qui
 Book a working session
 
 See use cases
+
+Breakfast served on the deck of a boat
 
 Why it is different here
 
@@ -1123,7 +1121,7 @@ Book a working session
 
 ---
 
-# Telecom
+# Telecom analytics agent for CRM and retention teams
 
 URL: https://askaira.ai/solutions/telecom
 
@@ -1136,6 +1134,8 @@ The relationship is a contract, so the end is on the calendar before the custome
 Book a working session
 
 See use cases
+
+Mobile network towers against the sky
 
 Why it is different here
 
@@ -1502,6 +1502,8 @@ aiRA beat a specialist analytics agency on eight of nine KPIs across a five-week
 - 6.7x Less erosion in average transaction value
 
 Value-fashion retailer, Saudi Arabia. 14.7 million customer base, weeks 34 to 38.
+
+Inside a fashion store, clothes on rails and mannequins
 
 ### The question your team is still waiting on.
 
@@ -1970,6 +1972,8 @@ Promotion creation time cut in half, with no configuration errors across the per
 
 Multi-category consumer superapp. 20.6 million active customers, more than 500 stores.
 
+Inside a fashion store, clothes on rails and mannequins
+
 ### The question your team is still waiting on.
 
 Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
@@ -2057,6 +2061,8 @@ A one-month push delivered 38 crore against a 35 crore target that was already t
 
 Electrical and consumer durables retailer, India.
 
+Inside a fashion store, clothes on rails and mannequins
+
 ### The question your team is still waiting on.
 
 Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
@@ -2065,11 +2071,11 @@ Book a working session
 
 ---
 
-# Events
+# Events: The Future of AI in Customer Analytics
 
 URL: https://askaira.ai/events
 
-> The Future of AI in Customer Analytics, live across the US: hands-on sessions for marketing, CRM, analytics and ecommerce teams. Next: New York, 3 Dec.
+> The Future of AI in Customer Analytics, live across the US: hands-on sessions for marketing, CRM, analytics and ecommerce teams. The 2026 tour has wrapped; 2027 is next.
 
 aiRA by Capillary presents
 
@@ -2081,36 +2087,49 @@ Live across US
 - Nov 05 Los Angeles, CA (completed)
 - Nov 09 Chicago, IL (completed)
 - Nov 12 Dallas, TX (completed)
-
-Dec 03 New York, NY
+- Dec 03 New York, NY (completed)
 
 2027 · New York · Atlanta · San Francisco · Los Angeles
 
 ### All events
 
-All Upcoming Past
+View of New York
 
 Organised by From Day One
 
-Upcoming Conference + Panel From Day One NYC Downtown: Marketing: Thu 3 Dec · 8:30 AM ET New York, NY Event details
+Conference + Panel From Day One NYC Downtown: Marketing: Thu 3 Dec · 8:30 AM ET New York, NY View event recap
+
+View of Dallas
 
 An Adobe event
 
 Live demo + Happy hour Journey Optimizer Loyalty Tour: Dallas: Thu 12 Nov · 2:00 PM CT Dallas, TX View event recap
 
+View of Chicago
+
 In association with The BIG Handshake Loyalty Chicago
 
 Workshop + Dinner The Future of AI in Customer Analytics: Chicago: Mon 9 Nov · 6:00 PM CT Chicago, IL View event recap
+
+View of Los Angeles
 
 Organised by From Day One
 
 Conference + Workshop From Day One Los Angeles: Marketing: Thu 5 Nov · 8:30 AM PT Los Angeles, CA View event recap
 
+The Capillary Captivate 2026 stage screen: Catalyzing Growth
+
 Product Roadmap Agentic workflows in aiRA: Wed 30 Sep · 3:30 PM CT Nashville, TN View event recap
+
+Aerial view of Gaylord Opryland, Nashville, the Captivate 2026 venue
 
 Product Roadmap From answers to action: aiRA as your always on growth engine: Tue 29 Sep · 5:00 PM CT Nashville, TN View event recap
 
+View of Nashville
+
 Workshop + Lunch The AI Analytics Workshop: Turn Customer Data Into Decisions: Tue 29 Sep · 10:00 AM CT Nashville, TN View event recap
+
+View of Bengaluru
 
 Presented by The Product Folks
 
@@ -2118,21 +2137,31 @@ Workshop + Dinner Inside the Best Consumer Retention & Growth Playbooks [Worksho
 
 ### Meet the speakers.
 
+Katherine Youngblood
+
 RaceTrac
 
 Katherine Youngblood Senior Marketing Manager, Loyalty:
+
+Charlie Nahra
 
 Walgreens
 
 Charlie Nahra Formerly Senior Director of Product Management:
 
+Donald Baal
+
 NASCAR
 
 Donald Baal Managing Director, Product Marketing:
 
+Ryan Mitchell
+
 Hertz
 
 Ryan Mitchell Senior Director of Partnerships:
+
+Joost Greve
 
 ADAC SE
 
@@ -2156,39 +2185,49 @@ North American Loyalty Association
 
 ### Bring the tour to your city.
 
+Audience raising their hands at Capillary Captivate 2026
+
 The Future of AI in Customer Analytics
 
 Coming to a city near you.
 
 ### From past events.
 
-A fireside chat on the Captivate 2026 stage, between an aiRA banner and the Catalyzing Growth welcome banner
+The LUXBAR sign lit up at night, venue of the Chicago evening
 
-A speaker addressing the room from the Captivate stage
-
-An attendee typing a question into aiRA on an iPad
-
-Three attendees laughing at a table with tablets open
+A guest holding the LUXBAR and aiRA dinner menu in Chicago
 
 A panel discussion on stage beside an aiRA banner
 
-A full room raising hands during a session at Captivate 2026
+Attendees gathered round a laptop, working through an exercise together
 
-A small round-table session beside an aiRA banner
+A full session room raising hands at From Day One Los Angeles
 
-Attendees talking at the evening reception
+Guests and the aiRA team together at LUXBAR in Chicago
+
+Three attendees laughing at a table with tablets open
+
+Two attendees in conversation at From Day One Los Angeles
+
+A customer panel on the Captivate 2026 stage beside the aiRA banner
 
 The full room at round tables during the Bengaluru session
 
-Attendees gathered round a laptop, working through an exercise together
+aiRA-branded napkins on a dinner table in Chicago
 
-A table of attendees following along on a laptop
+Chicago guests leaning in over the table to work through the analytics challenge
+
+The entrance hall at Hudson Loft, Los Angeles, with the From Day One welcome sign
+
+Attendees talking at the evening reception
 
 An aiRA tote bag printed with Ask, Think, Act
 
-A speaker presenting the session's three takeaways on screen
+A full room raising hands during a session at Captivate 2026
 
-An attendee receiving an aiRA tote on stage
+Members of the aiRA team at LUXBAR in Chicago
+
+Attendees talking over coffee at From Day One Los Angeles
 
 Attendees talking over dinner after the session
 
@@ -2230,9 +2269,9 @@ Our session
 
 A panel seat
 
-Apply to attend through From Day One
+This event has ended
 
-Apply to attend
+See all events
 
 ### About Event
 
@@ -2252,7 +2291,7 @@ At our conference of leaders in marketing, sales, advertising, and customer expe
 
 #### aiRA at the conference
 
-aiRA by Capillary joins the speaker line-up on one of the day’s panels. From Day One has not published the schedule yet; the panel and its time follow when it does.
+aiRA by Capillary joined the speaker line-up on one of the day’s panels.
 
 #### The themes
 
@@ -2393,7 +2432,7 @@ Happy hour and networking
 
 This event has ended
 
-See upcoming events
+See all events
 
 ### About Event
 
@@ -2523,7 +2562,7 @@ Drinks, snacks and dinner
 
 This event has ended
 
-See upcoming events
+See all events
 
 ### About Event
 
@@ -2611,37 +2650,39 @@ Open in Google Maps
 
 #### Share this event
 
-### From past events.
+### From the room.
 
-A fireside chat on the Captivate 2026 stage, between an aiRA banner and the Catalyzing Growth welcome banner
+At LUXBAR, Chicago, on 9 November.
 
-A speaker addressing the room from the Captivate stage
+The LUXBAR sign lit up at night outside the Chicago venue
 
-An attendee typing a question into aiRA on an iPad
+A guest holding the evening's LUXBAR and aiRA dinner menu
 
-Three attendees laughing at a table with tablets open
+A guest scrolling through aiRA on an iPad at the dinner table
 
-A panel discussion on stage beside an aiRA banner
+aiRA-branded napkins on a dinner table
 
-A full room raising hands during a session at Captivate 2026
+Guests and the aiRA team together for a group photo at LUXBAR
 
-A small round-table session beside an aiRA banner
+Guests around the long dinner table during the session
 
-Attendees talking at the evening reception
+Guests talking across the table over dinner
 
-The full room at round tables during the Bengaluru session
+The host talking the room through the evening
 
-Attendees gathered round a laptop, working through an exercise together
+A host speaking at the head of the dinner table
 
-A table of attendees following along on a laptop
+Guests leaning in over the table to work through the analytics challenge
 
-An aiRA tote bag printed with Ask, Think, Act
+Guests mingling at the bar before dinner
 
-A speaker presenting the session's three takeaways on screen
+Two guests posing together at LUXBAR
 
-An attendee receiving an aiRA tote on stage
+Members of the aiRA team at LUXBAR
 
-Attendees talking over dinner after the session
+Guests listening along the table
+
+Guests chatting standing up between courses
 
 ---
 
@@ -2683,7 +2724,7 @@ Workshop, 11:35 AM to 12:20 PM PT
 
 This event has ended
 
-See upcoming events
+See all events
 
 ### About Event
 
@@ -2805,37 +2846,37 @@ Open in Google Maps
 
 #### Share this event
 
-### From past events.
+### From the room.
 
-A fireside chat on the Captivate 2026 stage, between an aiRA banner and the Catalyzing Growth welcome banner
+At From Day One Los Angeles Live, Hudson Loft, on 5 November.
 
-A speaker addressing the room from the Captivate stage
+The entrance hall at Hudson Loft, with the From Day One welcome sign
 
-An attendee typing a question into aiRA on an iPad
+Two attendees deep in conversation between sessions
 
-Three attendees laughing at a table with tablets open
+A full session room raising hands at the From Day One backdrop
 
-A panel discussion on stage beside an aiRA banner
+Attendees at a round table taking notes
 
-A full room raising hands during a session at Captivate 2026
+A packed audience listening to a session
 
-A small round-table session beside an aiRA banner
+Two attendees smiling as they arrive
 
-Attendees talking at the evening reception
+Attendees talking over coffee during the break
 
-The full room at round tables during the Bengaluru session
+Attendees in conversation in the hall
 
-Attendees gathered round a laptop, working through an exercise together
+The session room from the back, presenters at the front
 
-A table of attendees following along on a laptop
+A table discussion during a breakout
 
-An aiRA tote bag printed with Ask, Think, Act
+Audience members listening closely
 
-A speaker presenting the session's three takeaways on screen
+Attendees talking across a round table
 
-An attendee receiving an aiRA tote on stage
+A small group chatting in the lounge
 
-Attendees talking over dinner after the session
+Attendees following along in a session
 
 ---
 
@@ -2875,7 +2916,7 @@ Ryman Ballroom ABDE
 
 This event has ended
 
-See upcoming events
+See all events
 
 ### About the talk
 
@@ -3035,7 +3076,7 @@ Magnolia Mezzanine 9-10
 
 This event has ended
 
-See upcoming events
+See all events
 
 ### About the talk
 
@@ -3167,7 +3208,7 @@ Followed by lunch
 
 This event has ended
 
-See upcoming events
+See all events
 
 ### About Event
 
@@ -3289,7 +3330,7 @@ The Product Folks
 
 This event has ended
 
-See upcoming events
+See all events
 
 ### About Event
 
