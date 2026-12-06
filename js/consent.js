@@ -21,6 +21,17 @@
       window.gtag = function () { window.dataLayer.push(arguments); };
       window.gtag('js', new Date());
       window.gtag('config', id);
+      // Lead event (audit, 5 Dec): Formspark redirects a booking to
+      // /book/thanks, so landing there is the submission. Once per tab, so
+      // a reload does not count the lead twice. Mark generate_lead as a key
+      // event in GA4 (Admin > Events).
+      if (location.pathname.replace(/\.html$/, '') === '/book/thanks') {
+        try {
+          if (sessionStorage.getItem('aira_lead')) return;
+          sessionStorage.setItem('aira_lead', '1');
+        } catch (e) {}
+        window.gtag('event', 'generate_lead', { form_id: 'book_working_session' });
+      }
     },
     // RB2B visitor identification (account aiRA Team, domain askaira.ai)
     function () {
