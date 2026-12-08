@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script>document.documentElement.classList.add('js')</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Customers | aiRA</title>
+  <meta name="description" content="How NASCAR, Hertz and Cochran use aiRA to get the answer, and the move it implies, in the same sitting.">
+  <link rel="canonical" href="https://askaira.ai/customers">
+
+  <!-- Social card. Shared image, the page's own title, description and url. -->
+  <meta property="og:title" content="Customers | aiRA">
+  <meta property="og:description" content="How NASCAR, Hertz and Cochran use aiRA to get the answer, and the move it implies, in the same sitting.">
+  <meta property="og:image" content="https://askaira.ai/assets/og/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="aiRA, the on-demand insights and analytics agent for customer data, shown beside its workspace: a question, the reasoning it ran, and the dashboard it built.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="aiRA">
+  <meta property="og:url" content="https://askaira.ai/customers">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Customers | aiRA">
+  <meta name="twitter:description" content="How NASCAR, Hertz and Cochran use aiRA to get the answer, and the move it implies, in the same sitting.">
+  <meta name="twitter:image" content="https://askaira.ai/assets/og/og-image.jpg">
+  <link rel="icon" href="/assets/brand/aira-mark.svg" type="image/svg+xml">
+
+  <!-- Fonts are self-hosted (22 Oct): @font-face sits at the top of
+       tokens.css with font-display: swap. They are deliberately NOT preloaded:
+       a preload made the font files compete with the CSS and measured slower. -->
+
+  <link rel="stylesheet" href="/style/tokens.css">
+  <link rel="stylesheet" href="/style/global.css">
+  <link rel="stylesheet" href="/style/components.css">
+  <link rel="stylesheet" href="/style/pages/customers.css">
+
+  <script src="/js/components.js" defer></script>
+  <script src="/js/reveal.js" defer></script>
+  <script src="/js/logo-grid.js" defer></script>
+  <!-- Breadcrumb for search results (26 Nov, technical audit, High: "Eighteen pages have no structured data at all"). Mirrors the page's place on the site; the name is the page's own title or visible breadcrumb. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://askaira.ai/customers#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://askaira.ai/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Customers",
+            "item": "https://askaira.ai/customers"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="page-customers">
+
+  <div id="navbar-placeholder"></div>
+
+  <main id="main">
+
+    <!-- ================= HERO ================= -->
+    <!-- cartesia.ai/customers' hero (user, 4 Oct): a SHORT band, the H1 on
+         the left and the sub opposite it on the right, with the NASCAR card
+         directly below. It replaced /about's tall bottom-left shape. The one-row logo marquee that held the
+         right half came OUT on the same call; its markup and CSS are in git.
+         With it went the anonymity trade CLAUDE.md records: no customer mark
+         now sits on the same page as the anonymised studies. -->
+    <!-- Two columns (user, 4 Oct): the headline bottom-left, and the cleared
+         logos as ONE-ROW marquee on the right, ported from sv-efferd's Logo
+         Cloud Three (Magic UI's Marquee): the set repeated four times, each
+         copy sliding its own width plus the gap over 40s, linear, with a
+         mask that fades from both edges toward the centre. Copies two to four
+         are aria-hidden with empty alts, so each brand is read once. Logos
+         are WHITE here (user, 4 Oct, from supercut.ai's dark hero), a named
+         exception to the full-colour rule for this page only. The dashed
+         line down the middle is the reference's. Paused on hover, static
+         under reduced motion.
+         THE ANONYMITY TRADE STANDS, user's call: see CLAUDE.md /customers. -->
+    <section class="section cuhero">
+      <div class="padding-global">
+        <div class="container">
+          <div class="cuhero__copy reveal is-in">
+            <h1 class="cuhero__t">Teams that stopped waiting on <em>the answer</em>.</h1>
+            <p class="cuhero__sub">
+              How marketing and CRM teams use aiRA to get the answer, and the move
+              it implies, in the same sitting.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint" aria-hidden="true"></div>
+
+    <!-- ================= STORIES ================= -->
+    <!-- supercut.ai/customers' grid (user, 8 Dec): ONE LARGE STORY on top,
+         then the other two in two columns. Each card is the story's brand
+         photo with the copy over its foot. NO BUTTON WHERE THERE IS HOVER (user, 8 Dec): the title
+         is the link, stretched over the whole card by ::after. On touch
+         screens a dark secondary "Read the story" shows as the tap cue; it is
+         a decorative span, the title link underneath takes the tap. Copy is
+         the homepage .cstory card's own, trimmed. A new story joins as a
+         custory--half card; with an odd count the last one runs full width. -->
+    <section class="section custories">
+      <div class="padding-global">
+        <div class="container">
+          <div class="custories__grid">
+            <article class="custory custory--lead reveal">
+              <img class="custory__bg" src="/assets/nascar-bg.jpg" srcset="/assets/nascar-bg-1000.jpg 1000w, /assets/nascar-bg.jpg 2000w" sizes="100vw" alt="" width="2000" height="1333" fetchpriority="high" decoding="async" style="--pos: 50% 38%">
+              <div class="custory__body">
+                <img class="custory__mark custory__mark--nascar" src="/assets/logos/nascar.svg" alt="NASCAR" width="299" height="50" loading="lazy" decoding="async">
+                <h2 class="custory__t"><a class="custory__link" href="/customers/nascar">NASCAR gets fan insights in <em>minutes, not weeks</em>.</a></h2>
+                <p class="custory__sub">NASCAR&rsquo;s marketing and CRM teams use aiRA, which already understands their fans, their data and the rhythm of a race season.</p>
+                <span class="btn btn--secondary custory__more" aria-hidden="true">Read the story<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216,128l-72,72V56Z" opacity="0.2"/><path d="M221.66,122.34l-72-72A8,8,0,0,0,136,56v64H40a8,8,0,0,0,0,16h96v64a8,8,0,0,0,13.66,5.66l72-72A8,8,0,0,0,221.66,122.34ZM152,180.69V75.31L204.69,128Z"/></svg></span>
+              </div>
+            </article>
+            <article class="custory custory--half reveal">
+              <img class="custory__bg" src="/assets/customers/hertz-bg.jpg" srcset="/assets/customers/hertz-bg-1000.jpg 1000w, /assets/customers/hertz-bg.jpg 1600w" sizes="(min-width: 992px) 50vw, 100vw" alt="" width="1600" height="1067" loading="lazy" decoding="async" style="--pos: 50% 42%">
+              <div class="custory__body">
+                <img class="custory__mark custory__mark--hertz" src="/assets/logos/hertz.svg" alt="Hertz" width="142" height="50" loading="lazy" decoding="async">
+                <h2 class="custory__t"><a class="custory__link" href="/customers/hertz">Hertz frees up its team for <em>more strategic work</em>.</a></h2>
+                <p class="custory__sub">Hertz&rsquo;s loyalty team uses aiRA to take tedious, data-heavy work off its plate and dig deeper into member data than it set out to.</p>
+                <span class="btn btn--secondary custory__more" aria-hidden="true">Read the story<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216,128l-72,72V56Z" opacity="0.2"/><path d="M221.66,122.34l-72-72A8,8,0,0,0,136,56v64H40a8,8,0,0,0,0,16h96v64a8,8,0,0,0,13.66,5.66l72-72A8,8,0,0,0,221.66,122.34ZM152,180.69V75.31L204.69,128Z"/></svg></span>
+              </div>
+            </article>
+            <article class="custory custory--half reveal">
+              <img class="custory__bg" src="/assets/customers/cochran-bg.jpg" srcset="/assets/customers/cochran-bg-1000.jpg 1000w, /assets/customers/cochran-bg.jpg 1600w" sizes="(min-width: 992px) 50vw, 100vw" alt="" width="1600" height="1067" loading="lazy" decoding="async" style="--pos: 50% 55%">
+              <div class="custory__body">
+                <img class="custory__mark custory__mark--cochran" src="/assets/logos/cochran.svg" alt="Cochran" width="177" height="50" loading="lazy" decoding="async">
+                <h2 class="custory__t"><a class="custory__link" href="/customers/cochran">Cochran turned days of reporting into <em>minutes</em>.</a></h2>
+                <p class="custory__sub">Cochran&rsquo;s marketing team uses aiRA to pull customer data, build dashboards and automate campaigns across thirty dealerships.</p>
+                <span class="btn btn--secondary custory__more" aria-hidden="true">Read the story<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216,128l-72,72V56Z" opacity="0.2"/><path d="M221.66,122.34l-72-72A8,8,0,0,0,136,56v64H40a8,8,0,0,0,0,16h96v64a8,8,0,0,0,13.66,5.66l72-72A8,8,0,0,0,221.66,122.34ZM152,180.69V75.31L204.69,128Z"/></svg></span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint" aria-hidden="true"></div>
+
+
+    <!-- ================= LOGO GRID ================= -->
+    <!-- The shared two-row wall (user, 4 Oct: "below hero, bring our 2 row
+         logo grid"), the same fourteen cleared marks, seated order and bench
+         as index.html, /book and /about; styled in components.css and rotated
+         by js/logo-grid.js. ADDING A MARK MEANS ADDING IT TO ALL FOUR.
+         NOTE the anonymity trade is back with it: four of the anonymised
+         studies below describe brands on this wall (see CLAUDE.md). -->
+    <section class="section section--tight lgrid">
+      <div class="padding-global">
+        <div class="container">
+          <h2 class="sr-only">Customer brands live with aiRA</h2>
+          <!-- THE LABEL NAMES aiRA, NOT CAPILLARY, since 28 Sep. It read "aiRA
+               works where 100+ enterprise brands already trust Capillary",
+               which was the careful hedge context.md 15.4 required while these
+               marks were Capillary loyalty-platform customers rather than
+               confirmed aiRA users. THE USER SUPPLIED THE CLEARANCE that 15.4
+               asks for on 28 Sep, a sheet with an "aiRA User" column, and every
+               mark on this wall is one of the fourteen it marks Yes. So the
+               hedge is not needed and is now the wrong claim: a wall of
+               confirmed aiRA users captioned with Capillary's customer count
+               argues the weaker of the two available points.
+               NO COUNT IS STATED. Fourteen is how many the sheet clears for
+               LOGO USE, which is not the same as how many customers aiRA has,
+               and the site does not know the second number. -->
+          <p class="lgrid__label">Brands already using aiRA</p>
+          <!-- THE NAMES AS TEXT (26 Nov, technical audit, High: "A model
+               reading the page without JavaScript cannot answer basic company
+               questions"). The wall is images, so an assistant reading the
+               page text could not name one customer. This list is the text
+               version: every brand on the wall and on the bench below, in
+               that order. Visually hidden, so the design is unchanged; the
+               rotating grid is aria-hidden so screen readers hear the names
+               once, as a list, instead of logos moving under them.
+               ADD A LOGO, ADD ITS NAME HERE. -->
+          <ul class="sr-only">
+            <li>NASCAR</li>
+            <li>Shell</li>
+            <li>Hertz</li>
+            <li>Rack Room Shoes</li>
+            <li>ASICS</li>
+            <li>IndiGo</li>
+            <li>Arvind</li>
+            <li>Redtag</li>
+            <li>Aditya Birla Lifestyle Brands</li>
+            <li>Kanmo Group</li>
+            <li>Indian Terrain</li>
+            <li>Cochran</li>
+          </ul>
+          <div class="lgrid__grid" data-logo-grid aria-hidden="true">
+            <div class="lgrid__tile">
+              <span class="lgrid__logo lgrid__logo--wide">
+                <img src="/assets/logos/nascar-color.svg" alt="NASCAR" width="299" height="50">
+              </span>
+            </div>
+            <div class="lgrid__tile">
+              <span class="lgrid__logo lgrid__logo--badge">
+                <img src="/assets/logos/shell.svg" alt="Shell" width="54" height="50">
+              </span>
+            </div>
+            <div class="lgrid__tile">
+              <span class="lgrid__logo">
+                <img src="/assets/logos/hertz-color.svg" alt="Hertz" width="142" height="50">
+              </span>
+            </div>
+            <div class="lgrid__tile">
+              <span class="lgrid__logo lgrid__logo--xl">
+                <img src="/assets/logos/rack-room-shoes-color.svg" alt="Rack Room Shoes" width="50" height="50">
+              </span>
+            </div>
+            <div class="lgrid__tile">
+              <span class="lgrid__logo">
+                <img src="/assets/logos/asics.svg" alt="ASICS" width="150" height="50">
+              </span>
+            </div>
+            <div class="lgrid__tile">
+              <span class="lgrid__logo lgrid__logo--wide">
+                <img src="/assets/logos/indigo.svg" alt="IndiGo" width="230" height="47">
+              </span>
+            </div>
+            <div class="lgrid__tile">
+              <span class="lgrid__logo lgrid__logo--mid">
+              <img src="/assets/logos/arvind.svg" alt="Arvind" width="142" height="50">
+            </span>
+            </div>
+            <div class="lgrid__tile">
+              <span class="lgrid__logo lgrid__logo--wide">
+                <img src="/assets/logos/redtag.svg" alt="Redtag" width="230" height="42">
+              </span>
+            </div>
+            <div class="lgrid__tile">
+              <span class="lgrid__logo lgrid__logo--xl">
+                <img src="/assets/logos/aditya-birla-lifestyle-brands.svg" alt="Aditya Birla Lifestyle Brands" width="50" height="50">
+              </span>
+            </div>
+            <div class="lgrid__tile">
+              <span class="lgrid__logo lgrid__logo--badge">
+                <img src="/assets/logos/kanmo-group.svg" alt="Kanmo Group" width="223" height="65">
+              </span>
+            </div>
+          </div>
+          <!-- Benched logos rotate into the grid seat by seat. -->
+          <div class="lgrid__bench" hidden data-logo-bench>
+            <span class="lgrid__logo lgrid__logo--sq">
+              <img src="/assets/logos/indian-terrain.svg" alt="Indian Terrain" width="49" height="50">
+            </span>
+            <span class="lgrid__logo lgrid__logo--mid">
+              <img src="/assets/logos/cochran-color.svg" alt="Cochran" width="177" height="50">
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint" aria-hidden="true"></div>
+
+    <!-- ================= BOOK CTA ================= -->
+    <!-- The site-wide dark close (30 Nov, unparked), same markup and copy as
+         /about and /product; it runs into the dark footer. -->
+    <section class="section section--inv bookcta" data-nav-dark>
+      <div class="bookcta__ground" aria-hidden="true"></div>
+      <div class="padding-global">
+        <div class="container">
+          <div class="bookcta__in reveal">
+            <h2 class="section-heading bookcta__t">The question your team is still waiting on.</h2>
+            <p class="section-sub bookcta__sub">Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.</p>
+            <div class="bookcta__row">
+              <a class="btn btn--primary btn--lg" href="/book">Book a working session</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint joint--to-footer" aria-hidden="true"></div>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+</body>
+</html>

@@ -89,9 +89,9 @@
   <script src="/js/consent.js" defer></script>
   <script src="/js/reveal.js" defer></script>
   <script src="/js/home-events.js" defer></script>
+  <script src="/js/customer-stories.js" defer></script>
   <script src="/js/diagram.js" defer></script>
   <script src="/js/rotator.js" defer></script>
-  <script src="/js/video.js" defer></script>
   <script src="/js/marquee.js" defer></script>
   <script src="/js/logo-grid.js" defer></script>
   <script src="/js/session-card.js" defer></script>
@@ -684,79 +684,74 @@
 
     <div class="joint" aria-hidden="true"></div>
 
-    <!-- ================= NASCAR PROOF ================= -->
-    <!-- The customer story from the 15 Sep call: NASCAR, last section, beside
-         the form. One contained card inside the container (never full bleed):
-         the trackside photograph under an ink overlay on the left, the
-         Riverside take on the right, opening in the lightbox from its
-         supplied still. The clip is the raw "AI tool learns NASCAR's
-         nuances" take, shipped on the 19 Sep call; when Hardik's edited cut
-         lands, swap the src and nothing else. No quote and no numbers in the
-         copy: the testimonial text is still unapproved (context.md paragraph
-         5), and nothing placeholder ships. -->
-    <section class="section nproof">
+    <!-- ================= CUSTOMER STORIES ================= -->
+    <!-- The old NASCAR card, back (30 Nov, user: "same old nascar design we
+         had with cars, but add the tabs below"): one dark card, each story on
+         its own brand photograph (NASCAR's racetrack; the Hertz and Cochran
+         photos are STAND-INS cut from their films until the user supplies
+         better ones), the claim, sub and "Read the story" on the left, the film
+         on the right in the shared lightbox, and a row of logo TABS under it
+         that switch on click (js/customer-stories.js; the .cstory
+         component in components.css, shared with the story pages). Script off, the tabs
+         stay hidden and the three stories stack. -->
+    <section class="section cstory-sec" id="customers">
       <div class="padding-global">
         <div class="container">
-          <!-- section--inv on the card, not the section: the dark ground and
-               its text flips stay inside the max-width bounds. -->
-          <div class="nproof__card section--inv reveal">
-            <div class="nproof__bg" aria-hidden="true"></div>
-            <div class="nproof__main">
-              <p class="eyebrow">Customer story</p>
-              <h2 class="section-heading nproof__t">
-                NASCAR gets fan insights in <em>minutes, not weeks</em>.
-              </h2>
-              <p class="section-sub nproof__sub">
-                NASCAR's marketing and CRM teams use aiRA, which already understands
-                their fans, their data and the rhythm of a race season. Analysis that
-                used to take weeks now takes minutes, so the team spends less time
-                explaining and more time acting.
-              </p>
-              <img class="nproof__mark" src="/assets/logos/nascar.svg" alt="" aria-hidden="true"
-                   width="192" height="32" loading="lazy">
+          <div class="cstory section--inv reveal" data-hstory>
+            <div class="cstory__panels">
+            <div class="cstory__panel" id="cs-nascar" data-hstory-panel>
+              <img class="cstory__bg" src="/assets/nascar-bg.jpg" srcset="/assets/nascar-bg-1000.jpg 1000w, /assets/nascar-bg.jpg 2000w" sizes="100vw" alt="" width="2000" height="1333" loading="lazy" decoding="async" style="--pos: 50% 38%">
+              <div class="cstory__main">
+                <p class="eyebrow">Customer story</p>
+                <h2 class="section-heading cstory__t">NASCAR gets fan insights in <em>minutes, not weeks</em>.</h2>
+                <p class="section-sub cstory__sub">NASCAR&rsquo;s marketing and CRM teams use aiRA, which already understands their fans, their data and the rhythm of a race season. Analysis that used to take weeks now takes minutes, so the team spends less time explaining and more time acting.</p>
+                <p class="cstory__by">
+                  <img class="cstory__face" src="/assets/customers/donald-baal.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+                  <span><span class="cstory__who">Donald Baal</span><span class="cstory__role">Managing Director, Product Marketing, NASCAR</span></span>
+                </p>
+                <a class="btn btn--secondary cstory__more" href="/customers/nascar">Read the NASCAR story<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216,128l-72,72V56Z" opacity="0.2"/><path d="M221.66,122.34l-72-72A8,8,0,0,0,136,56v64H40a8,8,0,0,0,0,16h96v64a8,8,0,0,0,13.66,5.66l72-72A8,8,0,0,0,221.66,122.34ZM152,180.69V75.31L204.69,128Z"/></svg></a>
+              </div>
             </div>
-            <!-- The supplied still (20 Sep) with the play badge riding on
-                 it. Clicking opens the same lightbox the product tour uses
-                 (js/video.js), which means the 18MB take is never fetched
-                 until someone asks for it, and it plays big with aiRA's own
-                 controls instead of squeezed into this column.
-                 THE CUT IS THE APPROVED ONE since 27 Sep, supplied by the
-                 user as "NASCAR gets fan insights in minutes, not weeks.mov"
-                 and named for it: a produced 2:29 testimonial with Donald
-                 Baal's lower third, burnt-in subtitles, real Fan Rewards
-                 footage and an aiRA end card. It replaces nascar-nuances.mp4,
-                 the raw studio take, which nothing references now.
-                 NEITHER SUPPLIED FILE CAN SHIP: Cloudflare Pages refuses
-                 any single file over 25 MiB, and the master is 207MB while
-                 the 2.9Mbps mp4 supplied beside it is 54MB. It is transcoded
-                 from the MASTER, not from the 54MB copy, so the encode is
-                 first generation: 1920x1080 H.264 at 1150kbps video and
-                 96kbps AAC, landing at 21.6MB.
-                 RESOLUTION BEAT BITRATE HERE, which is worth keeping. Three
-                 encodes were compared on the hardest frame, the Fan Rewards
-                 UI at 0:40: 720p/950k was soft with ringing on the glyph
-                 edges, 720p/1200k was cleaner, and 1080p/1150k was crispest
-                 AND the smallest of the three at 21.6MB against 22.4. Half
-                 this cut is a static talking head and the other half is a
-                 static screen recording, so there is almost no motion for
-                 the extra pixels to cost anything, while the UI text has
-                 detail that downscaling destroys outright.
-                 Apple's own tools cannot do this: avconvert and
-                 AVAssetExportSession expose quality presets only, and their
-                 720p preset came out at 120MB, so the bitrate has to be set
-                 through AVAssetWriter. -->
-            <div class="nproof__media"
-                 data-video="/assets/video/nascar-minutes-not-weeks.mp4"
-                 data-video-poster="/assets/nascar-thumbnail.jpg"
-                 data-video-title="The NASCAR story">
-              <button class="nproof__btn" type="button" data-video-play>
-                <img class="nproof__shot" src="/assets/nascar-thumbnail.jpg"
-                     srcset="/assets/nascar-thumbnail-720.jpg 720w, /assets/nascar-thumbnail.jpg 1354w"
-                     sizes="(max-width: 991px) 92vw, 560px"
-                     alt="How NASCAR gets fan insights in minutes, not weeks" width="1354" height="794" loading="lazy" decoding="async">
-                <span class="nproof__play" aria-hidden="true"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M228.23,134.69,84.15,222.81A8,8,0,0,1,72,216.12V39.88a8,8,0,0,1,12.15-6.69l144.08,88.12A7.82,7.82,0,0,1,228.23,134.69Z" opacity="0.2"/><path d="M232.4,114.49,88.32,26.35a16,16,0,0,0-16.2-.3A15.86,15.86,0,0,0,64,39.87V216.13A15.94,15.94,0,0,0,80,232a16.07,16.07,0,0,0,8.36-2.35L232.4,141.51a15.81,15.81,0,0,0,0-27ZM80,215.94V40l143.83,88Z"/></svg></span>
-                <span class="sr-only">Play the NASCAR story</span>
-              </button>
+            <div class="cstory__panel" id="cs-hertz" data-hstory-panel>
+              <img class="cstory__bg" src="/assets/customers/hertz-bg.jpg" srcset="/assets/customers/hertz-bg-1000.jpg 1000w, /assets/customers/hertz-bg.jpg 1600w" sizes="100vw" alt="" width="1600" height="1067" loading="lazy" decoding="async" style="--pos: 50% 42%">
+              <div class="cstory__main">
+                <p class="eyebrow">Customer story</p>
+                <h2 class="section-heading cstory__t">Hertz frees up its team for <em>more strategic work</em>.</h2>
+                <p class="section-sub cstory__sub">Hertz&rsquo;s loyalty team uses aiRA to take tedious, data-heavy work off its plate, dig deeper into member data than it set out to, and get suggestions on a problem before it asks for them.</p>
+                <p class="cstory__by">
+                  <img class="cstory__face" src="/assets/events/speakers/ryan-mitchell.jpg" alt="" width="200" height="200" loading="lazy" decoding="async">
+                  <span><span class="cstory__who">Ryan Mitchell</span><span class="cstory__role">Senior Director of Partnerships, Hertz</span></span>
+                </p>
+                <a class="btn btn--secondary cstory__more" href="/customers/hertz">Read the Hertz story<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216,128l-72,72V56Z" opacity="0.2"/><path d="M221.66,122.34l-72-72A8,8,0,0,0,136,56v64H40a8,8,0,0,0,0,16h96v64a8,8,0,0,0,13.66,5.66l72-72A8,8,0,0,0,221.66,122.34ZM152,180.69V75.31L204.69,128Z"/></svg></a>
+              </div>
+            </div>
+            <div class="cstory__panel" id="cs-cochran" data-hstory-panel>
+              <img class="cstory__bg" src="/assets/customers/cochran-bg.jpg" srcset="/assets/customers/cochran-bg-1000.jpg 1000w, /assets/customers/cochran-bg.jpg 1600w" sizes="100vw" alt="" width="1600" height="1067" loading="lazy" decoding="async" style="--pos: 50% 55%">
+              <div class="cstory__main">
+                <p class="eyebrow">Customer story</p>
+                <h2 class="section-heading cstory__t">Cochran turned days of reporting into <em>minutes</em>.</h2>
+                <p class="section-sub cstory__sub">Cochran&rsquo;s marketing team uses aiRA to pull customer data, build dashboards and automate campaigns and customer journeys: work that used to take several days and a technical team.</p>
+                <p class="cstory__by">
+                  <img class="cstory__face" src="/assets/customers/dennis-criner.jpg" alt="" width="240" height="240" loading="lazy" decoding="async">
+                  <span><span class="cstory__who">Dennis Criner</span><span class="cstory__role">Senior Marketing Manager, Cochran</span></span>
+                </p>
+                <a class="btn btn--secondary cstory__more" href="/customers/cochran">Read the Cochran story<svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216,128l-72,72V56Z" opacity="0.2"/><path d="M221.66,122.34l-72-72A8,8,0,0,0,136,56v64H40a8,8,0,0,0,0,16h96v64a8,8,0,0,0,13.66,5.66l72-72A8,8,0,0,0,221.66,122.34ZM152,180.69V75.31L204.69,128Z"/></svg></a>
+              </div>
+            </div>
+            </div>
+            <div class="cstory__tabs" role="tablist" aria-label="Customer stories" hidden>
+            <button class="cstory__tab cstory__tab--nascar" type="button" data-hstory-tab aria-controls="cs-nascar">
+              <img src="/assets/logos/nascar.svg" alt="NASCAR" width="299" height="50" loading="lazy" decoding="async">
+              <span class="cstory__bar" data-hstory-bar aria-hidden="true"></span>
+            </button>
+            <button class="cstory__tab cstory__tab--hertz" type="button" data-hstory-tab aria-controls="cs-hertz">
+              <img src="/assets/logos/hertz.svg" alt="Hertz" width="142" height="50" loading="lazy" decoding="async">
+              <span class="cstory__bar" data-hstory-bar aria-hidden="true"></span>
+            </button>
+            <button class="cstory__tab cstory__tab--cochran" type="button" data-hstory-tab aria-controls="cs-cochran">
+              <img src="/assets/logos/cochran.svg" alt="Cochran" width="177" height="50" loading="lazy" decoding="async">
+              <span class="cstory__bar" data-hstory-bar aria-hidden="true"></span>
+            </button>
             </div>
           </div>
         </div>
