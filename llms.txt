@@ -20,6 +20,7 @@ The full text of every page below is in https://askaira.ai/llms-full.txt.
 - [Home](https://askaira.ai/): what aiRA is, how it works, pricing model, security and FAQ
 - [Product overview](https://askaira.ai/product): how aiRA reads the warehouse, answers with its reasoning shown and builds the move for a person to approve
 - [About](https://askaira.ai/about): where aiRA came from (analytics inside Capillary's loyalty platform), its mission and the four things it will not trade away
+- [Customers](https://askaira.ai/customers): the customer stories, NASCAR, Hertz and Cochran, and the brands using aiRA
 - [NASCAR's story](https://askaira.ai/customers/nascar): how NASCAR's product marketing team gets fan insights in minutes, not weeks
 - [Hertz's story](https://askaira.ai/customers/hertz): how Hertz's loyalty team frees up time from data-heavy work for more strategic work
 - [Cochran's story](https://askaira.ai/customers/cochran): how Cochran, an auto group of thirty dealerships, turned days of reporting into minutes
