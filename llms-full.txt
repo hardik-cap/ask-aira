@@ -149,16 +149,6 @@ Read the NASCAR story
 
 Customer story
 
-### Hertz frees up its team for more strategic work.
-
-Hertz’s loyalty team uses aiRA to take tedious, data-heavy work off its plate, dig deeper into member data than it set out to, and get suggestions on a problem before it asks for them.
-
-Ryan Mitchell Senior Director of Partnerships, Hertz
-
-Read the Hertz story
-
-Customer story
-
 ### Cochran turned days of reporting into minutes.
 
 Cochran’s marketing team uses aiRA to pull customer data, build dashboards and automate campaigns and customer journeys: work that used to take several days and a technical team.
@@ -530,7 +520,7 @@ Book a working session
 
 URL: https://askaira.ai/customers
 
-> How NASCAR, Hertz and Cochran use aiRA to get the answer, and the move it implies, in the same sitting.
+> How NASCAR and Cochran use aiRA to get the answer, and the move it implies, in the same sitting.
 
 ## Teams that stopped waiting on the answer.
 
@@ -538,27 +528,15 @@ How marketing and CRM teams use aiRA to get the answer, and the move it implies,
 
 NASCAR
 
-### NASCAR gets fan insights in minutes, not weeks.
+NASCAR gets fan insights in minutes, not weeks.
 
 NASCAR’s marketing and CRM teams use aiRA, which already understands their fans, their data and the rhythm of a race season.
 
-Read the NASCAR story
-
-Hertz
-
-### Hertz frees up its team for more strategic work.
-
-Hertz’s loyalty team uses aiRA to take tedious, data-heavy work off its plate and dig deeper into member data than it set out to.
-
-Read the Hertz story
-
 Cochran
 
-### Cochran turned days of reporting into minutes.
+Cochran turned days of reporting into minutes.
 
 Cochran’s marketing team uses aiRA to pull customer data, build dashboards and automate campaigns across thirty dealerships.
-
-Read the Cochran story
 
 ### Customer brands live with aiRA
 
@@ -648,110 +626,6 @@ It reads signals across the sport as well as the programme, and it gets sharper 
 Two jobs moved most. Partner questions get answered in real time, with ideas for how to improve a campaign rather than only a report on how it did. And the team has started building promotions with aiRA as well, and turns changes around in minutes.
 
 ### More customer stories.
-
-Customer story
-
-#### Hertz frees up its team for more strategic work.
-
-Hertz’s loyalty team uses aiRA to take tedious, data-heavy work off its plate, dig deeper into member data than it set out to, and get suggestions on a problem before it asks for them.
-
-Ryan Mitchell Senior Director of Partnerships, Hertz
-
-Read the Hertz story
-
-Customer story
-
-#### Cochran turned days of reporting into minutes.
-
-Cochran’s marketing team uses aiRA to pull customer data, build dashboards and automate campaigns and customer journeys: work that used to take several days and a technical team.
-
-Dennis Criner Senior Marketing Manager, Cochran
-
-Read the Cochran story
-
-### The question your team is still waiting on.
-
-Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
-
-Book a working session
-
----
-
-# Hertz's Story
-
-URL: https://askaira.ai/customers/hertz
-
-> Hertz's loyalty team uses aiRA to speed up data-heavy work, find what it did not expect in its member data, and get proactive suggestions on the problem at hand.
-
-Customers
-
-Hertz
-
-Hertz
-
-## How Hertz frees up its team for more strategic work.
-
-Ryan Mitchell Senior Director of Partnerships
-
-Watch the story
-
-It really speeds things up, it drives productivity, it allows us to free up resources on some of the tedious data heavy tasks and drive more strategic value, which is great for us.
-
-Ryan Mitchell Senior Director of Partnerships, Hertz
-
-About
-
-The car rental company. Capillary runs the points and status for its loyalty program’s millions of members.
-
-Industry
-
-Travel and car rental
-
-Team
-
-Loyalty, partnerships and sponsorships
-
-Uses aiRA for
-
-Data-heavy analysis, exploring member data, proactive suggestions
-
-Book a working session
-
-Hertz’s loyalty team uses aiRA to take tedious, data-heavy work off its plate, to dig deeper into member data than it set out to, and to get suggestions on a problem before it asks for them.
-
-### Open to AI, and using it a ton
-
-Ryan Mitchell heads loyalty at Hertz and works on partnerships and sponsorships as well. He has been at Hertz for seven years and in the industry for about twenty.
-
-The team was open to AI and to trying it. It is still relatively new in its journey with aiRA, but it has been using aiRA a ton, in various ways, to benefit the business.
-
-### Time back for the strategic work
-
-### One question leads to the next
-
-The part Ryan enjoys is that one question creates a lot more questions. Following them, the team has uncovered a lot it did not expect to find, deeper in the data.
-
-### Suggestions before you ask
-
-What stands out most is how proactive aiRA is. The team starts with a problem or a challenge; aiRA comes back with responses, and then with suggestions of its own for how to tackle it.
-
-### A head start on the data
-
-aiRA did not start from zero. Capillary already manages the points and status for all of Hertz’s millions of loyalty members, which Ryan calls a really good starting point.
-
-And it will keep getting better. As more data sources tie into it and the team fine-tunes it, aiRA gets smarter, and that is where the team’s excitement lies.
-
-### More customer stories.
-
-Customer story
-
-#### NASCAR gets fan insights in minutes, not weeks.
-
-NASCAR’s marketing and CRM teams use aiRA, which already understands their fans, their data and the rhythm of a race season. Analysis that used to take weeks now takes minutes, so the team spends less time explaining and more time acting.
-
-Donald Baal Managing Director, Product Marketing, NASCAR
-
-Read the NASCAR story
 
 Customer story
 
@@ -848,16 +722,6 @@ NASCAR’s marketing and CRM teams use aiRA, which already understands their fan
 Donald Baal Managing Director, Product Marketing, NASCAR
 
 Read the NASCAR story
-
-Customer story
-
-#### Hertz frees up its team for more strategic work.
-
-Hertz’s loyalty team uses aiRA to take tedious, data-heavy work off its plate, dig deeper into member data than it set out to, and get suggestions on a problem before it asks for them.
-
-Ryan Mitchell Senior Director of Partnerships, Hertz
-
-Read the Hertz story
 
 ### The question your team is still waiting on.
 

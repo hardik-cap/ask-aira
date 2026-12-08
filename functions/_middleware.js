@@ -120,7 +120,9 @@ const RETIRED = {
      home instead of on the 404. */
   '/index-v2': '/',
   '/index-v3': '/',
-  '/style-guide': '/'
+  '/style-guide': '/',
+  /* Hertz's story came down 8 Dec (user); old links land on the hub. */
+  '/customers/hertz': '/customers'
 };
 
 function normalise(path) {

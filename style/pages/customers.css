@@ -112,7 +112,6 @@
   filter: brightness(0) invert(1);
   margin-bottom: var(--sp-6);
 }
-.custory__mark--hertz { height: 34px; }
 .custory__mark--cochran { height: 38px; }
 
 .custory__t {

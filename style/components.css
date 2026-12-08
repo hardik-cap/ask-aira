@@ -3300,7 +3300,6 @@ a.biz:focus-visible .biz__ic::after {
   opacity: 0.4;
   transition: opacity var(--dur-fast) var(--ease);
 }
-.cstory__tab--hertz img { height: 34px; }
 .cstory__tab--cochran img { height: 38px; }
 .cstory__tab:hover img { opacity: 0.7; }
 .cstory__tab.is-on { background: color-mix(in srgb, var(--on-brand) 6%, transparent); }
@@ -3334,7 +3333,6 @@ a.biz:focus-visible .biz__ic::after {
 @media (max-width: 767px) {
   .cstory__tab { height: 72px; padding: 0 var(--sp-3); }
   .cstory__tab img { height: 18px; }
-  .cstory__tab--hertz img { height: 24px; }
   .cstory__tab--cochran img { height: 26px; }
 }
 @media (prefers-reduced-motion: reduce) {
