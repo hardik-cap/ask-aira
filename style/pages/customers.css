@@ -138,6 +138,21 @@
 .custory__link::after { content: ''; position: absolute; inset: 0; }
 .custory__link:focus-visible { outline: none; }
 .custory__link:focus-visible::after { outline: 2px solid var(--primary-200); outline-offset: -4px; }
+/* The touch cue (8 Dec, user): hover says "this opens" on a desktop, so the
+   button shows only where there is no hover. It is the dark-band secondary
+   (.section--inv .btn--secondary's look): a faint fill and a white hairline,
+   never the white fill. */
+.custory__more { display: none; margin-top: var(--sp-6); }
+.custory__more svg { width: 20px; height: 20px; flex: none; }
+@media (hover: none) {
+  .custory__more {
+    display: inline-flex;
+    background: color-mix(in srgb, var(--on-brand) 6%, transparent);
+    color: var(--ink-inv);
+    border-color: color-mix(in srgb, var(--on-brand) 32%, transparent);
+    box-shadow: none;
+  }
+}
 .custory:hover .custory__bg { transform: scale(1.02); }
 
 /* ---- Responsive --------------------------------------------------------- */
