@@ -38,7 +38,7 @@
   text-wrap: pretty;
 }
 
-/* ---- Stories: one large, two below (8 Dec, user, supercut.ai/customers) --
+/* ---- Stories: two up since 8 Dec (was one large over two, supercut) --------
    Each card is the story's brand photo with the copy over its foot. The
    photo is dark whatever the page is, so the type takes INVERSE inks
    directly. The grid gives back .container's 20px so it runs rail to rail
@@ -65,8 +65,13 @@
   background: var(--black);
 }
 .custory--lead { grid-column: 1 / -1; min-height: clamp(400px, 34vw, 520px); }
-/* An odd story out runs the full row rather than leave a hole. */
-.custory--half:last-child:nth-child(even) { grid-column: 1 / -1; }
+/* An odd story out runs the full row rather than leave a hole: under a lead
+   that is an even child, with no lead an odd one. */
+.custory--lead ~ .custory--half:last-child:nth-child(even),
+.custories__grid:not(:has(.custory--lead)) > .custory--half:last-child:nth-child(odd):not(:first-child) { grid-column: 1 / -1; }
+/* With no lead (8 Dec: NASCAR and Cochran, two up) the pair is the page, so
+   the cards stand taller than a supporting half. */
+.custories__grid:not(:has(.custory--lead)) > .custory { min-height: clamp(440px, 36vw, 560px); }
 
 .custory__bg {
   position: absolute;
@@ -112,7 +117,6 @@
   filter: brightness(0) invert(1);
   margin-bottom: var(--sp-6);
 }
-.custory__mark--hertz { height: 34px; }
 .custory__mark--cochran { height: 38px; }
 
 .custory__t {
