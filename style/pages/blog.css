@@ -1,0 +1,562 @@
+/* ==========================================================================
+   aiRA - /blog and /blog/<post>. One sheet for the listing and the post
+   template, like story.css serves every customer story. Loads after
+   tokens -> global -> components.
+
+   Shape from dub.co/blog (user, 8 Dec): a short graph-paper hero with the
+   title, a sub and category pills; a gapless three-column card grid drawn in
+   the frame's own hairlines, rail to rail. The post is a reading column
+   beside a grey sticky aside (author and contents).
+
+   HEADLESS CMS: the posts will come from WordPress (or Sanity) at build
+   time; this markup is the template the build fills. Post bodies arrive as
+   the editor's plain HTML, so .bprose styles ELEMENTS (h2, p, ul, figure,
+   blockquote, table, pre), never classes the editor would have to add.
+   ========================================================================== */
+
+/* ---- Hero ground: attio.com's first fold (user, 8 Dec) ---------------------
+   Three layers on one element, read from attio's own markup, bottom up:
+   a Primary radial rising from the foot (their #e6ecff / #bccbff / #86a0ee
+   are our Primary/50, /100 and /300 at the same lightness) at 40%; WHITE
+   VERTICAL LINES, 1px every 8px, at 40% of 78% white, which only show where
+   the colour is, so the foot reads as a fine grille; and on top an
+   oversized ellipse of the page ground hanging from the top edge, so the
+   copy sits on clean paper and the colour only rises from below.
+   Full bleed: it is a ground, like a section fill, not furniture between
+   the rails. The 8px pitch divides 80, and the lines are positioned from
+   --frame-x, so one of them lands on each rail.
+   An ELEMENT, because .section::before / ::after are the rails. */
+.bhero, .bpost-hero { position: relative; }
+.bhero__ground {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(70% 106.6667% at 50% 0%, var(--bg) 32%, transparent 64%),
+    repeating-linear-gradient(90deg,
+      color-mix(in srgb, var(--on-brand) 31%, transparent) 0 1px,
+      transparent 1px 8px),
+    radial-gradient(90% 80% at 50% 100%,
+      color-mix(in srgb, var(--primary-50) 40%, transparent) 0%,
+      color-mix(in srgb, var(--primary-100) 40%, transparent) 45%,
+      color-mix(in srgb, var(--primary-300) 40%, transparent) 100%);
+  background-size: 400% 150%, auto, auto;
+  background-position: 50% 0, var(--frame-x) 0, 0 0;
+  background-repeat: no-repeat, repeat, no-repeat;
+}
+/* IT CARRIES ON INTO THE SECTION BELOW (user, 8 Dec: "till hero not good,
+   do in grid section too"), the way attio's colour rises behind its product
+   window. ::after hangs off the ground's foot, --ground-run tall, with the
+   same lines and the same radial mirrored onto its top edge, so the two
+   meet at the joint with one horizontal profile, then dissolves downward.
+   The section below is transparent and its white cards sit over it, so the
+   colour reads in the flanks beside them. The cards paint above it because
+   they are positioned and later in the document. */
+.bhero__ground::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  height: var(--ground-run, 720px);
+  background-image:
+    repeating-linear-gradient(90deg,
+      color-mix(in srgb, var(--on-brand) 31%, transparent) 0 1px,
+      transparent 1px 8px),
+    radial-gradient(90% 80% at 50% 0%,
+      color-mix(in srgb, var(--primary-50) 40%, transparent) 0%,
+      color-mix(in srgb, var(--primary-100) 40%, transparent) 45%,
+      color-mix(in srgb, var(--primary-300) 40%, transparent) 100%);
+  background-position: var(--frame-x) 0, 0 0;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.55) 40%, transparent 100%);
+          mask-image: linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.55) 40%, transparent 100%);
+}
+.bhero .padding-global,
+.bpost-hero .padding-global { position: relative; z-index: 2; }
+
+/* ---- Listing hero --------------------------------------------------------- */
+.bhero { padding-block: var(--sp-20) var(--sp-10); }
+.bhero__t {
+  font-family: var(--font-display);
+  font-size: var(--t-display-0);
+  font-weight: 500;
+  line-height: var(--lh-display);
+  letter-spacing: var(--tr-display);
+  color: var(--ink);
+}
+.bhero__sub {
+  margin-top: var(--sp-4);
+  max-width: 34rem;
+  font-size: var(--t-body-xl);
+  line-height: var(--lh-body);
+  color: var(--ink-2);
+  text-wrap: pretty;
+}
+
+/* ---- Category filter ------------------------------------------------------
+   The /events toolbar's grammar (.evfilter): one black pill under the
+   buttons, placed off the pressed button's own box and sliding in x and
+   width. Shipped `hidden`; js/blog-filter.js shows it, so with the script
+   off the grid simply shows every post. A segmented control is the one place
+   a fill is the selected state. */
+.bfilter {
+  position: relative;
+  display: inline-flex;
+  gap: var(--sp-1);
+  margin-top: var(--sp-10);
+  max-width: 100%;
+}
+.bfilter[hidden] { display: none; }
+.bfilter__pill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: var(--pill-w, 0);
+  transform: translateX(var(--pill-x, 0));
+  border-radius: var(--r-md);
+  background: var(--black);
+  opacity: 0;
+  pointer-events: none;
+}
+.bfilter.is-live .bfilter__pill {
+  opacity: 1;
+  transition: transform 360ms cubic-bezier(0.34, 1.36, 0.64, 1), width 360ms cubic-bezier(0.34, 1.36, 0.64, 1);
+}
+.bfilter__btn {
+  position: relative;
+  z-index: 1;
+  flex: none;
+  height: 36px;
+  padding: 0 var(--sp-4);
+  border: 0;
+  border-radius: var(--r-md);
+  background: none;
+  font: 500 var(--t-body)/1 var(--font-sans);
+  color: var(--ink-2);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color var(--dur-fast) var(--ease);
+}
+.bfilter__btn:hover { color: var(--ink); }
+.bfilter__btn[aria-pressed="true"] { background: var(--black); color: var(--on-brand); }
+.bfilter.is-live .bfilter__btn[aria-pressed="true"] { background: none; }
+.bfilter__btn:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+
+/* ---- The card grid --------------------------------------------------------
+   Gapless and square, drawn in hairlines: each card draws its RIGHT and
+   BOTTOM line just outside itself and the grid clips at its own edge, so
+   the rails and the joints close the outside and nothing doubles. That also
+   survives the filter hiding cards, where :nth-child rules would not. The
+   grid gives back .container's 20px so its edges sit on the rails
+   (unwound below 992, with the rails). */
+.bgrid-sec { padding-block: 0; }
+.bgrid {
+  margin-inline: calc(-1 * var(--sp-5));
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  overflow: clip;
+}
+.bcard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+}
+/* The card's right and bottom hairline, hung 1px OUTSIDE its box on a
+   pseudo with z-index (an outer box-shadow would be painted over by the
+   next card's background). The grid's clip trims the outermost ones. */
+.bcard::before {
+  content: '';
+  position: absolute;
+  inset: 0 -1px -1px 0;
+  border-right: 1px solid var(--frame-line);
+  border-bottom: 1px solid var(--frame-line);
+  pointer-events: none;
+  z-index: 2;
+}
+.bcard[hidden] { display: none; }
+
+/* 1.91:1 is the social card's own ratio, so a post's featured image (cut
+   to 1200x630 for its og:image anyway) lands here uncropped. */
+.bcard__cover {
+  position: relative;
+  aspect-ratio: 1.91 / 1;
+  overflow: hidden;
+  background: var(--surface-2);
+  box-shadow: 0 1px 0 var(--frame-line);
+}
+.bcard__cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--pos, center);
+  transition: transform var(--dur-slow) var(--ease);
+}
+.bcard:hover .bcard__cover img { transform: scale(1.03); }
+
+.bcard__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: var(--sp-6);
+}
+.bcard__t {
+  font-family: var(--font-display);
+  font-size: var(--t-title);
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--ink);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  transition: color var(--dur-fast) var(--ease);
+}
+.bcard:hover .bcard__t { color: var(--brand-ink); }
+/* The title is the link and the whole card is its target. */
+.bcard__link { color: inherit; text-decoration: none; }
+.bcard__link::after { content: ''; position: absolute; inset: 0; z-index: 1; }
+.bcard__link:focus-visible { outline: none; }
+.bcard__link:focus-visible::after { outline: 2px solid var(--brand); outline-offset: -2px; }
+.bcard__x {
+  margin-top: var(--sp-2);
+  font-size: var(--t-body);
+  line-height: var(--lh-body);
+  color: var(--ink-2);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Byline: avatar, name, date. margin-top auto pins it to the card's foot so
+   bylines in a row share one line whatever the titles wrap to. */
+.bby {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  margin-top: auto;
+  padding-top: var(--sp-5);
+  font-size: var(--t-body);
+  color: var(--ink-3);
+}
+.bby__av {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  padding: 5px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+.bby__name { font-weight: 500; color: var(--ink); }
+
+/* ---- No image yet: the reserved-media placeholder -------------------------
+   (user, 8 Dec: "if no image just use a placeholder image icon"). The site's
+   own empty-well treatment, as /solutions' seat shots and the industry hero
+   do it: the Phosphor duotone Image glyph at 40px in --ink-faint, centred
+   on the grey well. Used by a card cover and the post cover alike. */
+.bcard__cover--ph,
+.bpost__cover--ph,
+.bfig-ph {
+  display: grid;
+  place-items: center;
+}
+/* An image slot inside a post body: the card's 1.91:1 well, framed like
+   a real figure image. */
+.bfig-ph {
+  aspect-ratio: 1.91 / 1;
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  background: var(--surface-2);
+}
+.bph {
+  width: 40px;
+  height: 40px;
+  color: var(--ink-faint);
+}
+
+/* ---- Post hero ------------------------------------------------------------ */
+.bpost-hero { padding-block: var(--sp-16) var(--sp-12); }
+.bpost__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-3);
+  font-size: var(--t-body);
+  color: var(--ink-3);
+}
+.bpost__cat {
+  display: inline-flex;
+  align-items: center;
+  height: 28px;
+  padding: 0 var(--sp-3);
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm, 8px);
+  background: var(--surface);
+  font-weight: 500;
+  color: var(--ink-2);
+  transition: color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease);
+}
+.bpost__cat:hover { color: var(--brand-ink); border-color: var(--brand-line); }
+.bpost__t {
+  margin-top: var(--sp-5);
+  max-width: 50rem;
+  font-family: var(--font-display);
+  font-size: var(--t-display-1s);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: var(--tr-display);
+  color: var(--ink);
+  text-wrap: balance;
+}
+.bpost__sub {
+  margin-top: var(--sp-5);
+  max-width: 42rem;
+  font-size: var(--t-body-xl);
+  line-height: var(--lh-body);
+  color: var(--ink-2);
+  text-wrap: pretty;
+}
+
+/* ---- Post body: reading column + aside ------------------------------------
+   Rail to rail like the grid. The aside is a grey column with its own
+   hairline down the seam; its contents stick under the header. */
+.bpost-body { padding-block: 0; }
+.bpost {
+  margin-inline: calc(-1 * var(--sp-5));
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+}
+.bpost__main { position: relative; min-width: 0; padding-bottom: var(--sp-16); background: var(--surface); }
+.bpost__cover {
+  aspect-ratio: 1.91 / 1;
+  overflow: hidden;
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--frame-line);
+}
+.bpost__cover img { width: 100%; height: 100%; object-fit: cover; object-position: var(--pos, center); }
+.bpost__main .bprose { padding: var(--sp-12) var(--sp-12) 0; max-width: calc(44rem + 2 * var(--sp-12)); }
+
+.bpost__aside {
+  position: relative;
+  border-left: 1px solid var(--frame-line);
+  background: var(--surface-2);
+}
+.bpost__aside-in {
+  position: sticky;
+  top: calc(var(--nav-h) + var(--nav-float) * 2 + 2px);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-8);
+  padding: var(--sp-10) var(--sp-8);
+}
+.baside__k {
+  font-size: var(--t-body);
+  color: var(--ink-3);
+  margin-bottom: var(--sp-3);
+}
+.bauthor { display: flex; align-items: center; gap: var(--sp-3); }
+.bauthor .bby__av { width: 40px; height: 40px; padding: 8px; }
+.bauthor__name { font-size: var(--t-body); font-weight: 500; color: var(--ink); }
+.bauthor__role { font-size: var(--t-body); color: var(--ink-3); }
+
+/* Contents: built by js/blog-toc.js from the article's h2s (a CMS body
+   carries none), so it ships `hidden` and appears only with the script. The
+   current section is marked by ink and a 2px rule on the list's own
+   hairline, the selected-tab mark, never a fill. */
+.btoc[hidden] { display: none; }
+.btoc__list { border-left: 1px solid var(--border); }
+.btoc__list a {
+  display: block;
+  margin-left: -1px;
+  padding: 6px 0 6px var(--sp-4);
+  border-left: 2px solid transparent;
+  font-size: var(--t-body);
+  line-height: 1.45;
+  color: var(--ink-3);
+  transition: color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease);
+}
+.btoc__list a:hover { color: var(--ink); }
+.btoc__list a[aria-current="true"] { color: var(--ink); border-left-color: var(--ink); }
+
+/* ---- Prose: what the CMS body turns into ----------------------------------
+   Element selectors under one class, at :where() weight so a component
+   placed inside a post can still style itself; only the vertical rhythm
+   (.bprose > ...) carries real weight, since the global reset's
+   `p { margin: 0 }` would otherwise win. 16px reading copy. */
+.bprose { font-size: var(--t-body-lg); line-height: 1.75; color: var(--ink-2); }
+.bprose > * + * { margin-top: var(--sp-5); }
+.bprose > h2 { margin-top: var(--sp-12); }
+:where(.bprose) h2 {
+  font-family: var(--font-display);
+  font-size: var(--t-title-xl);
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  scroll-margin-top: calc(var(--nav-h) + var(--nav-float) * 2 + var(--sp-6));
+}
+.bprose > h3 { margin-top: var(--sp-8); }
+:where(.bprose) h3 {
+  font-family: var(--font-display);
+  font-size: var(--t-title);
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--ink);
+}
+.bprose > h2 + *, .bprose > h3 + * { margin-top: var(--sp-3); }
+:where(.bprose) strong { font-weight: 600; color: var(--ink); }
+:where(.bprose) a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong, var(--border));
+  text-underline-offset: 0.2em;
+  transition: text-decoration-color var(--dur-fast) var(--ease);
+}
+:where(.bprose) a:hover { text-decoration-color: currentColor; }
+/* The global reset strips list markers; a document wants them back. */
+:where(.bprose) ul, :where(.bprose) ol { padding-left: 1.4em; }
+:where(.bprose) ul { list-style: disc; }
+:where(.bprose) ol { list-style: decimal; }
+:where(.bprose) li + li { margin-top: var(--sp-2); }
+:where(.bprose) li::marker { color: var(--ink-3); }
+.bprose > figure { margin-block: var(--sp-8); }
+:where(.bprose) figure img,
+:where(.bprose) > p > img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+}
+:where(.bprose) figcaption {
+  margin-top: var(--sp-3);
+  font-size: var(--t-body);
+  color: var(--ink-3);
+  text-align: center;
+}
+/* A quote is display type with the Phosphor Quotes glyph above it: no left
+   bar (the standing no-AI-slop rule). */
+.bprose > blockquote { margin-block: var(--sp-10); }
+:where(.bprose) blockquote {
+  font-family: var(--font-display);
+  font-size: var(--t-title-xl);
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+:where(.bprose) blockquote::before {
+  content: '';
+  display: block;
+  width: 24px;
+  height: 24px;
+  margin-bottom: var(--sp-4);
+  background: var(--brand);
+  -webkit-mask: url('/assets/icons/quotes.svg') center / contain no-repeat;
+          mask: url('/assets/icons/quotes.svg') center / contain no-repeat;
+}
+:where(.bprose) blockquote p + p { margin-top: var(--sp-3); }
+:where(.bprose) blockquote cite {
+  display: block;
+  margin-top: var(--sp-4);
+  font-family: var(--font-sans);
+  font-size: var(--t-body);
+  font-weight: 400;
+  font-style: normal;
+  color: var(--ink-3);
+}
+:where(.bprose) code {
+  padding: 2px 6px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-xs);
+  background: var(--surface-2);
+  font-family: var(--font-code);
+  font-size: 0.85em;
+  color: var(--ink);
+}
+:where(.bprose) pre {
+  padding: var(--sp-5);
+  border-radius: var(--r-lg);
+  background: var(--surface-inv);
+  overflow-x: auto;
+  font-size: var(--t-body);
+  line-height: 1.6;
+}
+:where(.bprose) pre code { padding: 0; border: 0; background: none; color: var(--ink-inv); }
+.bprose > hr { margin-block: var(--sp-12); }
+:where(.bprose) hr { border: 0; border-top: 1px solid var(--border); }
+:where(.bprose) table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--t-body);
+}
+:where(.bprose) th, :where(.bprose) td {
+  padding: var(--sp-3);
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+:where(.bprose) th { font-weight: 600; color: var(--ink); background: var(--surface-2); }
+
+/* ---- More posts ----------------------------------------------------------- */
+.bmore { padding-bottom: 0; background: var(--surface); }
+.bmore .section-head { margin-bottom: var(--sp-10); }
+.bmore .bgrid { border-top: 1px solid var(--frame-line); }
+.bmore__all {
+  justify-self: end;
+  font-size: var(--t-body);
+  font-weight: 500;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--border);
+  text-underline-offset: 0.25em;
+  transition: text-decoration-color var(--dur-fast) var(--ease);
+}
+.bmore__all:hover { text-decoration-color: currentColor; }
+
+/* ---- Responsive ----------------------------------------------------------- */
+@media (max-width: 1199px) {
+  .bpost { grid-template-columns: minmax(0, 1fr) 300px; }
+  .bpost__main .bprose { padding-inline: var(--sp-10); }
+}
+@media (max-width: 991px) {
+  .bgrid, .bpost { margin-inline: 0; }
+  .bgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  /* One column: the article, then the aside as a band under it. The
+     contents list goes: with the article above it there is nothing left
+     to jump to. */
+  .bpost { grid-template-columns: minmax(0, 1fr); }
+  .bpost__main .bprose { padding-inline: 0; max-width: 44rem; }
+  .bpost__cover { border-radius: var(--r-lg); border: 1px solid var(--frame-line); }
+  .bpost__aside { border-left: 0; border-top: 1px solid var(--frame-line); margin-inline: calc(-1 * var(--pad-x)); }
+  .bpost__aside-in { position: static; padding: var(--sp-10) var(--pad-x); display: grid; grid-template-columns: 1fr 1fr; align-items: start; }
+  .btoc { display: none; }
+  .bmore__all { justify-self: start; }
+}
+@media (max-width: 640px) {
+  .bhero { padding-block: var(--sp-12) var(--sp-8); }
+  .bgrid { grid-template-columns: minmax(0, 1fr); }
+  .bcard__body { padding: var(--sp-5) 0; }
+  /* The filter scrolls sideways on one row rather than wrapping, the
+     qbar tabs' phone answer, edge to edge inside the gutter. */
+  .bfilter {
+    display: flex;
+    margin-inline: calc(-1 * var(--pad-x));
+    padding-inline: var(--pad-x);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .bfilter::-webkit-scrollbar { display: none; }
+  .bfilter[hidden] { display: none; }
+  .bpost-hero { padding-block: var(--sp-10) var(--sp-8); }
+  .bpost__main .bprose { padding-top: var(--sp-8); }
+  .bpost__aside-in { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bcard__cover img, .bcard__t, .bfilter__btn, .bpost__cat, .btoc__list a,
+  .bfilter.is-live .bfilter__pill { transition: none; }
+  .bcard:hover .bcard__cover img { transform: none; }
+}
