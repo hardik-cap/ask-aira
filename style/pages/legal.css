@@ -243,53 +243,16 @@
 
 /* ---- The definitions table (/privacy-policy) ---- */
 
-.legal__table {
-  width: 100%;
-  margin-block: var(--sp-5) var(--sp-6);
-  border: 1px solid var(--border);
-  border-radius: var(--r-md);
-  /* border-radius needs separate borders to clip; the cell rules below
-     draw the inner lines. A <tr> border is ignored in the separate model,
-     so every rule here is on a cell. */
-  border-collapse: separate;
-  border-spacing: 0;
-  overflow: hidden;
-  font-size: var(--t-body);
-  line-height: 1.55;
-}
-.legal__table th,
-.legal__table td {
-  padding: var(--sp-4);
-  text-align: left;
-  vertical-align: top;
-  color: var(--ink-2);
-}
-/* The head is muted label text, not a filled band. Its own border-bottom is
-   what separates it from the body: `tr + tr` cannot reach across the
-   thead/tbody boundary, because those rows are not siblings. */
-.legal__table thead th {
-  padding-block: var(--sp-3);
-  font-family: var(--font-display);
-  font-weight: 500;
-  color: var(--ink-3);
-  border-bottom: 1px solid var(--border);
-}
-.legal__table tbody tr + tr td { border-top: 1px solid var(--border); }
-.legal__table td:first-child,
-.legal__table th:first-child { width: 20%; }
-.legal__table td:first-child { color: var(--ink); font-weight: 500; }
-
-/* The rows run three columns of prose at very different lengths, so the eye
-   loses the line. A hover tint is the reference's own answer and it is the
-   one thing here doing real work. Guarded on (hover: hover) like .qbar__tab:
-   a touch browser holds :hover after a tap, and below 640 the rows are
-   stacked cards anyway, where there is no line to lose. */
-@media (hover: hover) {
-  .legal__table tbody tr:hover td { background: var(--bg-subtle); }
-}
+/* The table is the site's shared .dtable (components.css, 9 Dec): square
+   frame, unfilled header, hairline rows, a mouse-only row tint (this table's
+   own idea first: three prose columns of very different lengths lose the
+   eye). What stays here is the term column and the phone cards. The term is
+   a row header, <th scope="row">, so each meaning is announced with it. */
+.legal__table { margin-block: var(--sp-5) var(--sp-6); line-height: 1.55; }
+.legal__table tbody th { width: 20%; }
 
 /* A phone cannot hold three prose columns; the table turns into stacked
-   definition cards, one row per card. */
+   definition cards, one row per card: the term, then its two readings. */
 @media (max-width: 640px) {
   .legal__table,
   .legal__table tbody,
@@ -297,17 +260,16 @@
   .legal__table th,
   .legal__table td { display: block; width: 100%; }
   .legal__table thead { display: none; }
-  .legal__table td { border-top: 0; padding-top: 0; }
-  .legal__table tbody tr + tr td:first-child {
-    border-top: 1px solid var(--border);
-  }
-  .legal__table td:first-child {
-    /* The 20% above is more specific than the blanket `td { width: 100% }`,
-       so it survives the stack and squeezes the term into a fifth of the
-       card, taking the row rule with it. It has to be undone by name. */
+  .legal__table tbody td { border-top: 0; padding-top: 0; }
+  .legal__table tbody tr + tr th { border-top: 1px solid var(--border); }
+  .legal__table tbody th {
+    /* The 20% above is more specific than the blanket width: 100%, so it
+       would survive the stack and squeeze the term into a fifth of the
+       card. It has to be undone by name. */
     width: 100%;
-    padding-top: var(--sp-4);
+    padding-bottom: var(--sp-2);
     font-family: var(--font-display);
     font-weight: 600;
   }
+  .legal__table tbody tr:first-child th { border-top: 0; }
 }

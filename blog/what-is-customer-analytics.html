@@ -71,17 +71,32 @@
     <!-- ================= HERO ================= -->
     <!-- dub.co's post head (user, 8 Dec): the category as a chip (it opens
          the blog filtered to it), the date, the title and the sub, on the
-         listing's graph paper. -->
+         listing's graph paper. The author sits here under the sub (user,
+         9 Dec), not in the aside. -->
     <section class="section bpost-hero">
       <div class="bhero__ground" aria-hidden="true"></div>
       <div class="padding-global">
         <div class="container">
-          <p class="bpost__meta">
-            <a class="bpost__cat" href="/blog?category=guides">Guides</a>
-            <time datetime="2026-12-04">4 Dec 2026</time>
-          </p>
-          <h1 class="bpost__t">What is customer analytics? A guide for marketing and CRM teams</h1>
-          <p class="bpost__sub">What customer analytics covers, the questions it should answer every week, and how teams get from a dashboard to a decision.</p>
+          <div class="bpost-hero__grid">
+            <div class="bpost-hero__copy">
+              <p class="bpost__meta">
+                <a class="bpost__cat" href="/blog?category=guides">Guides</a>
+                <time datetime="2026-12-04">4 Dec 2026</time>
+              </p>
+              <h1 class="bpost__t">What is customer analytics? A guide for marketing and CRM teams</h1>
+              <p class="bpost__sub">What customer analytics covers, the questions it should answer every week, and how teams get from a dashboard to a decision.</p>
+              <div class="bauthor bpost__by">
+                <img class="bby__av" src="/assets/brand/aira-mark.svg" alt="" width="40" height="40">
+                <div>
+                  <p class="bauthor__name">aiRA team</p>
+                  <p class="bauthor__role">aiRA by Capillary</p>
+                </div>
+              </div>
+            </div>
+            <!-- The featured image, beside the title (user, 9 Dec: the right of
+                 the hero sat empty). 1.91:1, the og:image cut. -->
+            <div class="bpost__cover"><img src="/assets/blog/what-is-customer-analytics.jpg" alt="" width="1200" height="630" fetchpriority="high" decoding="async"></div>
+          </div>
         </div>
       </div>
     </section>
@@ -94,7 +109,6 @@
         <div class="container">
           <div class="bpost">
             <article class="bpost__main">
-              <div class="bpost__cover bpost__cover--ph"><svg class="bph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,56V178.06l-39.72-39.72a8,8,0,0,0-11.31,0L147.31,164,97.66,114.34a8,8,0,0,0-11.32,0L32,168.69V56a8,8,0,0,1,8-8H216A8,8,0,0,1,224,56Z" opacity="0.2"/><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,16V158.75l-26.07-26.06a16,16,0,0,0-22.63,0l-20,20-44-44a16,16,0,0,0-22.62,0L40,149.37V56ZM40,172l52-52,80,80H40Zm176,28H194.63l-36-36,20-20L216,181.38V200ZM144,100a12,12,0,1,1,12,12A12,12,0,0,1,144,100Z"/></svg></div>
               <!-- THE CMS BODY GOES HERE, as the editor wrote it. -->
               <div class="bprose" data-blog-prose>
                 <p>Every marketing and CRM team sits on more customer data than it can use. Transactions, loyalty activity, campaign responses, app sessions and support tickets all land somewhere, and most of it is never asked a question. Customer analytics is the practice of asking those questions, getting answers you trust, and turning them into decisions.</p>
@@ -112,9 +126,9 @@
 
                 <h2>The questions it should answer every week</h2>
                 <p>A useful test of any analytics setup is how quickly it answers the questions a team actually asks. A few that come up in almost every retail and loyalty business:</p>
-                <table>
+                <table aria-label="Questions customer analytics should answer every week">
                   <thead>
-                    <tr><th>Question</th><th>What it tells you</th></tr>
+                    <tr><th scope="col">Question</th><th scope="col">What it tells you</th></tr>
                   </thead>
                   <tbody>
                     <tr><td>Which members are about to lapse?</td><td>Who to win back before they are gone</td></tr>
@@ -159,18 +173,11 @@
               </div>
             </article>
 
-            <aside class="bpost__aside" aria-label="About this post">
+            <!-- "On this page" sits LEFT of the article (user, 9 Dec). The
+                 aside follows the article in the markup, so a screen reader
+                 meets the post first; the grid places it in column one. -->
+            <aside class="bpost__aside">
               <div class="bpost__aside-in">
-                <div>
-                  <p class="baside__k">Written by</p>
-                  <div class="bauthor">
-                    <img class="bby__av" src="/assets/brand/aira-mark.svg" alt="" width="40" height="40">
-                    <div>
-                      <p class="bauthor__name">aiRA team</p>
-                      <p class="bauthor__role">aiRA by Capillary</p>
-                    </div>
-                  </div>
-                </div>
                 <nav class="btoc" aria-label="On this page" data-blog-toc hidden>
                   <p class="baside__k">On this page</p>
                   <ul class="btoc__list"></ul>
@@ -194,27 +201,21 @@
           </div>
           <div class="bgrid">
           <article class="bcard" data-cat="customers">
-            <div class="bcard__cover bcard__cover--ph"><svg class="bph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,56V178.06l-39.72-39.72a8,8,0,0,0-11.31,0L147.31,164,97.66,114.34a8,8,0,0,0-11.32,0L32,168.69V56a8,8,0,0,1,8-8H216A8,8,0,0,1,224,56Z" opacity="0.2"/><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,16V158.75l-26.07-26.06a16,16,0,0,0-22.63,0l-20,20-44-44a16,16,0,0,0-22.62,0L40,149.37V56ZM40,172l52-52,80,80H40Zm176,28H194.63l-36-36,20-20L216,181.38V200ZM144,100a12,12,0,1,1,12,12A12,12,0,0,1,144,100Z"/></svg></div>
+            <div class="bcard__cover"><img src="/assets/blog/nascar-fan-insights.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
             <div class="bcard__body">
+              <p class="bcard__meta"><span class="bcard__cat">Customer story</span><span aria-hidden="true">&middot;</span><time datetime="2026-12-02">2 Dec 2026</time></p>
               <h3 class="bcard__t"><a class="bcard__link" href="/customers/nascar">How NASCAR gets fan insights in minutes, not weeks</a></h3>
               <p class="bcard__x">NASCAR&rsquo;s marketing and CRM teams use aiRA, which already understands their fans, their data and the rhythm of a race season.</p>
-              <p class="bby"><img class="bby__av" src="/assets/brand/aira-mark.svg" alt="" width="28" height="28"><span class="bby__name">aiRA team</span><span aria-hidden="true">&middot;</span><time datetime="2026-12-02">2 Dec 2026</time></p>
+              <p class="bby"><img class="bby__av" src="/assets/brand/aira-mark.svg" alt="" width="24" height="24"><span class="bby__name">aiRA team</span></p>
             </div>
           </article>
           <article class="bcard" data-cat="guides">
-            <div class="bcard__cover bcard__cover--ph"><svg class="bph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,56V178.06l-39.72-39.72a8,8,0,0,0-11.31,0L147.31,164,97.66,114.34a8,8,0,0,0-11.32,0L32,168.69V56a8,8,0,0,1,8-8H216A8,8,0,0,1,224,56Z" opacity="0.2"/><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,16V158.75l-26.07-26.06a16,16,0,0,0-22.63,0l-20,20-44-44a16,16,0,0,0-22.62,0L40,149.37V56ZM40,172l52-52,80,80H40Zm176,28H194.63l-36-36,20-20L216,181.38V200ZM144,100a12,12,0,1,1,12,12A12,12,0,0,1,144,100Z"/></svg></div>
+            <div class="bcard__cover"><img src="/assets/blog/rfm-segmentation.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
             <div class="bcard__body">
+              <p class="bcard__meta"><span class="bcard__cat">Guides</span><span aria-hidden="true">&middot;</span><time datetime="2026-11-27">27 Nov 2026</time></p>
               <h3 class="bcard__t"><a class="bcard__link" href="/blog/what-is-customer-analytics">RFM segmentation: a practical guide for retail marketers</a></h3>
               <p class="bcard__x">Recency, frequency and monetary value: how to score your customers, build segments that mean something, and act on them.</p>
-              <p class="bby"><img class="bby__av" src="/assets/brand/aira-mark.svg" alt="" width="28" height="28"><span class="bby__name">aiRA team</span><span aria-hidden="true">&middot;</span><time datetime="2026-11-27">27 Nov 2026</time></p>
-            </div>
-          </article>
-          <article class="bcard" data-cat="guides">
-            <div class="bcard__cover bcard__cover--ph"><svg class="bph" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,56V178.06l-39.72-39.72a8,8,0,0,0-11.31,0L147.31,164,97.66,114.34a8,8,0,0,0-11.32,0L32,168.69V56a8,8,0,0,1,8-8H216A8,8,0,0,1,224,56Z" opacity="0.2"/><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,16V158.75l-26.07-26.06a16,16,0,0,0-22.63,0l-20,20-44-44a16,16,0,0,0-22.62,0L40,149.37V56ZM40,172l52-52,80,80H40Zm176,28H194.63l-36-36,20-20L216,181.38V200ZM144,100a12,12,0,1,1,12,12A12,12,0,0,1,144,100Z"/></svg></div>
-            <div class="bcard__body">
-              <h3 class="bcard__t"><a class="bcard__link" href="/blog/what-is-customer-analytics">How to measure the ROI of a loyalty program</a></h3>
-              <p class="bcard__x">Incremental revenue, the cost of rewards and changes in member behaviour: a simple framework for proving what your program is worth.</p>
-              <p class="bby"><img class="bby__av" src="/assets/brand/aira-mark.svg" alt="" width="28" height="28"><span class="bby__name">aiRA team</span><span aria-hidden="true">&middot;</span><time datetime="2026-11-12">12 Nov 2026</time></p>
+              <p class="bby"><img class="bby__av" src="/assets/brand/aira-mark.svg" alt="" width="24" height="24"><span class="bby__name">aiRA team</span></p>
             </div>
           </article>
           </div>

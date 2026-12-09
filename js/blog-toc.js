@@ -8,6 +8,23 @@
    list never shows.
    ========================================================================== */
 
+/* WIDE TABLES SCROLL IN THEIR OWN BOX (9 Dec): a CMS body hands over bare
+   <table>s, so each one is wrapped in the shared .dtable-wrap here, a
+   scroller with edge shadows (components.css). Script off, the table still
+   takes the shared style and simply wraps its text. */
+(function () {
+  'use strict';
+  var prose = document.querySelector('[data-blog-prose]');
+  if (!prose) return;
+  prose.querySelectorAll('table').forEach(function (t) {
+    if (t.parentElement.classList.contains('dtable-wrap')) return;
+    var wrap = document.createElement('div');
+    wrap.className = 'dtable-wrap';
+    t.parentNode.insertBefore(wrap, t);
+    wrap.appendChild(t);
+  });
+})();
+
 (function () {
   'use strict';
 

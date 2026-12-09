@@ -161,7 +161,6 @@
           <!-- BACK 8 Dec (user): the hub ships with the three stories
                (NASCAR, Hertz, Cochran) and WITHOUT the invented testimonials,
                which is what had kept it parked since 22 Oct. -->
-          <a class="nav__link" href="/customers">Customers</a>
           <!-- <a class="nav__link" href="/pricing">Pricing</a> -->
 
           <!-- EVENTS IS A FLAT LINK since 10 Oct (user: "make it just a
@@ -169,7 +168,53 @@
                few hours (upcoming rows with date tiles, past sessions, a
                drawn poster) is in git with its CSS; /events itself carries
                everything it showed. -->
-          <a class="nav__link" href="/events">Events</a>
+
+
+          <!-- RESOURCES IS A DRAWER (9 Dec, user, blog branch). Order:
+               Blog (the page that grows and brings people back), Customers,
+               then Events (seasonal: the tour ends). They moved in from flat links when /blog arrived,
+               the fourth would-be flat link the bar had no room for. Same
+               drawer as Solutions, one row of three; components.js wires
+               any [data-dropdown], so it needed no script. The flat Customers
+               and Events notes above are history. -->
+          <div class="nav__dd nav__dd--res" data-dropdown>
+            <button class="nav__toggle" type="button" aria-expanded="false"
+                    aria-controls="dd-resources" data-dropdown-toggle>
+              <span>Resources</span>
+              <svg class="nav__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9l6 6 6-6"/>
+              </svg>
+            </button>
+
+            <div class="nav__panel" id="dd-resources">
+              <div class="nav__panel-grid">
+                <div class="nav__panel-card">
+                  <a class="nav__item" href="/blog">
+                    <span class="nav__item-icon"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,56V200a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V56a8,8,0,0,1,8-8H216A8,8,0,0,1,224,56Z" opacity="0.2"/><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,160H40V56H216V200ZM184,96a8,8,0,0,1-8,8H80a8,8,0,0,1,0-16h96A8,8,0,0,1,184,96Zm0,32a8,8,0,0,1-8,8H80a8,8,0,0,1,0-16h96A8,8,0,0,1,184,128Zm0,32a8,8,0,0,1-8,8H80a8,8,0,0,1,0-16h96A8,8,0,0,1,184,160Z"/></svg></span>
+                    <span class="nav__item-text">
+                      <span class="nav__item-label">Blog</span>
+                      <span class="nav__item-desc">Notes on analytics and loyalty</span>
+                    </span>
+                  </a>
+                  <a class="nav__item" href="/customers">
+                    <span class="nav__item-icon"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M168,144a40,40,0,1,1-40-40A40,40,0,0,1,168,144ZM64,56A32,32,0,1,0,96,88,32,32,0,0,0,64,56Zm128,0a32,32,0,1,0,32,32A32,32,0,0,0,192,56Z" opacity="0.2"/><path d="M244.8,150.4a8,8,0,0,1-11.2-1.6A51.6,51.6,0,0,0,192,128a8,8,0,0,1,0-16,24,24,0,1,0-23.24-30,8,8,0,1,1-15.5-4A40,40,0,1,1,219,117.51a67.94,67.94,0,0,1,27.43,21.68A8,8,0,0,1,244.8,150.4ZM190.92,212a8,8,0,1,1-13.85,8,57,57,0,0,0-98.15,0,8,8,0,1,1-13.84-8,72.06,72.06,0,0,1,33.74-29.92,48,48,0,1,1,58.36,0A72.06,72.06,0,0,1,190.92,212ZM128,176a32,32,0,1,0-32-32A32,32,0,0,0,128,176ZM72,120a8,8,0,0,0-8-8A24,24,0,1,1,87.24,82a8,8,0,1,0,15.5-4A40,40,0,1,0,37,117.51,67.94,67.94,0,0,0,9.6,139.19a8,8,0,1,0,12.8,9.61A51.6,51.6,0,0,1,64,128,8,8,0,0,0,72,120Z"/></svg></span>
+                    <span class="nav__item-text">
+                      <span class="nav__item-label">Customers</span>
+                      <span class="nav__item-desc">How NASCAR and Cochran use aiRA</span>
+                    </span>
+                  </a>
+                  <a class="nav__item" href="/events">
+                    <span class="nav__item-icon"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M216,48V88H40V48a8,8,0,0,1,8-8H208A8,8,0,0,1,216,48Z" opacity="0.2"/><path d="M208,32H184V24a8,8,0,0,0-16,0v8H88V24a8,8,0,0,0-16,0v8H48A16,16,0,0,0,32,48V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V48A16,16,0,0,0,208,32ZM72,48v8a8,8,0,0,0,16,0V48h80v8a8,8,0,0,0,16,0V48h24V80H48V48ZM208,208H48V96H208V208Z"/></svg></span>
+                    <span class="nav__item-text">
+                      <span class="nav__item-label">Events</span>
+                      <span class="nav__item-desc">The tour, live across the US</span>
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
 
           <!-- ABOUT IS A FLAT LINK and not a "Company" dropdown (27 Sep).
                Solutions earns a panel because it has fifteen destinations

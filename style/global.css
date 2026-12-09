@@ -1056,6 +1056,12 @@ body:not(.page-events):not(.page-event):has(#navbar-placeholder:empty) { padding
 @media (max-width: 1300px) {
   .nav__panel-card { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+/* Resources (9 Dec): three short rows, so ONE row of three at every
+   desktop width. Its descriptions are held under 40 characters like the
+   Solutions eight, which fit a third of the panel down to 992. */
+@media (min-width: 992px) {
+  .nav__dd--res .nav__panel-card { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 
 /* Attio's drawer sets each glyph on a small blueprint plane rather than
    floating it: a 40px square of 10px graph paper, dissolving at its own
