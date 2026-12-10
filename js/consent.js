@@ -7,13 +7,20 @@
    Accept grants it anywhere, Decline denies it anywhere (a US visitor who
    declines is not tracked with cookies). Ad storage is always denied: the
    site runs no ads.
-   RB2B AND EVERY OTHER TAG IN TAGS STILL WAIT FOR ACCEPT. Pending, waiting on
-   IDs: Squid ID (SDK key), LinkedIn Insight Tag (Partner ID).
+   RB2B IS ON BY DEFAULT FOR US VISITORS since 10 Dec (Hardik): the
+   middleware stamps <html data-cc> with Cloudflare's country, and a US
+   visitor who has not declined gets RB2B at once (RB2B's own guidance: the
+   US needs no opt-in; it also lets RB2B's install checker see the script).
+   Decline turns it off from the next page. Everywhere else RB2B waits for
+   Accept. EVERY OTHER TAG IN TAGS STILL WAITS FOR ACCEPT, US included.
+   Pending, waiting on IDs: Squid ID (SDK key), LinkedIn Insight Tag
+   (Partner ID).
    The choice is kept in localStorage (aira_consent) for 12 months and can be
    changed from the footer's "Cookie settings" link ([data-consent-open]).
    Script off: no banner and no tags. */
 (function () {
   var KEY = 'aira_consent';
+  var US = document.documentElement.getAttribute('data-cc') === 'US';
   var YEAR = 365 * 24 * 3600 * 1000;
   var GA = 'G-52LS9WDVZX'; // askaira.ai, stream 16449572968
 
@@ -51,19 +58,20 @@
     document.head.appendChild(s);
   }
 
-  var TAGS = [
-    // RB2B visitor identification (account aiRA Team, domain askaira.ai)
-    function () {
-      !function (key) {
-        if (window.reb2b) return;
-        window.reb2b = { loaded: true };
-        var s = document.createElement('script');
-        s.async = true;
-        s.src = 'https://ddwl4m2hdecbv.cloudfront.net/b/' + key + '/' + key + '.js.gz';
-        document.head.appendChild(s);
-      }('EN4M0HJMGGOM');
-    }
-  ];
+  // RB2B visitor identification (account aiRA Team, domain askaira.ai)
+  function rb2b() {
+    !function (key) {
+      if (window.reb2b) return;
+      window.reb2b = { loaded: true };
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://ddwl4m2hdecbv.cloudfront.net/b/' + key + '/' + key + '.js.gz';
+      document.head.appendChild(s);
+    }('EN4M0HJMGGOM');
+  }
+
+  // Accept-only tags (Squid, LinkedIn Insight go here when their IDs land).
+  var TAGS = [];
 
   function read() {
     try {
@@ -80,6 +88,7 @@
   function run() {
     if (ran) return;
     ran = true;
+    rb2b();
     TAGS.forEach(function (t) { try { t(); } catch (e) {} });
   }
 
@@ -93,9 +102,12 @@
     bar.setAttribute('role', 'dialog');
     bar.setAttribute('aria-label', 'Cookie preferences');
     bar.innerHTML =
-      '<p class="consent__t">We use analytics cookies to see how the site is used. ' +
-      'Accept to also let us see which companies visit. Decline and analytics stays anonymous, ' +
-      'with no cookies; the site works the same. ' +
+      '<p class="consent__t">' + (US
+        ? 'We use cookies to see how the site is used and which companies visit. ' +
+          'Decline to turn them off; the site works the same. '
+        : 'We use analytics cookies to see how the site is used. ' +
+          'Accept to also let us see which companies visit. Decline and analytics stays anonymous, ' +
+          'with no cookies; the site works the same. ') +
       '<a href="/privacy-policy#website-cookies">Privacy policy</a></p>' +
       '<div class="consent__b">' +
       '<button type="button" class="btn btn--secondary btn--sm" data-c="declined">Decline</button>' +
@@ -121,7 +133,10 @@
     var c = read();
     startGA(c);
     if (c === 'accepted') run();
-    else if (c === null) open();
+    else if (c === null) {
+      if (US) rb2b();
+      open();
+    }
   }
   if (document.body) start(); else document.addEventListener('DOMContentLoaded', start);
 })();
