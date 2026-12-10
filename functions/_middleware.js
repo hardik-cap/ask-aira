@@ -237,8 +237,12 @@ export async function onRequest({ request, next, env }) {
   out.delete('Content-Length');
   out.delete('Access-Control-Allow-Origin');
   for (const [k, v] of Object.entries(PAGE_HEADERS)) out.set(k, v);
+  // Visitor's country, stamped on <html data-cc> for js/consent.js (RB2B
+  // runs by default for US visitors). Part of the ETag so a revalidated
+  // copy never carries another country's stamp.
+  const cc = /^[A-Z]{2}$/.test((request.cf && request.cf.country) || '') ? request.cf.country : '';
   const base = (res.headers.get('ETag') || '').replace(/^W\//, '').replace(/"/g, '');
-  const etag = base ? 'W/"' + base + '-' + p.version + '"' : '';
+  const etag = base ? 'W/"' + base + '-' + p.version + (cc ? '-' + cc : '') + '"' : '';
   if (etag) out.set('ETag', etag); else out.delete('ETag');
 
   if (etag && ifNoneMatch && ifNoneMatch.split(',').some((t) => t.trim() === etag)) {
@@ -248,6 +252,9 @@ export async function onRequest({ request, next, env }) {
 
   let eventsPage = false;
   return new HTMLRewriter()
+    .on('html', {
+      element(el) { if (cc) el.setAttribute('data-cc', cc); }
+    })
     // <body> opens before the placeholders, so its class is known in time.
     .on('body', {
       element(el) {
