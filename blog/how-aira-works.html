@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script>document.documentElement.classList.add('js')</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ask, approve, act: how aiRA turns an answer into a journey | aiRA</title>
+  <meta name="description" content="How aiRA works: ask a question in plain language, see the answer and the working behind it, and approve the next step. Nothing runs without you.">
+  <!-- DRAFT (15 Dec): real copy, waiting on Hardik's review. Take noindex
+       out, set the real publish date (meta, JSON-LD, cards) and add the URL
+       to sitemap.xml and llms.txt when it goes live. -->
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://askaira.ai/blog/how-aira-works">
+
+  <meta property="og:title" content="Ask, approve, act: how aiRA turns an answer into a journey | aiRA">
+  <meta property="og:description" content="How aiRA works: ask a question in plain language, see the answer and the working behind it, and approve the next step. Nothing runs without you.">
+  <meta property="og:image" content="https://askaira.ai/assets/og/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="aiRA">
+  <meta property="og:url" content="https://askaira.ai/blog/how-aira-works">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ask, approve, act: how aiRA turns an answer into a journey | aiRA">
+  <meta name="twitter:description" content="How aiRA works: ask a question in plain language, see the answer and the working behind it, and approve the next step. Nothing runs without you.">
+  <meta name="twitter:image" content="https://askaira.ai/assets/og/og-image.jpg">
+  <link rel="icon" href="/assets/brand/aira-mark.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="/style/tokens.css">
+  <link rel="stylesheet" href="/style/global.css">
+  <link rel="stylesheet" href="/style/components.css">
+  <link rel="stylesheet" href="/style/pages/blog.css">
+
+  <script src="/js/components.js" defer></script>
+  <script src="/js/reveal.js" defer></script>
+  <script src="/js/consent.js" defer></script>
+  <script src="/js/blog-toc.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://askaira.ai/blog/how-aira-works#post",
+        "headline": "Ask, approve, act: how aiRA turns an answer into a journey",
+        "description": "How aiRA works: ask a question in plain language, see the answer and the working behind it, and approve the next step. Nothing runs without you.",
+        "datePublished": "2026-12-16",
+        "image": "https://askaira.ai/assets/og/og-image.jpg",
+        "author": { "@type": "Organization", "@id": "https://askaira.ai/#org" },
+        "publisher": { "@id": "https://askaira.ai/#org" },
+        "mainEntityOfPage": "https://askaira.ai/blog/how-aira-works"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://askaira.ai/blog/how-aira-works#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://askaira.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://askaira.ai/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Ask, approve, act", "item": "https://askaira.ai/blog/how-aira-works" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://askaira.ai/blog/how-aira-works#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do we have to move our data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. aiRA reads it where it already sits, in Databricks, Snowflake, BigQuery or Redshift, with sandboxed, read-only queries."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does aiRA replace our analytics team?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It takes the everyday questions out of the queue so the team can do the work only it can do. Because aiRA shows its working, that team stays in control of quality."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can aiRA contact customers on its own?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Anything that affects a customer stops for approval. If nobody approves it, nothing happens."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="page-blog page-blog-post">
+
+  <div id="navbar-placeholder"></div>
+
+  <main id="main">
+
+    <!-- ================= BREADCRUMB ================= -->
+    <!-- The retail category pages' own strip (user, 17 Dec: "be consistent").
+         The last item is a short name for the post, not its full title. -->
+    <section class="section crumb-strip">
+      <div class="padding-global">
+        <div class="container">
+          <nav class="crumb" aria-label="Breadcrumb">
+            <a class="crumb__back" href="/blog"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></svg>Blog</a>
+            <span aria-hidden="true">/</span>
+            <span class="crumb__current" aria-current="page">Ask, approve, act</span>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint" aria-hidden="true"></div>
+
+    <!-- ================= HERO ================= -->
+    <!-- dub.co's post head (user, 8 Dec): the date, the title and the sub, on the
+         listing's graph paper. The author sits here under the sub (user,
+         9 Dec), not in the aside. -->
+    <section class="section bpost-hero">
+      <div class="bhero__ground" aria-hidden="true"></div>
+      <div class="padding-global">
+        <div class="container">
+          <div class="bpost-hero__grid">
+            <div class="bpost-hero__copy">
+              <p class="bpost__meta">
+                <time datetime="2026-12-16">16 Dec 2026</time>
+              </p>
+              <h1 class="bpost__t">Ask, approve, act: how aiRA turns an answer into a journey</h1>
+              <p class="bpost__sub">Ask a question in plain language, see the answer and the working behind it, and approve the next step. Nothing runs without you.</p>
+              <div class="bauthor bpost__by">
+                <img class="bby__av" src="/assets/brand/aira-avatar.svg" alt="" width="40" height="40">
+                <div>
+                  <p class="bauthor__name">aiRA team</p>
+                  <p class="bauthor__role">Capillary Technologies</p>
+                </div>
+              </div>
+            </div>
+            <!-- The featured image, beside the title (user, 9 Dec: the right of
+                 the hero sat empty). 1.91:1, the og:image cut. -->
+            <div class="bpost__cover"><img src="/assets/blog/ask-approve-act.jpg" alt="" width="1200" height="630" fetchpriority="high" decoding="async"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint" aria-hidden="true"></div>
+
+    <!-- ================= BODY ================= -->
+    <section class="section bpost-body">
+      <div class="padding-global">
+        <div class="container">
+          <div class="bpost">
+            <article class="bpost__main">
+              <!-- THE CMS BODY GOES HERE, as the editor wrote it. -->
+              <div class="bprose" data-blog-prose>
+                <p>Every marketing, CRM and analytics team knows the queue. &ldquo;Why did second-time buyers slow down after March?&rdquo; takes ten seconds to ask and days to answer, because it waits for the people who can write the SQL.</p>
+                <p>aiRA exists to close that gap. Here is how it works, in three steps: ask, approve, act.</p>
+
+                <h2>Ask</h2>
+                <p>You ask in plain language, the way you would ask a colleague. aiRA connects to the data warehouse your brand already runs, whether that is Snowflake, Databricks, BigQuery or Redshift, and reads the data where it already sits. There is no migration, and every query runs sandboxed and read-only.</p>
+                <p>What makes the answer yours is your <strong>business context</strong>. During onboarding, aiRA learns what your business means by an active customer, when it calls one lapsed, and which orders count as returns. Answers come back measured your way.</p>
+                <p>You also get more than a number. &ldquo;Sales fell&rdquo; arrives as &ldquo;sales fell, here is which customers, where, and what changed first&rdquo;.</p>
+
+                <h2>Check the working</h2>
+                <p>For every answer, aiRA shows the SQL it wrote and the reasoning it followed. Your analysts can check the work instead of taking it on faith, and your marketers can see how it got there.</p>
+                <figure>
+                <picture>
+                  <source type="image/avif" srcset="/assets/product/workspace-800.avif 800w, /assets/product/workspace-1280.avif 1280w, /assets/product/workspace-1920.avif 1920w" sizes="(min-width: 992px) 760px, 100vw">
+                  <source type="image/webp" srcset="/assets/product/workspace-800.webp 800w, /assets/product/workspace-1280.webp 1280w, /assets/product/workspace-1920.webp 1920w" sizes="(min-width: 992px) 760px, 100vw">
+                  <img src="/assets/product/workspace.png" alt="The aiRA workspace. On the left, a question, the steps aiRA ran and the answer. On the right, the dashboard it built." width="2560" height="1598" loading="lazy" decoding="async">
+                </picture>
+                <figcaption>One thread: the question, each step aiRA ran, the answer, and the dashboard it built.</figcaption>
+                </figure>
+
+                <h2>Approve</h2>
+                <p>When an answer points to a next step, aiRA prepares it, then stops. A person reviews what is proposed, changes it or turns it down. Only an approved step goes anywhere, and every decision is on an audit trail.</p>
+                <p>We built it this way on purpose. aiRA proposes and your team decides, because your team is the one accountable to your customers.</p>
+
+                <h2>Act</h2>
+                <p>Once approved, the step goes to the tools your team already uses, such as Braze, Adobe, Salesforce Marketing Cloud or Engage+. aiRA sits between your data and those tools, and it does not ask you to replace either.</p>
+
+                <h2>A worked example</h2>
+                <p><em>This is an illustration. Timings depend on the question.</em></p>
+                <ol>
+                <li><strong>The question.</strong> A CRM lead asks: &ldquo;Why did our second-tier members in the Southeast stop coming back after March?&rdquo;</li>
+                <li><strong>The answer.</strong> aiRA returns what it found, the changes behind it, and the full query underneath.</li>
+                <li><strong>The next step.</strong> It builds a segment of exactly those members and drafts a win-back journey for them. Then it waits.</li>
+                <li><strong>The decision.</strong> The CRM lead narrows the audience and approves it. The journey runs in the tool the team already uses.</li>
+                </ol>
+                <p>The question, the check and the decision all happen in one thread.</p>
+
+                <h2>What about security?</h2>
+                <p>It is usually one of the first questions we get, so here is the short version:</p>
+                <ul>
+                <li>aiRA runs on Anthropic Claude through AWS Bedrock, inside your own region.</li>
+                <li>Personal data is masked before every call to the model.</li>
+                <li>Nothing is retained, and Capillary never trains on your data.</li>
+                </ul>
+                <p>The full summary, including compliance, is on the <a href="/product#governance">product page</a>, and we send the security brief before your first session.</p>
+
+                <h2>What the first weeks look like</h2>
+                <p>A pilot runs on your real customer data and takes two to four weeks. Your business context is refined with your team along the way.</p>
+                <p>For a sense of what changes after that, read <a href="/customers/cochran">how Cochran turned days of reporting into minutes</a> across thirty dealerships. Or <a href="/book">book a working session</a> and bring a question.</p>
+
+                <h2>Common questions</h2>
+                <h3>Do we have to move our data?</h3>
+                <p>No. aiRA reads it where it already sits, in Databricks, Snowflake, BigQuery or Redshift, with sandboxed, read-only queries.</p>
+                <h3>Does aiRA replace our analytics team?</h3>
+                <p>No. It takes the everyday questions out of the queue so the team can do the work only it can do. Because aiRA shows its working, that team stays in control of quality.</p>
+                <h3>Can aiRA contact customers on its own?</h3>
+                <p>No. Anything that affects a customer stops for approval. If nobody approves it, nothing happens.</p>
+              </div>
+            </article>
+
+            <!-- "On this page" sits LEFT of the article (user, 9 Dec). The
+                 aside follows the article in the markup, so a screen reader
+                 meets the post first; the grid places it in column one. -->
+            <aside class="bpost__aside">
+              <div class="bpost__aside-in">
+                <nav class="btoc" aria-label="On this page" data-blog-toc hidden>
+                  <p class="baside__k">On this page</p>
+                  <ul class="btoc__list"></ul>
+                </nav>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint" aria-hidden="true"></div>
+
+    <!-- ================= MORE POSTS ================= -->
+    <section class="section bmore">
+      <div class="padding-global">
+        <div class="container">
+          <div class="section-head section-head--split">
+            <h2 class="section-heading">More from the blog.</h2>
+            <a class="bmore__all" href="/blog">See all posts</a>
+          </div>
+          <div class="bgrid">
+          <article class="bcard" data-cat="product">
+            <div class="bcard__cover"><img src="/assets/blog/introducing-aira.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
+            <div class="bcard__body">
+              <p class="bcard__meta"><span class="bcard__cat sr-only">Product, </span><time datetime="2026-12-16">16 Dec 2026</time></p>
+              <h3 class="bcard__t"><a class="bcard__link" href="/blog/introducing-aira">Introducing aiRA, the on-demand insights and analytics agent</a></h3>
+              <p class="bcard__x">Why we built an analytics agent for the people waiting on answers, what it does, and what it deliberately does not do.</p>
+              <p class="bcard__more" aria-hidden="true">Read more<svg class="bcard__arw" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></p>
+            </div>
+          </article>
+          <article class="bcard" data-cat="guides">
+            <div class="bcard__cover"><img src="/assets/blog/what-is-customer-analytics.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
+            <div class="bcard__body">
+              <p class="bcard__meta"><span class="bcard__cat sr-only">Guides, </span><time datetime="2026-12-16">16 Dec 2026</time></p>
+              <h3 class="bcard__t"><a class="bcard__link" href="/blog/what-is-customer-analytics">What is customer analytics? A guide for marketing and CRM teams</a></h3>
+              <p class="bcard__x">What it is, the four types of question it answers, the data it needs, and why most teams still wait days for an answer.</p>
+              <p class="bcard__more" aria-hidden="true">Read more<svg class="bcard__arw" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></p>
+            </div>
+          </article>
+          <article class="bcard" data-cat="guides">
+            <div class="bcard__cover"><img src="/assets/blog/churn-signals.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
+            <div class="bcard__body">
+              <p class="bcard__meta"><span class="bcard__cat sr-only">Guides, </span><time datetime="2026-12-16">16 Dec 2026</time></p>
+              <h3 class="bcard__t"><a class="bcard__link" href="/blog/churn-signals">Churn signals every CRM team should watch</a></h3>
+              <p class="bcard__x">Customers rarely cancel. They come back less, then rarely, then never. Six signals that show it early, and how to respond.</p>
+              <p class="bcard__more" aria-hidden="true">Read more<svg class="bcard__arw" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></p>
+            </div>
+          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint" aria-hidden="true"></div>
+
+    <!-- ================= BOOK CTA ================= -->
+    <section class="section section--inv bookcta" data-nav-dark>
+      <div class="bookcta__ground" aria-hidden="true"></div>
+      <div class="padding-global">
+        <div class="container">
+          <div class="bookcta__in reveal">
+            <h2 class="section-heading bookcta__t">The question your team is still waiting on.</h2>
+            <p class="section-sub bookcta__sub">Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.</p>
+            <div class="bookcta__row">
+              <a class="btn btn--primary btn--lg" href="/book">Book a working session</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint joint--to-footer" aria-hidden="true"></div>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+</body>
+</html>

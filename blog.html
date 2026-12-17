@@ -6,10 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Blog | aiRA</title>
   <meta name="description" content="Notes from the aiRA team on customer analytics, loyalty and getting the answer your team is still waiting on.">
-  <!-- NOINDEX WHILE THE POSTS ARE SAMPLES (8 Dec, blog branch). The cards
-       below are design placeholders until the headless CMS feeds this page;
-       take this line out, and add /blog to sitemap.xml and llms.txt, when
-       real posts land. -->
+  <!-- NOINDEX UNTIL THE POSTS ARE APPROVED (15 Dec). When they are, take this
+       line out here and on each post, and add them to sitemap.xml and
+       llms.txt. -->
   <meta name="robots" content="noindex">
   <link rel="canonical" href="https://askaira.ai/blog">
 
@@ -60,30 +59,15 @@
 
     <!-- ================= HERO ================= -->
     <!-- dub.co/blog's head (user, 8 Dec), centred since 9 Dec to sit over
-         frigade.com/blog's centred column of cards: the title, a sub and the
-         category filter on graph paper, and the featured post under them,
-         all inside the dotted bands (user, 9 Dec). The grid below runs the
-         full width. -->
-    <section class="section section--band bhero">
+         the grid: the title and a sub (the dotted bands came off 17 Dec, user). The
+         featured post that sat here came out on 16 Dec (user: clerk.com/blog's
+         layout); it is the grid's first card now. -->
+    <section class="section bhero">
       <div class="bhero__ground" aria-hidden="true"></div>
       <div class="padding-global">
         <div class="container">
           <h1 class="bhero__t">Blog</h1>
           <p class="bhero__sub">Notes from the aiRA team on customer analytics, loyalty and getting the answer your team is still waiting on.</p>
-          <!-- FEATURED (user, 9 Dec): the post the team wants read first, out
-               of the grid and IN THE HERO, between the dotted bands with the
-               title and filter (user, 9 Dec). Copy left, cover right; the
-               cover comes first in the markup and the grid places it, so it
-               stacks on top on phones. -->
-          <article class="bfeat" data-cat="guides">
-            <div class="bfeat__cover"><picture><source media="(min-width: 1280px)" type="image/avif" srcset="/assets/blog/what-is-customer-analytics-43.avif"><source media="(min-width: 1280px)" srcset="/assets/blog/what-is-customer-analytics-43.jpg"><source type="image/avif" srcset="/assets/blog/what-is-customer-analytics.avif"><img src="/assets/blog/what-is-customer-analytics.jpg" alt="" width="1200" height="630" fetchpriority="high" decoding="async"></picture></div>
-            <div class="bfeat__body">
-              <p class="bfeat__meta"><span class="bpost__cat">Guides</span><time datetime="2026-12-04">4 Dec 2026</time></p>
-              <h2 class="bfeat__t"><a class="bcard__link" href="/blog/what-is-customer-analytics">What is customer analytics? A guide for marketing and CRM teams</a></h2>
-              <p class="bfeat__x">What customer analytics covers, the questions it should answer every week, and how teams get from a dashboard to a decision.</p>
-              <p class="bby"><img class="bby__av" src="/assets/brand/aira-mark.svg" alt="" width="24" height="24"><span class="bby__name">aiRA team</span></p>
-            </div>
-          </article>
         </div>
       </div>
     </section>
@@ -91,23 +75,20 @@
     <div class="joint" aria-hidden="true"></div>
 
     <!-- ================= POSTS ================= -->
-    <!-- SAMPLE POSTS, NOT FOR SHIPPING. The two customer stories link to
-         their real pages; every other card opens the one sample post
-         template. Newest first. Every cover is a GENERATED IMAGE in
-         /assets/blog (user, 9 Dec: logo, title and a shape on one of the
-         client ramps, 1200x630, the og:image cut), rendered from
-         scratch/creative/blog-thumb.html by make-blog-thumbs.sh:
-         REGENERATE there, never edit the JPEGs. The featured card also
-         carries a 4:3 cut (-43) for its side-by-side layout. -->
+    <!-- Every card opens its own post or customer story (15 Dec). The
+         Chicago recap card and the Events filter came out until real notes
+         from the evening exist; both are in git. Newest first. Every cover is a GENERATED IMAGE in
+         /assets/blog (user, 16 Dec, after clerk.com/blog: one drawn scene
+         per post, no two alike), rendered at 1920x1008 from
+         scratch/creative/blog-covers.html by make-blog-covers.sh:
+         REGENERATE there, never edit the images. -->
     <section class="section bgrid-sec" aria-label="Posts">
       <div class="padding-global">
         <div class="container">
-          <!-- THE TOOLBAR SITS AFTER THE FEATURED CARD (user, 9 Dec), at the
-               head of the grid it filters: the category filter left, a search
+          <!-- THE TOOLBAR SITS AT THE HEAD OF THE GRID it filters (user, 9 Dec): the category filter left, a search
                right (user, same day: "add a search bar opposite to filters").
                Both ship `hidden`; js/blog-filter.js shows them, so with the
-               script off every post shows and no dead control is drawn. They
-               filter the grid only: the featured post above stays put. -->
+               script off every post shows and no dead control is drawn. -->
           <div class="bbar">
             <div class="bfilter" role="group" aria-label="Filter posts by category" data-blog-filter hidden>
               <span class="bfilter__pill" aria-hidden="true"></span>
@@ -115,7 +96,6 @@
               <button class="bfilter__btn" type="button" data-cat="product" aria-pressed="false">Product</button>
               <button class="bfilter__btn" type="button" data-cat="customers" aria-pressed="false">Customer stories</button>
               <button class="bfilter__btn" type="button" data-cat="guides" aria-pressed="false">Guides</button>
-              <button class="bfilter__btn" type="button" data-cat="events" aria-pressed="false">Events</button>
             </div>
             <div class="bsearch" data-blog-search hidden>
               <label class="sr-only" for="blog-q">Search posts</label>
@@ -124,76 +104,76 @@
             </div>
           </div>
           <div class="bgrid" data-blog-grid>
-          <article class="bcard" data-cat="customers">
-            <div class="bcard__cover"><img src="/assets/blog/nascar-fan-insights.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
+          <article class="bcard" data-cat="guides">
+            <div class="bcard__cover"><img src="/assets/blog/what-is-customer-analytics.jpg" alt="" width="1200" height="630" fetchpriority="high" decoding="async"></div>
             <div class="bcard__body">
-              <p class="bcard__meta"><span class="bcard__cat">Customer story</span><span aria-hidden="true">&middot;</span><time datetime="2026-12-02">2 Dec 2026</time></p>
-              <h2 class="bcard__t"><a class="bcard__link" href="/customers/nascar">How NASCAR gets fan insights in minutes, not weeks</a></h2>
-              <p class="bcard__x">NASCAR&rsquo;s marketing and CRM teams use aiRA, which already understands their fans, their data and the rhythm of a race season.</p>
-              <p class="bby"><img class="bby__av" src="/assets/brand/aira-mark.svg" alt="" width="24" height="24"><span class="bby__name">aiRA team</span></p>
+              <p class="bcard__meta"><span class="bcard__cat sr-only">Guides, </span><time datetime="2026-12-16">16 Dec 2026</time></p>
+              <h2 class="bcard__t"><a class="bcard__link" href="/blog/what-is-customer-analytics">What is customer analytics? A guide for marketing and CRM teams</a></h2>
+              <p class="bcard__x">What it is, the four types of question it answers, the data it needs, and why most teams still wait days for an answer.</p>
+              <p class="bcard__more" aria-hidden="true">Read more<svg class="bcard__arw" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></p>
+            </div>
+          </article>
+          <article class="bcard" data-cat="product">
+            <div class="bcard__cover"><img src="/assets/blog/introducing-aira.jpg" alt="" width="1200" height="630" decoding="async"></div>
+            <div class="bcard__body">
+              <p class="bcard__meta"><span class="bcard__cat sr-only">Product, </span><time datetime="2026-12-16">16 Dec 2026</time></p>
+              <h2 class="bcard__t"><a class="bcard__link" href="/blog/introducing-aira">Introducing aiRA, the on-demand insights and analytics agent</a></h2>
+              <p class="bcard__x">Why we built an analytics agent for the people waiting on answers, what it does, and what it deliberately does not do.</p>
+              <p class="bcard__more" aria-hidden="true">Read more<svg class="bcard__arw" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></p>
+            </div>
+          </article>
+          <article class="bcard" data-cat="product">
+            <div class="bcard__cover"><img src="/assets/blog/ask-approve-act.jpg" alt="" width="1200" height="630" decoding="async"></div>
+            <div class="bcard__body">
+              <p class="bcard__meta"><span class="bcard__cat sr-only">Product, </span><time datetime="2026-12-16">16 Dec 2026</time></p>
+              <h2 class="bcard__t"><a class="bcard__link" href="/blog/how-aira-works">Ask, approve, act: how aiRA turns an answer into a journey</a></h2>
+              <p class="bcard__x">Ask in plain language, see the working behind the answer, and approve what happens next.</p>
+              <p class="bcard__more" aria-hidden="true">Read more<svg class="bcard__arw" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></p>
             </div>
           </article>
           <article class="bcard" data-cat="guides">
             <div class="bcard__cover"><img src="/assets/blog/rfm-segmentation.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
             <div class="bcard__body">
-              <p class="bcard__meta"><span class="bcard__cat">Guides</span><span aria-hidden="true">&middot;</span><time datetime="2026-11-27">27 Nov 2026</time></p>
-              <h2 class="bcard__t"><a class="bcard__link" href="/blog/what-is-customer-analytics">RFM segmentation: a practical guide for retail marketers</a></h2>
-              <p class="bcard__x">Recency, frequency and monetary value: how to score your customers, build segments that mean something, and act on them.</p>
-              <p class="bby"><img class="bby__av" src="/assets/brand/aira-mark.svg" alt="" width="24" height="24"><span class="bby__name">aiRA team</span></p>
-            </div>
-          </article>
-          <article class="bcard" data-cat="customers">
-            <div class="bcard__cover"><img src="/assets/blog/cochran-reporting.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
-            <div class="bcard__body">
-              <p class="bcard__meta"><span class="bcard__cat">Customer story</span><span aria-hidden="true">&middot;</span><time datetime="2026-11-24">24 Nov 2026</time></p>
-              <h2 class="bcard__t"><a class="bcard__link" href="/customers/cochran">How Cochran turned days of reporting into minutes</a></h2>
-              <p class="bcard__x">Cochran&rsquo;s marketing team uses aiRA to pull customer data, build dashboards and automate campaigns across thirty dealerships.</p>
-              <p class="bby"><img class="bby__av" src="/assets/brand/aira-mark.svg" alt="" width="24" height="24"><span class="bby__name">aiRA team</span></p>
-            </div>
-          </article>
-          <article class="bcard" data-cat="events">
-            <div class="bcard__cover"><img src="/assets/blog/chicago-recap.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
-            <div class="bcard__body">
-              <p class="bcard__meta"><span class="bcard__cat">Events</span><span aria-hidden="true">&middot;</span><time datetime="2026-11-18">18 Nov 2026</time></p>
-              <h2 class="bcard__t"><a class="bcard__link" href="/blog/what-is-customer-analytics">Recap: The Future of AI in Customer Analytics in Chicago</a></h2>
-              <p class="bcard__x">Notes from the tour&rsquo;s Chicago stop: what customer and loyalty teams asked about AI, their data and how fast they can act on it.</p>
-              <p class="bby"><img class="bby__av" src="/assets/brand/aira-mark.svg" alt="" width="24" height="24"><span class="bby__name">aiRA team</span></p>
-            </div>
-          </article>
-          <article class="bcard" data-cat="guides">
-            <div class="bcard__cover"><img src="/assets/blog/loyalty-roi.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
-            <div class="bcard__body">
-              <p class="bcard__meta"><span class="bcard__cat">Guides</span><span aria-hidden="true">&middot;</span><time datetime="2026-11-12">12 Nov 2026</time></p>
-              <h2 class="bcard__t"><a class="bcard__link" href="/blog/what-is-customer-analytics">How to measure the ROI of a loyalty program</a></h2>
-              <p class="bcard__x">Incremental revenue, the cost of rewards and changes in member behaviour: a simple framework for proving what your program is worth.</p>
-              <p class="bby"><img class="bby__av" src="/assets/brand/aira-mark.svg" alt="" width="24" height="24"><span class="bby__name">aiRA team</span></p>
-            </div>
-          </article>
-          <article class="bcard" data-cat="product">
-            <div class="bcard__cover"><img src="/assets/blog/ask-approve-act.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
-            <div class="bcard__body">
-              <p class="bcard__meta"><span class="bcard__cat">Product</span><span aria-hidden="true">&middot;</span><time datetime="2026-11-05">5 Nov 2026</time></p>
-              <h2 class="bcard__t"><a class="bcard__link" href="/blog/what-is-customer-analytics">Ask, approve, act: how aiRA turns an answer into a journey</a></h2>
-              <p class="bcard__x">How one question becomes an answer, a segment and a journey in the same thread, with a person approving every move.</p>
-              <p class="bby"><img class="bby__av" src="/assets/brand/aira-mark.svg" alt="" width="24" height="24"><span class="bby__name">aiRA team</span></p>
+              <p class="bcard__meta"><span class="bcard__cat sr-only">Guides, </span><time datetime="2026-12-16">16 Dec 2026</time></p>
+              <h2 class="bcard__t"><a class="bcard__link" href="/blog/rfm-segmentation">RFM segmentation: a practical guide for retail marketers</a></h2>
+              <p class="bcard__x">Recency, frequency and monetary value: how to score your customers, build segments that mean something, and avoid the common traps.</p>
+              <p class="bcard__more" aria-hidden="true">Read more<svg class="bcard__arw" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></p>
             </div>
           </article>
           <article class="bcard" data-cat="guides">
             <div class="bcard__cover"><img src="/assets/blog/churn-signals.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
             <div class="bcard__body">
-              <p class="bcard__meta"><span class="bcard__cat">Guides</span><span aria-hidden="true">&middot;</span><time datetime="2026-10-29">29 Oct 2026</time></p>
-              <h2 class="bcard__t"><a class="bcard__link" href="/blog/what-is-customer-analytics">Churn signals every CRM team should watch</a></h2>
-              <p class="bcard__x">Fewer visits, smaller baskets, unredeemed points: the early signs a customer is drifting, and how to act before they lapse.</p>
-              <p class="bby"><img class="bby__av" src="/assets/brand/aira-mark.svg" alt="" width="24" height="24"><span class="bby__name">aiRA team</span></p>
+              <p class="bcard__meta"><span class="bcard__cat sr-only">Guides, </span><time datetime="2026-12-16">16 Dec 2026</time></p>
+              <h2 class="bcard__t"><a class="bcard__link" href="/blog/churn-signals">Churn signals every CRM team should watch</a></h2>
+              <p class="bcard__x">Customers rarely cancel. They come back less, then rarely, then never. Six signals that show it early, and how to respond.</p>
+              <p class="bcard__more" aria-hidden="true">Read more<svg class="bcard__arw" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></p>
             </div>
           </article>
-          <article class="bcard" data-cat="product">
-            <div class="bcard__cover"><img src="/assets/blog/introducing-aira.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
+          <article class="bcard" data-cat="guides">
+            <div class="bcard__cover"><img src="/assets/blog/loyalty-roi.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
             <div class="bcard__body">
-              <p class="bcard__meta"><span class="bcard__cat">Product</span><span aria-hidden="true">&middot;</span><time datetime="2026-10-15">15 Oct 2026</time></p>
-              <h2 class="bcard__t"><a class="bcard__link" href="/blog/what-is-customer-analytics">Introducing aiRA, the on-demand insights and analytics agent</a></h2>
-              <p class="bcard__x">Why we built an analytics agent for marketing and CRM teams, and what it does from the first week.</p>
-              <p class="bby"><img class="bby__av" src="/assets/brand/aira-mark.svg" alt="" width="24" height="24"><span class="bby__name">aiRA team</span></p>
+              <p class="bcard__meta"><span class="bcard__cat sr-only">Guides, </span><time datetime="2026-12-16">16 Dec 2026</time></p>
+              <h2 class="bcard__t"><a class="bcard__link" href="/blog/loyalty-program-roi">How to measure the ROI of a loyalty program</a></h2>
+              <p class="bcard__x">What to count as return, what to count as cost, and the two comparisons that flatter almost every program.</p>
+              <p class="bcard__more" aria-hidden="true">Read more<svg class="bcard__arw" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></p>
+            </div>
+          </article>
+          <article class="bcard" data-cat="customers">
+            <div class="bcard__cover"><img src="/assets/blog/nascar-fan-insights.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
+            <div class="bcard__body">
+              <p class="bcard__meta"><span class="bcard__cat sr-only">Customer story, </span><time datetime="2026-11-30">30 Nov 2026</time></p>
+              <h2 class="bcard__t"><a class="bcard__link" href="/customers/nascar">How NASCAR gets fan insights in minutes, not weeks</a></h2>
+              <p class="bcard__x">NASCAR&rsquo;s marketing and CRM teams use aiRA, which already understands their fans, their data and the rhythm of a race season.</p>
+              <p class="bcard__more" aria-hidden="true">Read more<svg class="bcard__arw" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></p>
+            </div>
+          </article>
+          <article class="bcard" data-cat="customers">
+            <div class="bcard__cover"><img src="/assets/blog/cochran-reporting.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
+            <div class="bcard__body">
+              <p class="bcard__meta"><span class="bcard__cat sr-only">Customer story, </span><time datetime="2026-11-30">30 Nov 2026</time></p>
+              <h2 class="bcard__t"><a class="bcard__link" href="/customers/cochran">How Cochran turned days of reporting into minutes</a></h2>
+              <p class="bcard__x">Cochran&rsquo;s marketing team uses aiRA to pull customer data, build dashboards and automate campaigns across thirty dealerships.</p>
+              <p class="bcard__more" aria-hidden="true">Read more<svg class="bcard__arw" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></p>
             </div>
           </article>
           </div>

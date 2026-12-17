@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script>document.documentElement.classList.add('js')</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Introducing aiRA, the on-demand insights and analytics agent | aiRA</title>
+  <meta name="description" content="Meet aiRA, the on-demand insights and analytics agent for consumer brands. Ask in plain language, get the answer and the next move. You approve it.">
+  <!-- DRAFT (15 Dec): real copy, waiting on Hardik's review. Take noindex
+       out, set the real publish date (meta, JSON-LD, cards) and add the URL
+       to sitemap.xml and llms.txt when it goes live. -->
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://askaira.ai/blog/introducing-aira">
+
+  <meta property="og:title" content="Introducing aiRA, the on-demand insights and analytics agent | aiRA">
+  <meta property="og:description" content="Meet aiRA, the on-demand insights and analytics agent for consumer brands. Ask in plain language, get the answer and the next move. You approve it.">
+  <meta property="og:image" content="https://askaira.ai/assets/og/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="aiRA">
+  <meta property="og:url" content="https://askaira.ai/blog/introducing-aira">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Introducing aiRA, the on-demand insights and analytics agent | aiRA">
+  <meta name="twitter:description" content="Meet aiRA, the on-demand insights and analytics agent for consumer brands. Ask in plain language, get the answer and the next move. You approve it.">
+  <meta name="twitter:image" content="https://askaira.ai/assets/og/og-image.jpg">
+  <link rel="icon" href="/assets/brand/aira-mark.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="/style/tokens.css">
+  <link rel="stylesheet" href="/style/global.css">
+  <link rel="stylesheet" href="/style/components.css">
+  <link rel="stylesheet" href="/style/pages/blog.css">
+
+  <script src="/js/components.js" defer></script>
+  <script src="/js/reveal.js" defer></script>
+  <script src="/js/consent.js" defer></script>
+  <script src="/js/blog-toc.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://askaira.ai/blog/introducing-aira#post",
+        "headline": "Introducing aiRA, the on-demand insights and analytics agent",
+        "description": "Meet aiRA, the on-demand insights and analytics agent for consumer brands. Ask in plain language, get the answer and the next move. You approve it.",
+        "datePublished": "2026-12-16",
+        "image": "https://askaira.ai/assets/og/og-image.jpg",
+        "author": { "@type": "Organization", "@id": "https://askaira.ai/#org" },
+        "publisher": { "@id": "https://askaira.ai/#org" },
+        "mainEntityOfPage": "https://askaira.ai/blog/introducing-aira"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://askaira.ai/blog/introducing-aira#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://askaira.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://askaira.ai/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Introducing aiRA", "item": "https://askaira.ai/blog/introducing-aira" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://askaira.ai/blog/introducing-aira#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Who makes aiRA?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Capillary Technologies, the loyalty platform behind brands worldwide. aiRA works with the warehouse and marketing tools you already have."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What do we need to get started?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Access to the warehouse you already run: Snowflake, Databricks, BigQuery or Redshift. A pilot on your real customer data takes two to four weeks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is it priced?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On credits, used when aiRA runs an analysis or builds an action. There is no charge per seat, so your whole team can ask."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="page-blog page-blog-post">
+
+  <div id="navbar-placeholder"></div>
+
+  <main id="main">
+
+    <!-- ================= BREADCRUMB ================= -->
+    <!-- The retail category pages' own strip (user, 17 Dec: "be consistent").
+         The last item is a short name for the post, not its full title. -->
+    <section class="section crumb-strip">
+      <div class="padding-global">
+        <div class="container">
+          <nav class="crumb" aria-label="Breadcrumb">
+            <a class="crumb__back" href="/blog"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></svg>Blog</a>
+            <span aria-hidden="true">/</span>
+            <span class="crumb__current" aria-current="page">Introducing aiRA</span>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint" aria-hidden="true"></div>
+
+    <!-- ================= HERO ================= -->
+    <!-- dub.co's post head (user, 8 Dec): the date, the title and the sub, on the
+         listing's graph paper. The author sits here under the sub (user,
+         9 Dec), not in the aside. -->
+    <section class="section bpost-hero">
+      <div class="bhero__ground" aria-hidden="true"></div>
+      <div class="padding-global">
+        <div class="container">
+          <div class="bpost-hero__grid">
+            <div class="bpost-hero__copy">
+              <p class="bpost__meta">
+                <time datetime="2026-12-16">16 Dec 2026</time>
+              </p>
+              <h1 class="bpost__t">Introducing aiRA, the on-demand insights and analytics agent</h1>
+              <p class="bpost__sub">Why we built an analytics agent for the people waiting on answers, what it does, and what it deliberately does not do.</p>
+              <div class="bauthor bpost__by">
+                <img class="bby__av" src="/assets/brand/aira-avatar.svg" alt="" width="40" height="40">
+                <div>
+                  <p class="bauthor__name">aiRA team</p>
+                  <p class="bauthor__role">Capillary Technologies</p>
+                </div>
+              </div>
+            </div>
+            <!-- The featured image, beside the title (user, 9 Dec: the right of
+                 the hero sat empty). 1.91:1, the og:image cut. -->
+            <div class="bpost__cover"><img src="/assets/blog/introducing-aira.jpg" alt="" width="1200" height="630" fetchpriority="high" decoding="async"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint" aria-hidden="true"></div>
+
+    <!-- ================= BODY ================= -->
+    <section class="section bpost-body">
+      <div class="padding-global">
+        <div class="container">
+          <div class="bpost">
+            <article class="bpost__main">
+              <!-- THE CMS BODY GOES HERE, as the editor wrote it. -->
+              <div class="bprose" data-blog-prose>
+                <p>It is Thursday. Monday&rsquo;s meeting raised a question nobody in the room could answer, so it went to the data team as a ticket. The answer arrives on Friday afternoon. The week has moved on, and the follow-up question goes to the back of the same queue.</p>
+                <p>Most marketing, CRM and analytics leaders will recognize that week. We built aiRA to fix it.</p>
+
+                <h2>What aiRA is</h2>
+                <p>aiRA is an on-demand insights and analytics agent for consumer brands with a lot of customer data. Ask a question in plain language about customers, transactions or last month&rsquo;s promotion. aiRA writes the queries, runs them on your own warehouse, and comes back with three things: the answer, the reason behind it, and a recommended next step that is already built and waiting for approval.</p>
+                <p>It reads your data where it lives, so there is no migration. It comes with more than 140 playbooks built for specific industries, so it does not start from zero. And a person approves every action before anything goes live.</p>
+                <figure>
+                <picture>
+                  <source type="image/avif" srcset="/assets/product/workspace-800.avif 800w, /assets/product/workspace-1280.avif 1280w, /assets/product/workspace-1920.avif 1920w" sizes="(min-width: 992px) 760px, 100vw">
+                  <source type="image/webp" srcset="/assets/product/workspace-800.webp 800w, /assets/product/workspace-1280.webp 1280w, /assets/product/workspace-1920.webp 1920w" sizes="(min-width: 992px) 760px, 100vw">
+                  <img src="/assets/product/workspace.png" alt="The aiRA workspace. On the left, a question, the steps aiRA ran and the answer. On the right, the dashboard it built." width="2560" height="1598" loading="lazy" decoding="async">
+                </picture>
+                <figcaption>The aiRA workspace: ask on the left, and the dashboard it builds opens on the right.</figcaption>
+                </figure>
+
+                <h2>Four choices that shape it</h2>
+                <h3>It knows your business</h3>
+                <p>Every answer is built on your own purchase and engagement history, plus your business context. A general AI model has to guess what churn means. aiRA is told what it means at your company.</p>
+                <h3>It goes past the chart</h3>
+                <p>When an answer calls for a move, the move arrives with it: a segment or a journey, built and waiting for your decision.</p>
+                <h3>You stay in charge</h3>
+                <p>aiRA proposes and your team decides. Nothing that affects a customer runs without a review, and every decision is on an audit trail.</p>
+                <h3>It understands your industry</h3>
+                <p>An unusual redemption pattern in fuel looks nothing like one in apparel. The playbooks carry that difference, which is the honest answer to &ldquo;why not just use a general AI tool?&rdquo;</p>
+
+                <h2>Who it is for</h2>
+                <p>aiRA is for the people waiting in the queue: marketing, CRM, growth, ecommerce and customer insights teams. It helps the data and BI teams running the queue too, by taking the everyday questions off their list.</p>
+
+                <h2>Who is using it</h2>
+                <p><strong>NASCAR</strong> gets fan insights in minutes, not weeks. Its marketing and CRM teams use aiRA, which already understands their fans, their data and the rhythm of a race season. <a href="/customers/nascar">Read the NASCAR story</a>.</p>
+                <p><strong>Cochran</strong> turned days of reporting into minutes. Its marketing team uses aiRA to pull customer data, build dashboards and automate campaigns across thirty dealerships. <a href="/customers/cochran">Read the Cochran story</a>.</p>
+
+                <h2>What aiRA is not</h2>
+                <p>It is not another dashboard, and it is not a replacement for the marketing tools you already run. It answers the question and prepares what comes next, and your existing tools carry it out. <a href="/blog/how-aira-works">See how it works, step by step</a>.</p>
+
+                <h2>Start with one question</h2>
+                <p>The best way to judge aiRA is to watch it answer something real. Bring one question from your own Monday meeting to a thirty-minute session, and see it answered live. <a href="/book">Book a working session</a>.</p>
+
+                <h2>Common questions</h2>
+                <h3>Who makes aiRA?</h3>
+                <p>Capillary Technologies, the loyalty platform behind brands worldwide. aiRA works with the warehouse and marketing tools you already have.</p>
+                <h3>What do we need to get started?</h3>
+                <p>Access to the warehouse you already run: Snowflake, Databricks, BigQuery or Redshift. A pilot on your real customer data takes two to four weeks.</p>
+                <h3>How is it priced?</h3>
+                <p>On credits, used when aiRA runs an analysis or builds an action. There is no charge per seat, so your whole team can ask.</p>
+              </div>
+            </article>
+
+            <!-- "On this page" sits LEFT of the article (user, 9 Dec). The
+                 aside follows the article in the markup, so a screen reader
+                 meets the post first; the grid places it in column one. -->
+            <aside class="bpost__aside">
+              <div class="bpost__aside-in">
+                <nav class="btoc" aria-label="On this page" data-blog-toc hidden>
+                  <p class="baside__k">On this page</p>
+                  <ul class="btoc__list"></ul>
+                </nav>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint" aria-hidden="true"></div>
+
+    <!-- ================= MORE POSTS ================= -->
+    <section class="section bmore">
+      <div class="padding-global">
+        <div class="container">
+          <div class="section-head section-head--split">
+            <h2 class="section-heading">More from the blog.</h2>
+            <a class="bmore__all" href="/blog">See all posts</a>
+          </div>
+          <div class="bgrid">
+          <article class="bcard" data-cat="product">
+            <div class="bcard__cover"><img src="/assets/blog/ask-approve-act.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
+            <div class="bcard__body">
+              <p class="bcard__meta"><span class="bcard__cat sr-only">Product, </span><time datetime="2026-12-16">16 Dec 2026</time></p>
+              <h3 class="bcard__t"><a class="bcard__link" href="/blog/how-aira-works">Ask, approve, act: how aiRA turns an answer into a journey</a></h3>
+              <p class="bcard__x">Ask in plain language, see the working behind the answer, and approve what happens next.</p>
+              <p class="bcard__more" aria-hidden="true">Read more<svg class="bcard__arw" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></p>
+            </div>
+          </article>
+          <article class="bcard" data-cat="guides">
+            <div class="bcard__cover"><img src="/assets/blog/what-is-customer-analytics.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
+            <div class="bcard__body">
+              <p class="bcard__meta"><span class="bcard__cat sr-only">Guides, </span><time datetime="2026-12-16">16 Dec 2026</time></p>
+              <h3 class="bcard__t"><a class="bcard__link" href="/blog/what-is-customer-analytics">What is customer analytics? A guide for marketing and CRM teams</a></h3>
+              <p class="bcard__x">What it is, the four types of question it answers, the data it needs, and why most teams still wait days for an answer.</p>
+              <p class="bcard__more" aria-hidden="true">Read more<svg class="bcard__arw" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></p>
+            </div>
+          </article>
+          <article class="bcard" data-cat="guides">
+            <div class="bcard__cover"><img src="/assets/blog/rfm-segmentation.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
+            <div class="bcard__body">
+              <p class="bcard__meta"><span class="bcard__cat sr-only">Guides, </span><time datetime="2026-12-16">16 Dec 2026</time></p>
+              <h3 class="bcard__t"><a class="bcard__link" href="/blog/rfm-segmentation">RFM segmentation: a practical guide for retail marketers</a></h3>
+              <p class="bcard__x">Recency, frequency and monetary value: how to score your customers, build segments that mean something, and avoid the common traps.</p>
+              <p class="bcard__more" aria-hidden="true">Read more<svg class="bcard__arw" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></p>
+            </div>
+          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint" aria-hidden="true"></div>
+
+    <!-- ================= BOOK CTA ================= -->
+    <section class="section section--inv bookcta" data-nav-dark>
+      <div class="bookcta__ground" aria-hidden="true"></div>
+      <div class="padding-global">
+        <div class="container">
+          <div class="bookcta__in reveal">
+            <h2 class="section-heading bookcta__t">The question your team is still waiting on.</h2>
+            <p class="section-sub bookcta__sub">Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.</p>
+            <div class="bookcta__row">
+              <a class="btn btn--primary btn--lg" href="/book">Book a working session</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint joint--to-footer" aria-hidden="true"></div>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+</body>
+</html>

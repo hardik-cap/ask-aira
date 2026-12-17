@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script>document.documentElement.classList.add('js')</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Churn signals every CRM team should watch | aiRA</title>
+  <meta name="description" content="In retail, customers rarely cancel. They fade. The six signals that show a customer is drifting away, and how to read them in your own data.">
+  <!-- DRAFT (15 Dec): real copy, waiting on Hardik's review. Take noindex
+       out, set the real publish date (meta, JSON-LD, cards) and add the URL
+       to sitemap.xml and llms.txt when it goes live. -->
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://askaira.ai/blog/churn-signals">
+
+  <meta property="og:title" content="Churn signals every CRM team should watch | aiRA">
+  <meta property="og:description" content="In retail, customers rarely cancel. They fade. The six signals that show a customer is drifting away, and how to read them in your own data.">
+  <meta property="og:image" content="https://askaira.ai/assets/og/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="aiRA">
+  <meta property="og:url" content="https://askaira.ai/blog/churn-signals">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Churn signals every CRM team should watch | aiRA">
+  <meta name="twitter:description" content="In retail, customers rarely cancel. They fade. The six signals that show a customer is drifting away, and how to read them in your own data.">
+  <meta name="twitter:image" content="https://askaira.ai/assets/og/og-image.jpg">
+  <link rel="icon" href="/assets/brand/aira-mark.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="/style/tokens.css">
+  <link rel="stylesheet" href="/style/global.css">
+  <link rel="stylesheet" href="/style/components.css">
+  <link rel="stylesheet" href="/style/pages/blog.css">
+
+  <script src="/js/components.js" defer></script>
+  <script src="/js/reveal.js" defer></script>
+  <script src="/js/consent.js" defer></script>
+  <script src="/js/blog-toc.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://askaira.ai/blog/churn-signals#post",
+        "headline": "Churn signals every CRM team should watch",
+        "description": "In retail, customers rarely cancel. They fade. The six signals that show a customer is drifting away, and how to read them in your own data.",
+        "datePublished": "2026-12-16",
+        "image": "https://askaira.ai/assets/og/og-image.jpg",
+        "author": { "@type": "Organization", "@id": "https://askaira.ai/#org" },
+        "publisher": { "@id": "https://askaira.ai/#org" },
+        "mainEntityOfPage": "https://askaira.ai/blog/churn-signals"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://askaira.ai/blog/churn-signals#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://askaira.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://askaira.ai/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Churn signals", "item": "https://askaira.ai/blog/churn-signals" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://askaira.ai/blog/churn-signals#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What churn rate is normal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends so much on the category, and on how churn is counted, that published benchmarks can mislead. Set your own rule, measure it the same way every time, and compare yourself with your own trend."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How early can churn be predicted?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Often earlier than teams act on it. Engagement tends to move first, then purchase rhythm, then revenue."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is churn prediction only for big data teams?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The simple rule in this post only needs a purchase history tied to a customer."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="page-blog page-blog-post">
+
+  <div id="navbar-placeholder"></div>
+
+  <main id="main">
+
+    <!-- ================= BREADCRUMB ================= -->
+    <!-- The retail category pages' own strip (user, 17 Dec: "be consistent").
+         The last item is a short name for the post, not its full title. -->
+    <section class="section crumb-strip">
+      <div class="padding-global">
+        <div class="container">
+          <nav class="crumb" aria-label="Breadcrumb">
+            <a class="crumb__back" href="/blog"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></svg>Blog</a>
+            <span aria-hidden="true">/</span>
+            <span class="crumb__current" aria-current="page">Churn signals</span>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint" aria-hidden="true"></div>
+
+    <!-- ================= HERO ================= -->
+    <!-- dub.co's post head (user, 8 Dec): the date, the title and the sub, on the
+         listing's graph paper. The author sits here under the sub (user,
+         9 Dec), not in the aside. -->
+    <section class="section bpost-hero">
+      <div class="bhero__ground" aria-hidden="true"></div>
+      <div class="padding-global">
+        <div class="container">
+          <div class="bpost-hero__grid">
+            <div class="bpost-hero__copy">
+              <p class="bpost__meta">
+                <time datetime="2026-12-16">16 Dec 2026</time>
+              </p>
+              <h1 class="bpost__t">Churn signals every CRM team should watch</h1>
+              <p class="bpost__sub">Customers rarely cancel. They come back less, then rarely, then never. Six signals that show it early, and how to respond.</p>
+              <div class="bauthor bpost__by">
+                <img class="bby__av" src="/assets/brand/aira-avatar.svg" alt="" width="40" height="40">
+                <div>
+                  <p class="bauthor__name">aiRA team</p>
+                  <p class="bauthor__role">Capillary Technologies</p>
+                </div>
+              </div>
+            </div>
+            <!-- The featured image, beside the title (user, 9 Dec: the right of
+                 the hero sat empty). 1.91:1, the og:image cut. -->
+            <div class="bpost__cover"><img src="/assets/blog/churn-signals.jpg" alt="" width="1200" height="630" fetchpriority="high" decoding="async"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint" aria-hidden="true"></div>
+
+    <!-- ================= BODY ================= -->
+    <section class="section bpost-body">
+      <div class="padding-global">
+        <div class="container">
+          <div class="bpost">
+            <article class="bpost__main">
+              <!-- THE CMS BODY GOES HERE, as the editor wrote it. -->
+              <div class="bprose" data-blog-prose>
+                <p>In a subscription business, churn is an event: a cancellation, with a date. In retail, restaurants and most consumer businesses, there is nothing to cancel. A customer comes back less, then rarely, then never. By the time a report shows it, it is often too late to respond.</p>
+                <p>Spotting churn in these businesses means noticing the fade while it is still happening.</p>
+
+                <h2>First, decide what churn means for you</h2>
+                <p>A weekly shopper who misses a month is a louder alarm than a twice-a-year buyer who skips a quarter. So instead of one cutoff for everyone, set churn as a multiple of each customer&rsquo;s own usual gap between purchases. Three times the usual gap is a reasonable place to start.</p>
+                <p>Three details make the rule hold up:</p>
+                <ul>
+                <li><strong>Use the median gap,</strong> not the average, so one long holiday does not distort it.</li>
+                <li><strong>Handle new customers separately.</strong> Someone with one or two purchases has no rhythm yet, so borrow the typical gap of similar customers.</li>
+                <li><strong>Test the cutoff on last year.</strong> If many customers crossed it and then came back on their own, it is too early.</li>
+                </ul>
+                <p>The result is part of your business context: what your company means by churned, agreed once and used everywhere.</p>
+
+                <h2>Six signals to watch</h2>
+                <h3>1. A stretching gap</h3>
+                <p>The most useful signal is the simplest: time since the last purchase, measured against that customer&rsquo;s own rhythm. Someone who used to buy every 20 days and is now at day 45 is telling you something. A &ldquo;90 days inactive&rdquo; rule would not notice for another six weeks.</p>
+                <h3>2. Falling frequency</h3>
+                <p>Fewer visits than the customer&rsquo;s own average, for more than one period in a row. One slow month is noise. Two is worth a look.</p>
+                <h3>3. A shrinking basket</h3>
+                <p>The customer still comes but buys from fewer categories, or trades down. They may be buying those things somewhere else before their visits drop.</p>
+                <h3>4. Engagement going quiet</h3>
+                <p>App opens, email clicks and loyalty activity can fade before purchases do. These are early signals but weak ones, so use them together with the others.</p>
+                <h3>5. Redemption stopping</h3>
+                <p>A member who keeps earning points but stops using them may have stopped seeing the value in coming back.</p>
+                <h3>6. A bad last experience</h3>
+                <p>A return, a complaint, a failed delivery or a long wait just before the fade began is more than a signal. It may be the reason. Joining service data to purchase data often explains the why.</p>
+
+                <h2>From rules to models</h2>
+                <p>Start with the simple rule: flag customers who are well past their own usual gap. It is cheap, anyone can understand it, and it builds trust in the idea before you bring in a model.</p>
+                <p>When you outgrow it, a churn model takes the same idea further. It scores how likely each customer is to go quiet in a set period, using many signals at once. Make sure it gives reasons with the score, because a person will act on it and will want to know why.</p>
+
+                <h2>A worked example</h2>
+                <p><em>The customer and the retailer are made up.</em></p>
+                <p>A pet supplies retailer counts a customer as churned at three times their usual gap. One customer has bought about every 30 days for two years, so her cutoff is day 90. She is now at day 70.</p>
+                <figure>
+                <div class="bfig" role="img" aria-label="A timeline. Purchases come every 30 days. After the last one, the customer is at day 70 with no purchase. The churn cutoff is at day 90.">
+                  <div class="bfig-gap" aria-hidden="true">
+                    <span class="bfig-gap__line"></span><span class="bfig-gap__open"></span>
+                    <span class="bfig-gap__buy" style="--x: 6px"></span><span class="bfig-gap__buy" style="--x: 13.5%"></span><span class="bfig-gap__buy" style="--x: 27.0%"></span><span class="bfig-gap__buy" style="--x: 40.5%"></span><span class="bfig-gap__buy" style="--x: 54.1%"></span>
+                    <span class="bfig-gap__at is-key" style="--x: 85.6%"></span><span class="bfig-gap__at" style="--x: 94.6%"></span>
+                    <span class="bfig-gap__l bfig-gap__l--up" style="--x: 0%"><b>Every 30 days</b>Her usual gap</span>
+                    <span class="bfig-gap__l bfig-gap__l--up bfig-gap__l--end is-key" style="--x: 85.6%"><b>Day 70</b>Act here</span>
+                    <span class="bfig-gap__l bfig-gap__l--down bfig-gap__l--end" style="--x: 94.6%"><b>Day 90</b>Counted as churned</span>
+                  </div>
+                </div>
+                <figcaption>The useful window is between the missed purchase and the cutoff.</figcaption>
+                </figure>
+                <ul>
+                <li>Her gap is already more than double her normal.</li>
+                <li>Her last two baskets dropped from four categories to one.</li>
+                <li>She has not opened the app in five weeks.</li>
+                </ul>
+                <p>She has not churned by the rule, but three signals agree that she is on her way. The retailer proposes one small step: a reminder built around the category she still buys. A person reviews and approves it, and the next read shows whether she came back.</p>
+
+                <h2>Do not start with a discount</h2>
+                <p>The usual response to a churn flag is a discount, and it is often the wrong one. The signal tells you who is drifting. You still need to know why, and the why should decide the response.</p>
+                <p>A customer who left after a failed delivery needs that fixed, not ten percent off. And if every flag triggers an offer, your best customers learn to wait for one.</p>
+
+                <h2>Asking these questions every week</h2>
+                <p>Everything here is a data question, and most teams do not ask weekly because each one joins a queue. With aiRA, a CRM manager can ask directly:</p>
+                <ul>
+                <li>&ldquo;Which customers are past twice their usual gap, and what did they spend with us last year?&rdquo;</li>
+                <li>&ldquo;How many of them had a return or a late delivery just before they slowed down?&rdquo;</li>
+                <li>&ldquo;Who is likely to go quiet in the next 60 days, and why?&rdquo;</li>
+                </ul>
+                <p>The answers use your own meaning of churned and show the working. If you want to act on one, aiRA prepares the step and waits for a person to approve it before it reaches tools like Braze, Adobe, Salesforce Marketing Cloud or Engage+. To see it answer a real question, <a href="/book">book a working session</a>.</p>
+
+                <h2>Common questions</h2>
+                <h3>What churn rate is normal?</h3>
+                <p>It depends so much on the category, and on how churn is counted, that published benchmarks can mislead. Set your own rule, measure it the same way every time, and compare yourself with your own trend.</p>
+                <h3>How early can churn be predicted?</h3>
+                <p>Often earlier than teams act on it. Engagement tends to move first, then purchase rhythm, then revenue.</p>
+                <h3>Is churn prediction only for big data teams?</h3>
+                <p>No. The simple rule in this post only needs a purchase history tied to a customer.</p>
+              </div>
+            </article>
+
+            <!-- "On this page" sits LEFT of the article (user, 9 Dec). The
+                 aside follows the article in the markup, so a screen reader
+                 meets the post first; the grid places it in column one. -->
+            <aside class="bpost__aside">
+              <div class="bpost__aside-in">
+                <nav class="btoc" aria-label="On this page" data-blog-toc hidden>
+                  <p class="baside__k">On this page</p>
+                  <ul class="btoc__list"></ul>
+                </nav>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint" aria-hidden="true"></div>
+
+    <!-- ================= MORE POSTS ================= -->
+    <section class="section bmore">
+      <div class="padding-global">
+        <div class="container">
+          <div class="section-head section-head--split">
+            <h2 class="section-heading">More from the blog.</h2>
+            <a class="bmore__all" href="/blog">See all posts</a>
+          </div>
+          <div class="bgrid">
+          <article class="bcard" data-cat="guides">
+            <div class="bcard__cover"><img src="/assets/blog/rfm-segmentation.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
+            <div class="bcard__body">
+              <p class="bcard__meta"><span class="bcard__cat sr-only">Guides, </span><time datetime="2026-12-16">16 Dec 2026</time></p>
+              <h3 class="bcard__t"><a class="bcard__link" href="/blog/rfm-segmentation">RFM segmentation: a practical guide for retail marketers</a></h3>
+              <p class="bcard__x">Recency, frequency and monetary value: how to score your customers, build segments that mean something, and avoid the common traps.</p>
+              <p class="bcard__more" aria-hidden="true">Read more<svg class="bcard__arw" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></p>
+            </div>
+          </article>
+          <article class="bcard" data-cat="guides">
+            <div class="bcard__cover"><img src="/assets/blog/loyalty-roi.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
+            <div class="bcard__body">
+              <p class="bcard__meta"><span class="bcard__cat sr-only">Guides, </span><time datetime="2026-12-16">16 Dec 2026</time></p>
+              <h3 class="bcard__t"><a class="bcard__link" href="/blog/loyalty-program-roi">How to measure the ROI of a loyalty program</a></h3>
+              <p class="bcard__x">What to count as return, what to count as cost, and the two comparisons that flatter almost every program.</p>
+              <p class="bcard__more" aria-hidden="true">Read more<svg class="bcard__arw" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></p>
+            </div>
+          </article>
+          <article class="bcard" data-cat="guides">
+            <div class="bcard__cover"><img src="/assets/blog/what-is-customer-analytics.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
+            <div class="bcard__body">
+              <p class="bcard__meta"><span class="bcard__cat sr-only">Guides, </span><time datetime="2026-12-16">16 Dec 2026</time></p>
+              <h3 class="bcard__t"><a class="bcard__link" href="/blog/what-is-customer-analytics">What is customer analytics? A guide for marketing and CRM teams</a></h3>
+              <p class="bcard__x">What it is, the four types of question it answers, the data it needs, and why most teams still wait days for an answer.</p>
+              <p class="bcard__more" aria-hidden="true">Read more<svg class="bcard__arw" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></p>
+            </div>
+          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint" aria-hidden="true"></div>
+
+    <!-- ================= BOOK CTA ================= -->
+    <section class="section section--inv bookcta" data-nav-dark>
+      <div class="bookcta__ground" aria-hidden="true"></div>
+      <div class="padding-global">
+        <div class="container">
+          <div class="bookcta__in reveal">
+            <h2 class="section-heading bookcta__t">The question your team is still waiting on.</h2>
+            <p class="section-sub bookcta__sub">Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.</p>
+            <div class="bookcta__row">
+              <a class="btn btn--primary btn--lg" href="/book">Book a working session</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint joint--to-footer" aria-hidden="true"></div>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+</body>
+</html>

@@ -43,6 +43,18 @@ The full text of every page below is in https://askaira.ai/llms-full.txt.
 - [Department and discount](https://askaira.ai/solutions/retail/department-discount): wide assortments, thin margins and the customer who crosses departments
 - [Other retail](https://askaira.ai/solutions/retail/other-retail): consumer electronics, marketplaces, D2C and specialty formats
 
+## Restaurant formats
+
+- [Quick service](https://askaira.ai/solutions/restaurants-qsr/quick-service): huge check volume, thin identity, and habits set by time of day
+- [Fast casual](https://askaira.ai/solutions/restaurants-qsr/fast-casual): which channels build regulars across app, web, counter and delivery
+- [Casual dining](https://askaira.ai/solutions/restaurants-qsr/casual-dining): which guests changed, and whether the last offer paid for itself
+- [Coffee and beverage](https://askaira.ai/solutions/restaurants-qsr/coffee-beverage): daily habits, and spotting a skipped visit before it costs a quarter
+- [Bakery and dessert](https://askaira.ai/solutions/restaurants-qsr/bakery-dessert): everyday treats and celebration orders read as one customer
+- [Family dining](https://askaira.ai/solutions/restaurants-qsr/family-dining): households that fade slowly, measured against their own history
+- [Fine dining](https://askaira.ai/solutions/restaurants-qsr/fine-dining): reservations and checks read together for guests who visit a few times a year
+- [Multi-brand and franchise groups](https://askaira.ai/solutions/restaurants-qsr/multi-brand-franchisor): group-level answers across brands that report differently
+- [Hospitality and food service](https://askaira.ai/solutions/restaurants-qsr/food-service): site-level answers across workplaces, campuses, venues and their contracts
+
 ## Events
 
 - [Events](https://askaira.ai/events): aiRA sessions and workshops; the 2026 US tour has wrapped and 2027 dates are to come

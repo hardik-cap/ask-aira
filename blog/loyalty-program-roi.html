@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script>document.documentElement.classList.add('js')</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to measure the ROI of a loyalty program | aiRA</title>
+  <meta name="description" content="A practical way to measure loyalty program ROI: incremental profit, the full cost including points liability, and the comparisons that mislead.">
+  <!-- DRAFT (15 Dec): real copy, waiting on Hardik's review. Take noindex
+       out, set the real publish date (meta, JSON-LD, cards) and add the URL
+       to sitemap.xml and llms.txt when it goes live. -->
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://askaira.ai/blog/loyalty-program-roi">
+
+  <meta property="og:title" content="How to measure the ROI of a loyalty program | aiRA">
+  <meta property="og:description" content="A practical way to measure loyalty program ROI: incremental profit, the full cost including points liability, and the comparisons that mislead.">
+  <meta property="og:image" content="https://askaira.ai/assets/og/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="aiRA">
+  <meta property="og:url" content="https://askaira.ai/blog/loyalty-program-roi">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to measure the ROI of a loyalty program | aiRA">
+  <meta name="twitter:description" content="A practical way to measure loyalty program ROI: incremental profit, the full cost including points liability, and the comparisons that mislead.">
+  <meta name="twitter:image" content="https://askaira.ai/assets/og/og-image.jpg">
+  <link rel="icon" href="/assets/brand/aira-mark.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="/style/tokens.css">
+  <link rel="stylesheet" href="/style/global.css">
+  <link rel="stylesheet" href="/style/components.css">
+  <link rel="stylesheet" href="/style/pages/blog.css">
+
+  <script src="/js/components.js" defer></script>
+  <script src="/js/reveal.js" defer></script>
+  <script src="/js/consent.js" defer></script>
+  <script src="/js/blog-toc.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://askaira.ai/blog/loyalty-program-roi#post",
+        "headline": "How to measure the ROI of a loyalty program",
+        "description": "A practical way to measure loyalty program ROI: incremental profit, the full cost including points liability, and the comparisons that mislead.",
+        "datePublished": "2026-12-16",
+        "image": "https://askaira.ai/assets/og/og-image.jpg",
+        "author": { "@type": "Organization", "@id": "https://askaira.ai/#org" },
+        "publisher": { "@id": "https://askaira.ai/#org" },
+        "mainEntityOfPage": "https://askaira.ai/blog/loyalty-program-roi"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://askaira.ai/blog/loyalty-program-roi#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://askaira.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://askaira.ai/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Loyalty program ROI", "item": "https://askaira.ai/blog/loyalty-program-roi" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://askaira.ai/blog/loyalty-program-roi#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is a good ROI for a loyalty program?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There is no single benchmark worth trusting, because costs and margins vary so much by category. Aim for positive, measured incrementally, and improving over time."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long before ROI can be measured?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "At least one full purchase cycle for your category, and ideally two or three, so the effect can be separated from the launch itself."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can ROI be measured without a holdout?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, less precisely, with matched groups and benefit tests. Just never present the gap between members and non-members as the program’s impact."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="page-blog page-blog-post">
+
+  <div id="navbar-placeholder"></div>
+
+  <main id="main">
+
+    <!-- ================= BREADCRUMB ================= -->
+    <!-- The retail category pages' own strip (user, 17 Dec: "be consistent").
+         The last item is a short name for the post, not its full title. -->
+    <section class="section crumb-strip">
+      <div class="padding-global">
+        <div class="container">
+          <nav class="crumb" aria-label="Breadcrumb">
+            <a class="crumb__back" href="/blog"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></svg>Blog</a>
+            <span aria-hidden="true">/</span>
+            <span class="crumb__current" aria-current="page">Loyalty program ROI</span>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint" aria-hidden="true"></div>
+
+    <!-- ================= HERO ================= -->
+    <!-- dub.co's post head (user, 8 Dec): the date, the title and the sub, on the
+         listing's graph paper. The author sits here under the sub (user,
+         9 Dec), not in the aside. -->
+    <section class="section bpost-hero">
+      <div class="bhero__ground" aria-hidden="true"></div>
+      <div class="padding-global">
+        <div class="container">
+          <div class="bpost-hero__grid">
+            <div class="bpost-hero__copy">
+              <p class="bpost__meta">
+                <time datetime="2026-12-16">16 Dec 2026</time>
+              </p>
+              <h1 class="bpost__t">How to measure the ROI of a loyalty program</h1>
+              <p class="bpost__sub">What to count as return, what to count as cost, and the two comparisons that flatter almost every program.</p>
+              <div class="bauthor bpost__by">
+                <img class="bby__av" src="/assets/brand/aira-avatar.svg" alt="" width="40" height="40">
+                <div>
+                  <p class="bauthor__name">aiRA team</p>
+                  <p class="bauthor__role">Capillary Technologies</p>
+                </div>
+              </div>
+            </div>
+            <!-- The featured image, beside the title (user, 9 Dec: the right of
+                 the hero sat empty). 1.91:1, the og:image cut. -->
+            <div class="bpost__cover"><img src="/assets/blog/loyalty-roi.jpg" alt="" width="1200" height="630" fetchpriority="high" decoding="async"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint" aria-hidden="true"></div>
+
+    <!-- ================= BODY ================= -->
+    <section class="section bpost-body">
+      <div class="padding-global">
+        <div class="container">
+          <div class="bpost">
+            <article class="bpost__main">
+              <!-- THE CMS BODY GOES HERE, as the editor wrote it. -->
+              <div class="bprose" data-blog-prose>
+                <p>Loyalty programs are easy to launch and hard to defend at budget time, because the obvious ways to measure them are wrong. This guide sets out a method you can defend: what to count as return, what to count as cost, and the two comparisons that make a program look better than it is.</p>
+
+                <h2>The formula is simple, the inputs are not</h2>
+                <p><strong>ROI = (incremental revenue &times; margin &minus; program costs) &divide; program costs</strong></p>
+                <p>Each part hides a decision:</p>
+                <ul>
+                <li><strong>Incremental</strong> means caused by the program, not just happening at the same time.</li>
+                <li><strong>Margin</strong> means the profit on that revenue, not the revenue itself.</li>
+                <li><strong>Program costs</strong> means all of them, including the ones on the balance sheet.</li>
+                </ul>
+
+                <h2>The two comparisons that mislead</h2>
+                <h3>Members against non-members</h3>
+                <p>Members usually spend more than non-members, and that proves very little. The people who join tend to be your better customers already. The program signed them up; it did not necessarily change them.</p>
+                <h3>Before joining against after joining</h3>
+                <p>Customers often join at a high point, such as a big purchase or a new habit, so their &ldquo;after&rdquo; includes that peak. Without care, you credit the program for the behavior that led them to join.</p>
+
+                <h2>What a credible measurement looks like</h2>
+                <p>The strongest method is a <strong>holdout</strong>: a randomly chosen group of eligible customers who do not get the program, or do not get one benefit, compared with a similar group who do. Because the split is random, the better customers cannot sort themselves into one side.</p>
+                <p>If a full holdout is not possible, there are two good alternatives:</p>
+                <ul>
+                <li><strong>Matched groups:</strong> compare people who joined with people who looked the same before the join date but did not.</li>
+                <li><strong>Benefit tests:</strong> measure one perk by holding it back from a random slice of members.</li>
+                </ul>
+                <p>Whichever you use, measure what matters commercially: repeat purchases, visit frequency, basket mix and margin. Points issued and app downloads are activity, not return.</p>
+
+                <h2>Count the full cost</h2>
+                <p>A program&rsquo;s costs include the rewards people redeem, the technology and operations behind it, and the marketing that promotes it. Count rewards at what they cost you, not at face value: a free $20 item you sell at a 40% margin costs you about $12.</p>
+                <p>The one that gets missed is <strong>points liability</strong>. Points that have been earned but not redeemed are a promise your finance team carries on the books. A program that issues points much faster than it redeems them is building up a bill, so keep an eye on that trend as well as the yearly cost.</p>
+
+                <h2>A worked example</h2>
+                <p><em>The numbers are made up, to show the calculation.</em></p>
+                <p>A specialty retailer tests its program&rsquo;s main benefit on 20,000 eligible customers for a year. Half get it and half do not.</p>
+                <table aria-label="Loyalty program ROI, worked through">
+                <thead><tr><th scope="col">Step</th><th scope="col">Figure</th></tr></thead>
+                <tbody>
+                <tr><td>Average spend with the benefit</td><td>$630</td></tr>
+                <tr><td>Average spend without it</td><td>$600</td></tr>
+                <tr><td>Incremental revenue ($30 &times; 10,000 customers)</td><td>$300,000</td></tr>
+                <tr><td>Profit on that revenue at a 40% margin</td><td>$120,000</td></tr>
+                <tr><td>Rewards redeemed</td><td>$60,000</td></tr>
+                <tr><td>Share of technology and operations</td><td>$25,000</td></tr>
+                <tr><td>Total cost</td><td>$85,000</td></tr>
+                <tr><td><strong>ROI: ($120,000 &minus; $85,000) &divide; $85,000</strong></td><td><strong>41%</strong></td></tr>
+                </tbody>
+                </table>
+                <p>Every dollar spent on the benefit came back, with 41 cents on top. Before you present a number like this, ask your analysts one question: is the $30 gap bigger than chance alone would produce? In a small test, it may not be.</p>
+                <p>Comparing all members with all non-members could easily have shown a much bigger gap in spend, and it would have been the wrong number.</p>
+
+                <h2>What to watch between ROI reads</h2>
+                <p>A proper read happens once or twice a year. In between, watch the signals that move it:</p>
+                <ul>
+                <li>How many points are redeemed compared with how many are issued</li>
+                <li>The share of transactions linked to a member</li>
+                <li>Repeat purchase rates within each group of members, by join date</li>
+                <li>The points liability trend</li>
+                </ul>
+                <p>If redemption falls while issuing grows, both the cost and the disappointment are building up.</p>
+
+                <h2>Getting these answers without the queue</h2>
+                <p>Most of these are data questions a team asks every month and waits for. With aiRA, you ask them in plain English:</p>
+                <ul>
+                <li>&ldquo;How do points redeemed compare with points issued, month by month, for the last two years?&rdquo;</li>
+                <li>&ldquo;What did the test group spend compared with the holdout, after returns?&rdquo;</li>
+                <li>&ldquo;Which groups of members, by join year, are buying less often than they used to?&rdquo;</li>
+                </ul>
+                <p>aiRA reads your own warehouse and shows the query behind each answer, so finance can check the number before it reaches a budget meeting. To see it answer a real question, <a href="/book">book a working session</a>.</p>
+
+                <h2>Common questions</h2>
+                <h3>What is a good ROI for a loyalty program?</h3>
+                <p>There is no single benchmark worth trusting, because costs and margins vary so much by category. Aim for positive, measured incrementally, and improving over time.</p>
+                <h3>How long before ROI can be measured?</h3>
+                <p>At least one full purchase cycle for your category, and ideally two or three, so the effect can be separated from the launch itself.</p>
+                <h3>Can ROI be measured without a holdout?</h3>
+                <p>Yes, less precisely, with matched groups and benefit tests. Just never present the gap between members and non-members as the program&rsquo;s impact.</p>
+              </div>
+            </article>
+
+            <!-- "On this page" sits LEFT of the article (user, 9 Dec). The
+                 aside follows the article in the markup, so a screen reader
+                 meets the post first; the grid places it in column one. -->
+            <aside class="bpost__aside">
+              <div class="bpost__aside-in">
+                <nav class="btoc" aria-label="On this page" data-blog-toc hidden>
+                  <p class="baside__k">On this page</p>
+                  <ul class="btoc__list"></ul>
+                </nav>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint" aria-hidden="true"></div>
+
+    <!-- ================= MORE POSTS ================= -->
+    <section class="section bmore">
+      <div class="padding-global">
+        <div class="container">
+          <div class="section-head section-head--split">
+            <h2 class="section-heading">More from the blog.</h2>
+            <a class="bmore__all" href="/blog">See all posts</a>
+          </div>
+          <div class="bgrid">
+          <article class="bcard" data-cat="guides">
+            <div class="bcard__cover"><img src="/assets/blog/churn-signals.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
+            <div class="bcard__body">
+              <p class="bcard__meta"><span class="bcard__cat sr-only">Guides, </span><time datetime="2026-12-16">16 Dec 2026</time></p>
+              <h3 class="bcard__t"><a class="bcard__link" href="/blog/churn-signals">Churn signals every CRM team should watch</a></h3>
+              <p class="bcard__x">Customers rarely cancel. They come back less, then rarely, then never. Six signals that show it early, and how to respond.</p>
+              <p class="bcard__more" aria-hidden="true">Read more<svg class="bcard__arw" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></p>
+            </div>
+          </article>
+          <article class="bcard" data-cat="guides">
+            <div class="bcard__cover"><img src="/assets/blog/rfm-segmentation.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
+            <div class="bcard__body">
+              <p class="bcard__meta"><span class="bcard__cat sr-only">Guides, </span><time datetime="2026-12-16">16 Dec 2026</time></p>
+              <h3 class="bcard__t"><a class="bcard__link" href="/blog/rfm-segmentation">RFM segmentation: a practical guide for retail marketers</a></h3>
+              <p class="bcard__x">Recency, frequency and monetary value: how to score your customers, build segments that mean something, and avoid the common traps.</p>
+              <p class="bcard__more" aria-hidden="true">Read more<svg class="bcard__arw" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></p>
+            </div>
+          </article>
+          <article class="bcard" data-cat="guides">
+            <div class="bcard__cover"><img src="/assets/blog/what-is-customer-analytics.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
+            <div class="bcard__body">
+              <p class="bcard__meta"><span class="bcard__cat sr-only">Guides, </span><time datetime="2026-12-16">16 Dec 2026</time></p>
+              <h3 class="bcard__t"><a class="bcard__link" href="/blog/what-is-customer-analytics">What is customer analytics? A guide for marketing and CRM teams</a></h3>
+              <p class="bcard__x">What it is, the four types of question it answers, the data it needs, and why most teams still wait days for an answer.</p>
+              <p class="bcard__more" aria-hidden="true">Read more<svg class="bcard__arw" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></p>
+            </div>
+          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint" aria-hidden="true"></div>
+
+    <!-- ================= BOOK CTA ================= -->
+    <section class="section section--inv bookcta" data-nav-dark>
+      <div class="bookcta__ground" aria-hidden="true"></div>
+      <div class="padding-global">
+        <div class="container">
+          <div class="bookcta__in reveal">
+            <h2 class="section-heading bookcta__t">The question your team is still waiting on.</h2>
+            <p class="section-sub bookcta__sub">Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.</p>
+            <div class="bookcta__row">
+              <a class="btn btn--primary btn--lg" href="/book">Book a working session</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint joint--to-footer" aria-hidden="true"></div>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+</body>
+</html>

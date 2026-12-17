@@ -110,15 +110,33 @@
       dropdowns.forEach(function (dd) { if (dd !== except) setOpen(dd, false); });
     }
 
+    // The story photos in the Resources menu load the first time someone
+    // reaches for the nav, so no page pays for a menu nobody opened.
+    function loadPhotos() {
+      nav.querySelectorAll('img[data-src]').forEach(function (img) {
+        img.src = img.getAttribute('data-src');
+        img.removeAttribute('data-src');
+      });
+    }
+    ['pointerenter', 'focusin', 'touchstart'].forEach(function (type) {
+      nav.addEventListener(type, loadPhotos, { once: true, passive: true });
+    });
+
     dropdowns.forEach(function (dd) {
       var toggle = dd.querySelector('[data-dropdown-toggle]');
 
       // Hover, desktop only.
+      // Leaving waits a moment, so a mouse that clips a corner on its way to
+      // the panel does not lose it. Reaching the other menu closes this one
+      // at once (closeAll).
+      var leaving = null;
       dd.addEventListener('mouseenter', function () {
+        clearTimeout(leaving);
         if (isDesktop()) { closeAll(dd); setOpen(dd, true); }
       });
       dd.addEventListener('mouseleave', function () {
-        if (isDesktop()) setOpen(dd, false);
+        clearTimeout(leaving);
+        if (isDesktop()) leaving = setTimeout(function () { setOpen(dd, false); }, 140);
       });
 
       // Click, both breakpoints. On mobile the panel is an inline accordion.
@@ -212,7 +230,7 @@
     }
 
     var here = tidy(window.location.pathname);
-    nav.querySelectorAll('.nav__link, .nav__toggle, .nav__item, .nav__mini')
+    nav.querySelectorAll('.nav__link, .nav__toggle, .nav__item')
       .forEach(function (a) {
         var href = a.getAttribute('href');
         if (!href) return;

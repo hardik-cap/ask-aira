@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script>document.documentElement.classList.add('js')</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RFM segmentation: a practical guide for retail marketers | aiRA</title>
+  <meta name="description" content="RFM segmentation explained: score customers on recency, frequency and monetary value, build segments you can use, and avoid the common traps.">
+  <!-- DRAFT (15 Dec): real copy, waiting on Hardik's review. Take noindex
+       out, set the real publish date (meta, JSON-LD, cards) and add the URL
+       to sitemap.xml and llms.txt when it goes live. -->
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://askaira.ai/blog/rfm-segmentation">
+
+  <meta property="og:title" content="RFM segmentation: a practical guide for retail marketers | aiRA">
+  <meta property="og:description" content="RFM segmentation explained: score customers on recency, frequency and monetary value, build segments you can use, and avoid the common traps.">
+  <meta property="og:image" content="https://askaira.ai/assets/og/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="aiRA">
+  <meta property="og:url" content="https://askaira.ai/blog/rfm-segmentation">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RFM segmentation: a practical guide for retail marketers | aiRA">
+  <meta name="twitter:description" content="RFM segmentation explained: score customers on recency, frequency and monetary value, build segments you can use, and avoid the common traps.">
+  <meta name="twitter:image" content="https://askaira.ai/assets/og/og-image.jpg">
+  <link rel="icon" href="/assets/brand/aira-mark.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="/style/tokens.css">
+  <link rel="stylesheet" href="/style/global.css">
+  <link rel="stylesheet" href="/style/components.css">
+  <link rel="stylesheet" href="/style/pages/blog.css">
+
+  <script src="/js/components.js" defer></script>
+  <script src="/js/reveal.js" defer></script>
+  <script src="/js/consent.js" defer></script>
+  <script src="/js/blog-toc.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "https://askaira.ai/blog/rfm-segmentation#post",
+        "headline": "RFM segmentation: a practical guide for retail marketers",
+        "description": "RFM segmentation explained: score customers on recency, frequency and monetary value, build segments you can use, and avoid the common traps.",
+        "datePublished": "2026-12-16",
+        "image": "https://askaira.ai/assets/og/og-image.jpg",
+        "author": { "@type": "Organization", "@id": "https://askaira.ai/#org" },
+        "publisher": { "@id": "https://askaira.ai/#org" },
+        "mainEntityOfPage": "https://askaira.ai/blog/rfm-segmentation"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://askaira.ai/blog/rfm-segmentation#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://askaira.ai/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://askaira.ai/blog" },
+          { "@type": "ListItem", "position": 3, "name": "RFM segmentation", "item": "https://askaira.ai/blog/rfm-segmentation" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://askaira.ai/blog/rfm-segmentation#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How often should RFM scores be refreshed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As often as your customers buy. For most consumer brands that means at least monthly. A quarterly refresh in a weekly business describes history."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is RFM still useful when machine learning is available?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, as a starting point and a check. Models usually predict better, but RFM is quick to build and easy to explain. It also shows whether your transaction data and identity are clean enough to model at all."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What window should frequency and monetary value use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Long enough to cover a few normal purchase cycles. Twelve months suits most retail. A shorter window suits high-frequency businesses such as coffee."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="page-blog page-blog-post">
+
+  <div id="navbar-placeholder"></div>
+
+  <main id="main">
+
+    <!-- ================= BREADCRUMB ================= -->
+    <!-- The retail category pages' own strip (user, 17 Dec: "be consistent").
+         The last item is a short name for the post, not its full title. -->
+    <section class="section crumb-strip">
+      <div class="padding-global">
+        <div class="container">
+          <nav class="crumb" aria-label="Breadcrumb">
+            <a class="crumb__back" href="/blog"><svg viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></svg>Blog</a>
+            <span aria-hidden="true">/</span>
+            <span class="crumb__current" aria-current="page">RFM segmentation</span>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint" aria-hidden="true"></div>
+
+    <!-- ================= HERO ================= -->
+    <!-- dub.co's post head (user, 8 Dec): the date, the title and the sub, on the
+         listing's graph paper. The author sits here under the sub (user,
+         9 Dec), not in the aside. -->
+    <section class="section bpost-hero">
+      <div class="bhero__ground" aria-hidden="true"></div>
+      <div class="padding-global">
+        <div class="container">
+          <div class="bpost-hero__grid">
+            <div class="bpost-hero__copy">
+              <p class="bpost__meta">
+                <time datetime="2026-12-16">16 Dec 2026</time>
+              </p>
+              <h1 class="bpost__t">RFM segmentation: a practical guide for retail marketers</h1>
+              <p class="bpost__sub">Recency, frequency and monetary value: how to score your customers, build segments that mean something, and avoid the common traps.</p>
+              <div class="bauthor bpost__by">
+                <img class="bby__av" src="/assets/brand/aira-avatar.svg" alt="" width="40" height="40">
+                <div>
+                  <p class="bauthor__name">aiRA team</p>
+                  <p class="bauthor__role">Capillary Technologies</p>
+                </div>
+              </div>
+            </div>
+            <!-- The featured image, beside the title (user, 9 Dec: the right of
+                 the hero sat empty). 1.91:1, the og:image cut. -->
+            <div class="bpost__cover"><img src="/assets/blog/rfm-segmentation.jpg" alt="" width="1200" height="630" fetchpriority="high" decoding="async"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint" aria-hidden="true"></div>
+
+    <!-- ================= BODY ================= -->
+    <section class="section bpost-body">
+      <div class="padding-global">
+        <div class="container">
+          <div class="bpost">
+            <article class="bpost__main">
+              <!-- THE CMS BODY GOES HERE, as the editor wrote it. -->
+              <div class="bprose" data-blog-prose>
+                <p>RFM is one of the oldest methods in customer analytics, and it still works. It scores every customer on three questions: how recently they bought (recency), how often they buy (frequency) and how much they spend (monetary value). Three scores, usually from 1 to 5, turn a flat customer list into a map.</p>
+                <p>It has lasted because it is simple. It uses transaction data you already have, it needs no model, and you can explain it to anyone in one meeting.</p>
+
+                <h2>The three scores</h2>
+                <table aria-label="The three RFM scores">
+                <thead><tr><th scope="col">Score</th><th scope="col">What it measures</th><th scope="col">Why it matters</th></tr></thead>
+                <tbody>
+                <tr><td>Recency</td><td>Days since the last purchase</td><td>Someone who bought last week is usually more likely to return than someone who bought last year</td></tr>
+                <tr><td>Frequency</td><td>Purchases in a set window, often 12 months</td><td>It separates a habit from a one-off</td></tr>
+                <tr><td>Monetary value</td><td>Total or average spend in the same window</td><td>It tells a weekly small-basket shopper apart from a once-a-year big spender</td></tr>
+                </tbody>
+                </table>
+
+                <h2>How to score it</h2>
+                <p>The standard approach is to split customers into fifths:</p>
+                <ol>
+                <li>Rank every customer by recency. The most recent fifth scores 5, the next fifth 4, and so on down to 1.</li>
+                <li>Do the same for frequency, then for monetary value.</li>
+                <li>Put the three scores together. Every customer now has a code from 111 to 555.</li>
+                </ol>
+                <p>Two things to settle before you start. First, <strong>score within sensible groups</strong>. If your business sells both groceries and furniture, score them separately, or every furniture buyer will look lapsed. Second, <strong>agree your business context</strong>: what counts as a purchase, whether returns are subtracted, and which window you use. The scores are only as good as those choices.</p>
+                <p>Then group the codes. There are 125 of them, far more than any team can act on, so most of the work is deciding which handful of groups you will treat differently.</p>
+                <h3>Watch out for one-time buyers</h3>
+                <p>If most of your customers have bought only once, fifths stop working for frequency. The same single purchase ends up spread across several scores, and the difference between them means nothing. Use fixed bands instead, such as 1 purchase, 2, 3 to 4, 5 to 8, and 9 or more, and adjust them to your category.</p>
+
+                <h2>A worked example</h2>
+                <p><em>This is a made-up retailer, to show how the segments read.</em></p>
+                <p>An apparel retailer scores its customers and looks at four corners of the map:</p>
+                <figure>
+                <div class="bfig" role="img" aria-label="A five by five map of customers, recency left to right and frequency bottom to top. Top right, recent and frequent: champions. Top left, frequent but not recent: slipping. Bottom right, recent but not frequent: newcomers. Bottom left, neither: long gone.">
+                  <div class="bfig-rfm" aria-hidden="true">
+                    <span class="bfig-rfm__y">Frequency, low to high</span>
+                    <div class="bfig-rfm__map">
+                      <span class="bfig-rfm__c is-key"><b>Slipping</b>Act first</span><span></span><span class="bfig-rfm__c"><b>Champions</b>Look after</span>
+                      <span></span><span></span><span></span><span></span><span></span><span></span>
+                      <span class="bfig-rfm__c"><b>Long gone</b>Spend little</span><span></span><span class="bfig-rfm__c"><b>Newcomers</b>Learn from</span><span></span>
+                    </div>
+                    <span class="bfig-rfm__x">Recency, long ago to just now</span>
+                  </div>
+                </div>
+                <figcaption>Recency and frequency make the map. Spend adds the third score.</figcaption>
+                </figure>
+                <table aria-label="Four RFM segments and what to do with each">
+                <thead><tr><th scope="col">Code</th><th scope="col">Who they are</th><th scope="col">What to do</th></tr></thead>
+                <tbody>
+                <tr><td>555</td><td>Champions: recent, frequent, high spend</td><td>Look after them. They do not need a discount to come back</td></tr>
+                <tr><td>155</td><td>Slipping: used to buy often and spend well, but have gone quiet</td><td>Act here first. They have shown what they are worth, and there is enough history to see what changed</td></tr>
+                <tr><td>511</td><td>Newcomers: one recent, small purchase</td><td>Find out which ones become regulars, and what those have in common</td></tr>
+                <tr><td>111</td><td>Long gone: old, rare, small</td><td>Spend little here. Win-back budget rarely pays off in this group</td></tr>
+                </tbody>
+                </table>
+                <p>The retailer proposes one action per corner, and a person reviews and approves each. The next scoring run shows whether customers moved.</p>
+
+                <h2>What RFM will not tell you</h2>
+                <ul>
+                <li><strong>Why.</strong> A 155 tells you a good customer went quiet, not the reason.</li>
+                <li><strong>Profit.</strong> Monetary value is revenue, so a customer who only buys on sale can score a 5.</li>
+                <li><strong>What they buy.</strong> Two customers with the same code can want completely different things.</li>
+                <li><strong>Natural rhythm.</strong> Someone who buys twice a year can be perfectly healthy and still score low on frequency.</li>
+                </ul>
+                <p>The fix for the last one is to measure each customer against their own rhythm instead of everyone else&rsquo;s. Our guide to <a href="/blog/churn-signals">churn signals</a> covers how.</p>
+
+                <h2>Where to go after RFM</h2>
+                <p>Teams usually outgrow RFM in two directions. One is prediction: estimating who is likely to buy in the next 60 days, or what they will spend, instead of scoring the past. The other is context: adding product, channel and engagement data, so a segment describes people and not only their totals.</p>
+                <p>One footwear group in India, with four brands, took the second route with aiRA. Its analysts had spent weeks on customer groups built from CRM data and price bands, and the board still could not tell who the customer was. Working through nine versions in about four weeks, the team settled on six groups based on what people need. A year on, 85.3% of customers were still in the same group, which is what makes a segment safe to plan around.</p>
+
+                <h2>Keeping it alive without the queue</h2>
+                <p>Building an RFM grid is one data request. Keeping it useful means a dozen follow-up questions, and each one usually joins the analytics queue. With aiRA, you ask them yourself, in plain English:</p>
+                <ul>
+                <li>&ldquo;Score our customers on RFM for the last 12 months, with returns taken out.&rdquo;</li>
+                <li>&ldquo;How many of today&rsquo;s 155s were 555s six months ago, and what did they stop buying?&rdquo;</li>
+                <li>&ldquo;Which of last spring&rsquo;s newcomers went on to buy three times, and what did they buy first?&rdquo;</li>
+                </ul>
+                <p>Every answer comes from the warehouse you already run, with the query shown, and uses your business context for terms like active and lapsed. When a segment is worth acting on, aiRA prepares the next step and a person approves it. There are more questions like these on our <a href="/solutions/retail/fashion-apparel">fashion and apparel page</a>. To see it answer a real question, <a href="/book">book a working session</a>.</p>
+
+                <h2>Common questions</h2>
+                <h3>How often should RFM scores be refreshed?</h3>
+                <p>As often as your customers buy. For most consumer brands that means at least monthly. A quarterly refresh in a weekly business describes history.</p>
+                <h3>Is RFM still useful when machine learning is available?</h3>
+                <p>Yes, as a starting point and a check. Models usually predict better, but RFM is quick to build and easy to explain. It also shows whether your transaction data and identity are clean enough to model at all.</p>
+                <h3>What window should frequency and monetary value use?</h3>
+                <p>Long enough to cover a few normal purchase cycles. Twelve months suits most retail. A shorter window suits high-frequency businesses such as coffee.</p>
+              </div>
+            </article>
+
+            <!-- "On this page" sits LEFT of the article (user, 9 Dec). The
+                 aside follows the article in the markup, so a screen reader
+                 meets the post first; the grid places it in column one. -->
+            <aside class="bpost__aside">
+              <div class="bpost__aside-in">
+                <nav class="btoc" aria-label="On this page" data-blog-toc hidden>
+                  <p class="baside__k">On this page</p>
+                  <ul class="btoc__list"></ul>
+                </nav>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint" aria-hidden="true"></div>
+
+    <!-- ================= MORE POSTS ================= -->
+    <section class="section bmore">
+      <div class="padding-global">
+        <div class="container">
+          <div class="section-head section-head--split">
+            <h2 class="section-heading">More from the blog.</h2>
+            <a class="bmore__all" href="/blog">See all posts</a>
+          </div>
+          <div class="bgrid">
+          <article class="bcard" data-cat="guides">
+            <div class="bcard__cover"><img src="/assets/blog/churn-signals.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
+            <div class="bcard__body">
+              <p class="bcard__meta"><span class="bcard__cat sr-only">Guides, </span><time datetime="2026-12-16">16 Dec 2026</time></p>
+              <h3 class="bcard__t"><a class="bcard__link" href="/blog/churn-signals">Churn signals every CRM team should watch</a></h3>
+              <p class="bcard__x">Customers rarely cancel. They come back less, then rarely, then never. Six signals that show it early, and how to respond.</p>
+              <p class="bcard__more" aria-hidden="true">Read more<svg class="bcard__arw" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></p>
+            </div>
+          </article>
+          <article class="bcard" data-cat="guides">
+            <div class="bcard__cover"><img src="/assets/blog/what-is-customer-analytics.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
+            <div class="bcard__body">
+              <p class="bcard__meta"><span class="bcard__cat sr-only">Guides, </span><time datetime="2026-12-16">16 Dec 2026</time></p>
+              <h3 class="bcard__t"><a class="bcard__link" href="/blog/what-is-customer-analytics">What is customer analytics? A guide for marketing and CRM teams</a></h3>
+              <p class="bcard__x">What it is, the four types of question it answers, the data it needs, and why most teams still wait days for an answer.</p>
+              <p class="bcard__more" aria-hidden="true">Read more<svg class="bcard__arw" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></p>
+            </div>
+          </article>
+          <article class="bcard" data-cat="guides">
+            <div class="bcard__cover"><img src="/assets/blog/loyalty-roi.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"></div>
+            <div class="bcard__body">
+              <p class="bcard__meta"><span class="bcard__cat sr-only">Guides, </span><time datetime="2026-12-16">16 Dec 2026</time></p>
+              <h3 class="bcard__t"><a class="bcard__link" href="/blog/loyalty-program-roi">How to measure the ROI of a loyalty program</a></h3>
+              <p class="bcard__x">What to count as return, what to count as cost, and the two comparisons that flatter almost every program.</p>
+              <p class="bcard__more" aria-hidden="true">Read more<svg class="bcard__arw" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M181.66,133.66l-80,80A8,8,0,0,1,88,208V48a8,8,0,0,1,13.66-5.66l80,80A8,8,0,0,1,181.66,133.66Z"/></svg></p>
+            </div>
+          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint" aria-hidden="true"></div>
+
+    <!-- ================= BOOK CTA ================= -->
+    <section class="section section--inv bookcta" data-nav-dark>
+      <div class="bookcta__ground" aria-hidden="true"></div>
+      <div class="padding-global">
+        <div class="container">
+          <div class="bookcta__in reveal">
+            <h2 class="section-heading bookcta__t">The question your team is still waiting on.</h2>
+            <p class="section-sub bookcta__sub">Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.</p>
+            <div class="bookcta__row">
+              <a class="btn btn--primary btn--lg" href="/book">Book a working session</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="joint joint--to-footer" aria-hidden="true"></div>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+</body>
+</html>

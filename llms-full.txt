@@ -60,6 +60,8 @@ Restaurants & QSR:
 
 Travel & Hospitality:
 
+Financial Services:
+
 Telecom:
 
 Grocery & Supermarket: Weekly trips, thin margins. Small basket and frequency shifts move the whole number.
@@ -78,47 +80,59 @@ Department & Discount: Wide assortments, thin margins. Cross-category movement d
 
 Other Retail: Electronics, marketplaces and D2C. Different catalogues, same need: answers fast.
 
-Quick Service: Speed is the product. Frequency is counted in visits a week, not trips a month.
+Quick Service Restaurants: Huge volume, thin identity. Most checks never attach to a guest you can name.
 
-Fast Casual: Higher ticket, same hurry. The app is where the relationship actually lives.
+Fast Casual Restaurants: App, web, counter and delivery. The question is which channel builds regulars.
 
-Casual Dining: Occasion-led and booking-led. The regular who stops coming rarely says why.
+Casual Dining: Traffic pressure and offers. See which guests changed, not just which stores did.
 
-Family Dining: Groups, not covers. One household going quiet takes four seats with it.
+Coffee & Beverage: A daily habit. Small drifts in frequency decide the quarter before averages show it.
 
-Fine Dining: Few visits, high value. Being recognised matters more than any discount.
+Bakery & Dessert: Two speeds in one shop: a treat most days, a celebration cake once a year.
 
-Coffee & Beverage: A daily habit on a tiny ticket. The model rests on the streak holding.
+Family Dining: Weekend rituals that fade slowly. Measure each household against its own history.
 
-Bakery & Dessert: Impulse and occasion in one basket. Demand moves with the calendar.
+Fine Dining: Few visits, high spend. Know who is due back and who has gone quiet.
 
-Franchise Groups: One brand, many owners. The data is split before anyone can read it whole.
+Multi-Brand & Franchise Groups: The company that owns the brands, or the one that runs the restaurants. One answer across all of them.
+
+Hospitality & Food Service: Workplaces, campuses and venues. Rich data, cut differently by every contract.
 
 Hotels & Resorts: Nights, not transactions. Status and rate plan decide what a guest is worth.
 
 Casinos & Gaming: Play, stay and dine on one card. The tier is the whole relationship.
 
-Airlines: Miles outlive the trip. Status chasing is the most predictable behaviour there is.
+Airlines: Miles outlive the trip. Chasing status is the most predictable habit there is.
 
-Cruise: One booking a year at most. The gap between sailings is where loyalty is lost.
+Cruise Lines: One booking a year at most. The gap between sailings decides who comes back.
 
-Theme Parks: Season passes and single-day visitors behave nothing alike.
+Theme Parks & Attractions: Season passes and single-day visitors behave nothing alike.
 
-Car Rental: Booked late and compared hard. Loyalty here is convenience before affinity.
+Vacation Ownership & Rentals: Owners stay for decades, renters for a week. Each needs its own questions.
 
-Vacation Ownership: Bought once, used for decades. Engagement is the product after the sale.
+Car Rental: Booked late and compared hard. Convenience comes first, the brand second.
 
-Hospitality Groups: Many flags, one guest. Recognising them across brands is the hard part.
+Ski & Mountain Resorts: A pass bought months ahead, a season decided by snow. See who is using theirs.
+
+Banking & Credit Unions: Accounts rarely close. The activity moves elsewhere first, and quietly.
+
+Credit Cards & Payments: Few people cancel a card. They just reach for another one.
+
+Insurance: One renewal a year, few signals between. The policy is known better than the person.
+
+Wealth & Brokerage: A rollover can double a relationship or end it. See who is near one, and who went quiet.
+
+Fintech & Wallets: A signup is not a customer. The first funded account is.
+
+Consumer Lending: The second loan makes the first one worth it. Who comes back, and who is eligible.
 
 Cable & Broadband: One line per household. Churn arrives as a phone call, not as a trend.
 
-Fiber: Overbuild and switch. The first ninety days decide the next five years.
+Fiber Internet: Overbuild and switch. The first ninety days decide the next five years.
+
+MVNOs: Thin margins on prepaid habits. A missed top-up is a customer half gone.
 
 Wireless Carriers: Devices, plans and family lines. ARPU moves for reasons the plan never shows.
-
-MVNO: Thin margins on prepaid habits. A missed top-up is a customer half gone.
-
-Satellite: Coverage where nothing else reaches. Retention is the only growth lever.
 
 - Find the members who installed the app and have never paid with it.
 - What is a fuel-only customer worth against one who also shops inside?
@@ -854,6 +868,30 @@ See use cases
 
 A chef at work in a restaurant kitchen
 
+Nine kinds of restaurant
+
+### A drive-thru is not a tasting menu.
+
+A coffee every morning and an anniversary dinner are different businesses wearing the same word. Pick the one that is yours.
+
+Quick Service Restaurants: Huge volume, thin identity. Most checks never attach to a guest you can name.
+
+Fast Casual Restaurants: App, web, counter and delivery. The question is which channel builds regulars.
+
+Casual Dining: Traffic pressure and offers. See which guests changed, not just which stores did.
+
+Coffee & Beverage: A daily habit. Small drifts in frequency decide the quarter before averages show it.
+
+Bakery & Dessert: Two speeds in one shop: a treat most days, a celebration cake once a year.
+
+Family Dining: Weekend rituals that fade slowly. Measure each household against its own history.
+
+Fine Dining: Few visits, high spend. Know who is due back and who has gone quiet.
+
+Multi-Brand & Franchise Groups: The company that owns the brands, or the one that runs the restaurants. One answer across all of them.
+
+Hospitality & Food Service: Workplaces, campuses and venues. Rich data, cut differently by every contract.
+
 Why it is different here
 
 ### Marketing in QSR is not marketing in retail.
@@ -913,6 +951,28 @@ Book a working session
 See use cases
 
 Breakfast served on the deck of a boat
+
+Eight kinds of travel
+
+### A flight is not a season pass.
+
+A weekend in a hotel, a week at sea and a timeshare kept for decades all count as travel. The questions are different in each.
+
+Hotels & Resorts: Nights, not transactions. Status and rate plan decide what a guest is worth.
+
+Casinos & Gaming: Play, stay and dine on one card. The tier is the whole relationship.
+
+Airlines: Miles outlive the trip. Chasing status is the most predictable habit there is.
+
+Cruise Lines: One booking a year at most. The gap between sailings decides who comes back.
+
+Theme Parks & Attractions: Season passes and single-day visitors behave nothing alike.
+
+Vacation Ownership & Rentals: Owners stay for decades, renters for a week. Each needs its own questions.
+
+Car Rental: Booked late and compared hard. Convenience comes first, the brand second.
+
+Ski & Mountain Resorts: A pass bought months ahead, a season decided by snow. See who is using theirs.
 
 Why it is different here
 
@@ -1057,6 +1117,20 @@ Book a working session
 See use cases
 
 Mobile network towers against the sky
+
+Four kinds of telecom
+
+### A prepaid top-up is not a household line.
+
+A broadband household and a prepaid SIM leave for different reasons, and give different warnings first.
+
+Cable & Broadband: One line per household. Churn arrives as a phone call, not as a trend.
+
+Fiber Internet: Overbuild and switch. The first ninety days decide the next five years.
+
+MVNOs: Thin margins on prepaid habits. A missed top-up is a customer half gone.
+
+Wireless Carriers: Devices, plans and family lines. ARPU moves for reasons the plan never shows.
 
 Why it is different here
 
@@ -1286,7 +1360,7 @@ Four things about apparel data that make a generic analytics answer the wrong an
 
 #### Frequency
 
-A few times a year, clustered around drops and sale. A customer can be loyal and still be invisible for five months, which makes a standard lapse window fire on people who never left.
+A few times a year, clustered around drops and sale. A customer can be loyal and still be invisible for five months, which makes a standard lapse window fire on people who never left. Jewelry moves slower still, around gifts and anniversaries.
 
 #### Margin
 
@@ -1446,7 +1520,7 @@ Health & Beauty
 
 ## A missed refill is churn you can date.
 
-A thirty-day supply runs out on a day you can calculate, which makes the next purchase the most predictable in retail and a missed one the clearest signal. aiRA reads the warehouse you already have, answers in plain language with the reasoning shown, and hands back the segment or the journey already built.
+In pharmacy or beauty, a thirty-day supply runs out on a day you can calculate, which makes the next purchase the most predictable in retail and a missed one the clearest signal. aiRA reads the warehouse you already have, answers in plain language with the reasoning shown, and hands back the segment or the journey already built.
 
 Book a working session
 
@@ -1464,7 +1538,7 @@ The product sets the interval. Replenishment cycles are countable, so the next p
 
 #### Margin
 
-Two businesses under one roof. Beauty carries the margin and moves on newness; the dispensary and everyday health lines are regulated, thin and not up for negotiation.
+Two businesses under one roof. Beauty carries the margin and moves on newness; the pharmacy counter and everyday health lines are regulated, thin and not up for negotiation.
 
 #### Seasonality
 
@@ -1992,6 +2066,1104 @@ Book a working session
 
 ---
 
+# Quick Service Restaurants
+
+URL: https://askaira.ai/solutions/restaurants-qsr/quick-service
+
+> Drive-thru volume hides who your guests are. aiRA answers guest-level questions in minutes, shows the working, and prepares the next move for approval.
+
+Restaurants & QSR
+
+Quick Service Restaurants
+
+## Guest-level answers from drive-thru volume.
+
+Burgers, chicken, tacos or pizza, your chain rings up huge numbers of checks every week, and most questions about them still wait in a queue. aiRA answers them in plain language from your own data, shows its working, and prepares the next step for your approval.
+
+Book a working session
+
+See use cases
+
+The shape of it
+
+### The same guests, most weeks, mostly unnamed.
+
+Four things about quick service data that make a generic analytics answer the wrong answer.
+
+#### Frequency
+
+High and habitual. The same guests come back weekly or more, mostly at the same time of day, so a change in habit shows up quickly if anyone is looking. Pizza is an evening and weekend habit, often one order for the whole household.
+
+#### Margin
+
+Thin on every check. The money is made on volume, menu mix and disciplined promotions, not on a bigger ticket.
+
+#### Seasonality
+
+Time of day and day of week set the rhythm. Weather and promotion windows move traffic more than the calendar year does.
+
+#### What the data misses
+
+Most guests pay by cash or card without opening the app. Group orders look like one buyer, and each franchisee’s till data can arrive in its own shape.
+
+The questions
+
+### Asked in quick service.
+
+Five kinds of question this team asks. Each comes back answered, with the reasoning shown and the move built, waiting on approval.
+
+Which stores grew breakfast checks this quarter while lunch fell, and what changed in the mix?
+
+Ad hoc analytics
+
+Among app guests, what separates the ones who added a second weekly visit this year from the ones who did not?
+
+Advanced analytics
+
+Which app guests are likely to go quiet in the next 60 days?
+
+Predictive models
+
+Build an audience of guests who only order through the drive-thru and have never redeemed an app offer.
+
+Audience builder
+
+Draft the follow-up journey for first-time app registrants and hold it for my approval.
+
+Journey orchestration
+
+What it does here
+
+### What aiRA does with drive-thru data.
+
+In the order you would actually use them, with what each one gives back.
+
+01
+
+#### Analyse
+
+See what is happening, and why.
+
+Store and daypart answers
+
+Ask which stores moved, when and why. The query comes back with the answer, so an analyst can check it.
+
+Your terms, not generic ones
+
+What counts as a lapsed guest, and where breakfast ends, are loaded as your business context.
+
+02
+
+#### Decide
+
+Pick who is worth your time.
+
+Guests about to go quiet
+
+A lapse prediction for the next 60 days, so you can act before the habit is gone.
+
+Audiences from a sentence
+
+Describe the guests you want in plain language instead of raising a ticket.
+
+03
+
+#### Act
+
+Prepared for you. You approve it.
+
+Journeys in your own tools
+
+An approved segment moves into a journey in the channel tools you already run.
+
+Nothing sends itself
+
+Every offer and message waits for a person to say yes.
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Fast Casual Restaurants
+
+URL: https://askaira.ai/solutions/restaurants-qsr/fast-casual
+
+> App, web, counter and delivery data rarely meet. aiRA shows which channels build regulars, explains why, and prepares the next move for your approval.
+
+Restaurants & QSR
+
+Fast Casual Restaurants
+
+## Know which channels build regulars, not just orders.
+
+Fast casual brands see more of their guests digitally than almost anyone in restaurants. aiRA turns that into answers: ask in plain language, get the finding and the cause, and approve the next step before anything runs.
+
+Book a working session
+
+See use cases
+
+The shape of it
+
+### A weekday lunch habit, split four ways.
+
+Four things about fast casual data that make a generic analytics answer the wrong answer.
+
+#### Frequency
+
+Weekly lunch habits anchor the business. A small set of regulars places far more than its share of the orders.
+
+#### Margin
+
+Healthier in store and on your own app. Marketplace commissions squeeze the same order when it arrives by delivery.
+
+#### Seasonality
+
+Weekday lunches and office patterns matter more than seasons, and a new store changes demand at the ones around it.
+
+#### What the data misses
+
+Guests who only order through delivery marketplaces arrive with partial or masked details. Group orders hide everyone except the person who paid.
+
+The questions
+
+### Asked in fast casual.
+
+Five kinds of question this team asks. Each comes back answered, with the reasoning shown and the move built, waiting on approval.
+
+What share of this quarter’s new guests came in through delivery, and have any of them ordered direct since?
+
+Ad hoc analytics
+
+For guests who visited three times in their first month, what did their first orders have in common?
+
+Advanced analytics
+
+Which of our weekly regulars are showing a longer gap between orders than their own normal?
+
+Predictive models
+
+Build an audience of guests who have only ordered through delivery marketplaces, where we hold their direct details.
+
+Audience builder
+
+Prepare a journey that moves second-time web orderers onto the app, and queue it for my approval.
+
+Journey orchestration
+
+What it does here
+
+### What aiRA does with every channel at once.
+
+In the order you would actually use them, with what each one gives back.
+
+01
+
+#### Analyse
+
+See what is happening, and why.
+
+Channel answers in minutes
+
+Compare app, web, counter and delivery guests in one question, with the query shown.
+
+Who comes back, by channel
+
+Repeat visits for each guest, traced to the channel that first brought them in.
+
+02
+
+#### Decide
+
+Pick who is worth your time.
+
+Each guest’s own rhythm
+
+Flags a regular when their gap is long for them, not long for the average.
+
+Audiences across channels
+
+One plain-language description, matched across app, web and store data.
+
+03
+
+#### Act
+
+Prepared for you. You approve it.
+
+From second order to app
+
+Journeys that move good web guests to your own channel, ready to review.
+
+Handed over, not fired off
+
+An approved journey goes to the tools you already use. Nothing runs before that.
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Casual Dining
+
+URL: https://askaira.ai/solutions/restaurants-qsr/casual-dining
+
+> Store reports show sales, not guests. aiRA shows who stopped coming and whether the last offer paid for itself, then prepares the follow-up for approval.
+
+Restaurants & QSR
+
+Casual Dining
+
+## See which guests changed, not just which stores did.
+
+Store reports say what happened. They rarely say who stopped coming, what those guests used to order, or whether the last offer paid for itself. aiRA answers those questions on your own data and prepares the follow-up for your approval.
+
+Book a working session
+
+See use cases
+
+The shape of it
+
+### One table, one check, four guests.
+
+Four things about casual dining data that make a generic analytics answer the wrong answer.
+
+#### Frequency
+
+Occasional to monthly. Visits gather around paydays, weekends and family occasions, so a missed month is easy to overlook.
+
+#### Margin
+
+Squeezed between food and labor. Drinks and add-ons carry much of the profit, which a sales total does not show.
+
+#### Seasonality
+
+Holiday dining peaks, quieter summers in some markets, and a strong pattern by day of the week.
+
+#### What the data misses
+
+Walk-ins and phone bookings often never attach to a name. One check can hide four guests, and what the server keyed in may not match what was ordered.
+
+The questions
+
+### Asked in casual dining.
+
+Five kinds of question this team asks. Each comes back answered, with the reasoning shown and the move built, waiting on approval.
+
+Did the March offer make money, or did it pull forward visits we would have had anyway?
+
+Ad hoc analytics
+
+Why are second-tier guests in the Southeast coming back less since spring while other regions held?
+
+Advanced analytics
+
+Which of our once-a-month regulars look likely to skip this quarter?
+
+Predictive models
+
+Build an audience of guests who used to run large checks and have missed two of their usual visits.
+
+Audience builder
+
+Draft a comeback journey for lapsed big-check guests, with a first touch that is not a discount, and hold it for my approval.
+
+Journey orchestration
+
+What it does here
+
+### What aiRA does with table-service data.
+
+In the order you would actually use them, with what each one gives back.
+
+01
+
+#### Analyse
+
+See what is happening, and why.
+
+Did the offer pay?
+
+Promotion questions answered with the cause, not only the change in sales.
+
+Region against region
+
+Compare regions and groups of stores in minutes, with the query shown.
+
+02
+
+#### Decide
+
+Pick who is worth your time.
+
+Regulars likely to skip
+
+A lapse prediction set to each guest’s own visit pattern.
+
+Audiences without a ticket
+
+Describe the guests you are after and get a list you can use.
+
+03
+
+#### Act
+
+Prepared for you. You approve it.
+
+A comeback that is not a coupon
+
+Journeys drafted to your brief, including a first touch with no discount.
+
+The weekly meeting, ready
+
+Dashboards built by asking, then shared or scheduled.
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Coffee & Beverage
+
+URL: https://askaira.ai/solutions/restaurants-qsr/coffee-beverage
+
+> In coffee, one skipped visit a week per guest decides the quarter. aiRA spots whose habit is slipping, explains why, and prepares the response.
+
+Restaurants & QSR
+
+Coffee & Beverage
+
+## Catch a broken habit before it costs a quarter.
+
+In a habit business, one skipped visit a week per guest can be the difference between growth and decline. aiRA spots whose rhythm is slipping, explains what changed, and prepares the response for your approval.
+
+Book a working session
+
+See use cases
+
+The shape of it
+
+### Every morning, until it is not.
+
+Four things about coffee and beverage data that make a generic analytics answer the wrong answer.
+
+#### Frequency
+
+Among the highest in food service. Daily and near-daily routines, tied closely to one time of day and often one store.
+
+#### Margin
+
+High on drinks. Adding food raises the ticket but makes waste harder to control.
+
+#### Seasonality
+
+Weather and daylight swing the mix between hot and iced. Limited-time flavors create sharp, short peaks.
+
+#### What the data misses
+
+Cash and drive-thru guests often go unidentified, one app account can serve a whole household, and the office order shows as one person with a large appetite.
+
+The questions
+
+### Asked in coffee and beverage.
+
+Five kinds of question this team asks. Each comes back answered, with the reasoning shown and the move built, waiting on approval.
+
+How many of our morning regulars also visit in the afternoon, and what do they buy then?
+
+Ad hoc analytics
+
+What happened to guests whose home store closed for a refit: did they move stores or go quiet?
+
+Advanced analytics
+
+Which daily guests have stretched to every other day over the past month?
+
+Predictive models
+
+Build an audience of guests who tried the seasonal drink once and went back to their usual order.
+
+Audience builder
+
+Prepare a journey that brings morning guests back in the afternoon, at their usual store only, for my approval.
+
+Journey orchestration
+
+What it does here
+
+### What aiRA does with a daily habit.
+
+In the order you would actually use them, with what each one gives back.
+
+01
+
+#### Analyse
+
+See what is happening, and why.
+
+Habit drift, guest by guest
+
+See who is visiting less, in minutes, instead of weeks later in a store average.
+
+What happened after a change
+
+Follow the guests touched by a closure, a price move or a new menu.
+
+02
+
+#### Decide
+
+Pick who is worth your time.
+
+Slipping before lapsed
+
+Each guest is measured against their own rhythm, so the early signs count.
+
+Audiences by moment
+
+Build a group by time of day, store or drink, in one plain sentence.
+
+03
+
+#### Act
+
+Prepared for you. You approve it.
+
+A nudge to a second visit
+
+Journeys drafted around the store and time each guest already likes.
+
+You approve every send
+
+The response is prepared, and it waits for you.
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Bakery & Dessert
+
+URL: https://askaira.ai/solutions/restaurants-qsr/bakery-dessert
+
+> Treat buyers and cake orders live in different systems. aiRA reads both where they sit, answers in plain language, and prepares the next move.
+
+Restaurants & QSR
+
+Bakery & Dessert
+
+## One view of treat traffic and celebration orders.
+
+The guest who picks up a coffee and croissant on Tuesday may be the same person who orders a birthday cake in May, and most bakery brands cannot see it. aiRA reads both sides of the business where the data already sits, and answers in plain language.
+
+Book a working session
+
+See use cases
+
+The shape of it
+
+### A croissant on Tuesday, a cake in May.
+
+Four things about bakery data that make a generic analytics answer the wrong answer.
+
+#### Frequency
+
+Two speeds at once: near-daily treats, and celebration orders that come round once or twice a year.
+
+#### Margin
+
+High on baked goods, until waste at the end of the day eats into it. Pre-orders protect the margin because you bake what is already sold.
+
+#### Seasonality
+
+Sharp peaks around holidays and celebration seasons, and weekends well ahead of weekdays.
+
+#### What the data misses
+
+Custom orders taken by phone or at the counter, cash sales, and the difference between the person who buys the cake and the person it is for.
+
+The questions
+
+### Asked in bakery and dessert.
+
+Five kinds of question this team asks. Each comes back answered, with the reasoning shown and the move built, waiting on approval.
+
+What share of this year’s cake pre-orders came from guests we had already seen in store in the 90 days before?
+
+Ad hoc analytics
+
+Which stores turn treat buyers into pre-order customers most often, and what is different about their mix?
+
+Advanced analytics
+
+Which of last year’s holiday pre-order customers look unlikely to order again this season?
+
+Predictive models
+
+Build an audience of guests who ordered a celebration cake in the last 12 months and have not been back since.
+
+Audience builder
+
+Draft a pre-holiday reminder journey for last year’s pre-order customers and hold it for my approval.
+
+Journey orchestration
+
+What it does here
+
+### What aiRA does with both sides of the counter.
+
+In the order you would actually use them, with what each one gives back.
+
+01
+
+#### Analyse
+
+See what is happening, and why.
+
+Two systems, one answer
+
+Till and pre-order data read together, where each already lives. Nothing to migrate.
+
+Stores that convert
+
+Find where treat buyers become cake customers, and what those stores do differently.
+
+02
+
+#### Decide
+
+Pick who is worth your time.
+
+Who will skip this season
+
+A lapse prediction that works for guests who only buy once or twice a year.
+
+Audiences by occasion
+
+Last year’s cake orders with no visit since, in one sentence.
+
+03
+
+#### Act
+
+Prepared for you. You approve it.
+
+A reminder in good time
+
+Pre-holiday journeys drafted early and held until you approve them.
+
+Simple dashboards
+
+For owners and store teams, built by asking for them.
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Family Dining
+
+URL: https://askaira.ai/solutions/restaurants-qsr/family-dining
+
+> Regular families fade slowly, so store totals hide it. aiRA measures each household against its own history and prepares the win-back for approval.
+
+Restaurants & QSR
+
+Family Dining
+
+## Find the families you are quietly losing.
+
+Family dining lives on repeat visits that fade slowly rather than stopping overnight. aiRA measures each household against its own history, explains what changed, and prepares the win-back for your approval.
+
+Book a working session
+
+See use cases
+
+The shape of it
+
+### The same booth, most Sundays.
+
+Four things about family dining data that make a generic analytics answer the wrong answer.
+
+#### Frequency
+
+Steady weekly-to-monthly rituals, like the weekend breakfast. The decline is a visit here and there, not a sudden stop.
+
+#### Margin
+
+Thin, because value is the promise. Menu mix and drinks matter more than price.
+
+#### Seasonality
+
+Weekend mornings lead. Holidays and school calendars move traffic, and roadside locations add a summer peak.
+
+#### What the data misses
+
+Everyone at the table except the person who paid. Children, grandparents and the occasion itself are invisible, and so are guests who only pay cash.
+
+The questions
+
+### Asked in family dining.
+
+Five kinds of question this team asks. Each comes back answered, with the reasoning shown and the move built, waiting on approval.
+
+How did weekend breakfast parties per store change year over year, and where did we lose them?
+
+Ad hoc analytics
+
+For households that used to visit weekly and now visit monthly, what changed first: party size, time of day or spend?
+
+Advanced analytics
+
+Which regular weekend households are likely to lapse in the next 60 days?
+
+Predictive models
+
+Build an audience of households with kids’ items on their checks that we have not seen in eight weeks.
+
+Audience builder
+
+Prepare a weekend-morning invitation for families we have not seen in eight weeks, and hold it for my approval.
+
+Journey orchestration
+
+What it does here
+
+### What aiRA does with household visits.
+
+In the order you would actually use them, with what each one gives back.
+
+01
+
+#### Analyse
+
+See what is happening, and why.
+
+Household, not check
+
+Visit patterns read per household, so a slow fade shows up.
+
+What changed first
+
+Party size, time of day or spend: see which one moved before the visits did.
+
+02
+
+#### Decide
+
+Pick who is worth your time.
+
+Families likely to lapse
+
+A prediction for the next 60 days, while there is still a habit to save.
+
+Signals on the ticket
+
+Build an audience from what was ordered, such as kids’ meals.
+
+03
+
+#### Act
+
+Prepared for you. You approve it.
+
+An invitation, drafted
+
+A weekend-morning journey written to your brief and held for approval.
+
+One page for the week
+
+Dashboards scheduled for the operations and marketing meeting.
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Fine Dining
+
+URL: https://askaira.ai/solutions/restaurants-qsr/fine-dining
+
+> When guests come a few times a year, every visit counts. aiRA reads reservations and checks together to show who is due back and who has gone quiet.
+
+Restaurants & QSR
+
+Fine Dining
+
+## Know your best guests between rare visits.
+
+When a guest comes four times a year, every visit has to count. aiRA reads reservations, checks and spend history together where they already sit, so your team knows who is due back, who has gone quiet, and why.
+
+Book a working session
+
+See use cases
+
+The shape of it
+
+### Four visits a year, each one remembered.
+
+Four things about fine dining data that make a generic analytics answer the wrong answer.
+
+#### Frequency
+
+Low and driven by occasions: anniversaries, business dinners, celebrations. A long gap can be normal for one guest and a warning for another.
+
+#### Margin
+
+High on every check. Wine and private dining carry more than their share of the profit.
+
+#### Seasonality
+
+Holiday and event peaks, the corporate dinner calendar, and whatever is happening in town.
+
+#### What the data misses
+
+Who the occasion was for, preferences written as free text in reservation notes, and the difference between the assistant who booked and the host who paid.
+
+The questions
+
+### Asked in fine dining.
+
+Five kinds of question this team asks. Each comes back answered, with the reasoning shown and the move built, waiting on approval.
+
+Which of our top-spending guests from last year have not booked in over a year?
+
+Ad hoc analytics
+
+Do guests introduced through private dining come back as regular diners, and what do they spend?
+
+Advanced analytics
+
+Which high-value guests are past their usual booking gap and unlikely to return on their own?
+
+Predictive models
+
+Build an audience of guests who dined for an anniversary last year and have no booking this year.
+
+Audience builder
+
+Draft personal outreach for our general managers to send, one guest at a time, for my approval.
+
+Journey orchestration
+
+What it does here
+
+### What aiRA does with reservations and checks.
+
+In the order you would actually use them, with what each one gives back.
+
+01
+
+#### Analyse
+
+See what is happening, and why.
+
+Answers without exporting lists
+
+Questions about your top guests run where the data sits, so guest lists stay put.
+
+Private dining, followed through
+
+See whether an event guest ever becomes a regular one.
+
+02
+
+#### Decide
+
+Pick who is worth your time.
+
+Due back, or gone quiet
+
+Booking gaps measured per guest, which suits rare visits and high spend.
+
+Small, exact audiences
+
+Twenty names worth a personal note, not a mailing list.
+
+03
+
+#### Act
+
+Prepared for you. You approve it.
+
+Written for a person to send
+
+Outreach drafted for the general manager, one guest at a time.
+
+Approved every time
+
+At this level of guest, nothing goes out unseen.
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Multi-Brand & Franchise Groups
+
+URL: https://askaira.ai/solutions/restaurants-qsr/multi-brand-franchisor
+
+> Cross-brand questions are where spreadsheets give up. aiRA reads each brand's data where it sits and answers at group level, with the working shown.
+
+Restaurants & QSR
+
+Multi-Brand & Franchise Groups
+
+## One answer across brands that report differently.
+
+Whether you own the brands or run the restaurants as a franchisee, the hardest questions cut across all of them, which is exactly where spreadsheets give up. aiRA reads each brand’s data where it sits and answers group-level questions in plain language, with the working shown.
+
+Book a working session
+
+See use cases
+
+The shape of it
+
+### Several brands, no shared guest list.
+
+Four things about franchise group data that make a generic analytics answer the wrong answer.
+
+#### Frequency
+
+It changes by brand, from a daily coffee to a monthly dinner. The group view matters more than any single rhythm.
+
+#### Margin
+
+Royalties and fees for the franchisor, what each restaurant keeps for the operator. Either way, the health of each unit drives everything else.
+
+#### Seasonality
+
+Every brand has its own. The useful question is which brand carries the group through which season.
+
+#### What the data misses
+
+Guests who use two of your brands, gaps in what franchisees send, and local offers that never reach head office.
+
+The questions
+
+### Asked in franchise groups.
+
+Five kinds of question this team asks. Each comes back answered, with the reasoning shown and the move built, waiting on approval.
+
+Rank our brands by repeat-guest share this year against last, on the same set of stores.
+
+Ad hoc analytics
+
+Where we can match identity, how many guests are active in two or more of our brands, and what do they spend?
+
+Advanced analytics
+
+Which franchisee territories show guests visiting less often before sales start to fall?
+
+Predictive models
+
+Build an audience of guests active in one brand but never seen in our other brand in the same trade area.
+
+Audience builder
+
+Prepare a journey that introduces them to our second brand, pending approval from that brand’s team.
+
+Journey orchestration
+
+What it does here
+
+### What aiRA does across a whole portfolio.
+
+In the order you would actually use them, with what each one gives back.
+
+01
+
+#### Analyse
+
+See what is happening, and why.
+
+One question, every brand
+
+Answered across data that is shaped differently in each brand.
+
+Gaps in the reporting
+
+Data-quality checks show which franchisee feeds are late, thin or inconsistent.
+
+02
+
+#### Decide
+
+Pick who is worth your time.
+
+Territories to watch
+
+Visits falling ahead of sales, while there is still time to help.
+
+Guests two brands share
+
+Cross-brand audiences wherever identity can be matched.
+
+03
+
+#### Act
+
+Prepared for you. You approve it.
+
+An introduction, drafted
+
+Journeys between brands, held until that brand’s own team approves.
+
+A record of who approved what
+
+Every proposal and decision is logged, brand by brand.
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
+# Hospitality & Food Service
+
+URL: https://askaira.ai/solutions/restaurants-qsr/food-service
+
+> Hundreds of sites, each contract reported its own way. aiRA answers site and client questions in minutes and prepares the next step for approval.
+
+Restaurants & QSR
+
+Hospitality & Food Service
+
+## Site-level answers across every client contract.
+
+Food-service operators sit on unusually complete sales data and unusually scattered reporting. aiRA answers site, client and time-of-day questions in minutes, on the data where it already lives, and prepares the next step for approval.
+
+Book a working session
+
+See use cases
+
+The shape of it
+
+### The same people, every working day.
+
+Four things about food-service data that make a generic analytics answer the wrong answer.
+
+#### Frequency
+
+Daily, from people who are already in the building: workplaces, campuses and venues.
+
+#### Margin
+
+Set by the contract. What you can move is how many people buy, what they add and how much is wasted, not the list price.
+
+#### Seasonality
+
+Term dates, event calendars and office attendance, not retail seasons.
+
+#### What the data misses
+
+Who is behind a cashless card at some clients, visitors as opposed to badge holders, and data a client owns and will not let you move.
+
+The questions
+
+### Asked in food service.
+
+Five kinds of question this team asks. Each comes back answered, with the reasoning shown and the move built, waiting on approval.
+
+Which client sites lost daily participation this term, and which stations within them drove it?
+
+Ad hoc analytics
+
+What separates the sites where breakfast grew after a menu change from the sites where it fell?
+
+Advanced analytics
+
+Which sites are heading toward missing their contract volumes this quarter?
+
+Predictive models
+
+Build an audience of badge-holding regulars who stopped visiting the main station but still buy coffee.
+
+Audience builder
+
+Prepare a message to win them back to the main station, sent through the client’s approved channel, for sign-off.
+
+Journey orchestration
+
+What it does here
+
+### What aiRA does across every site you run.
+
+In the order you would actually use them, with what each one gives back.
+
+01
+
+#### Analyse
+
+See what is happening, and why.
+
+Per site, per contract
+
+Answers without rebuilding your central reporting first.
+
+On each client’s terms
+
+Participation and time of day measured the way that contract defines them.
+
+02
+
+#### Decide
+
+Pick who is worth your time.
+
+Early warning on volume
+
+Sites heading below their contract numbers, flagged before the quarter closes.
+
+Feeds that do not match
+
+Data-quality checks across sites that report in different ways.
+
+03
+
+#### Act
+
+Prepared for you. You approve it.
+
+Through the client’s channel
+
+Messages prepared for the route each client allows.
+
+Signed off first
+
+Every outbound step waits for approval, which many contracts ask for anyway.
+
+### The question your team is still waiting on.
+
+Thirty minutes, one real question, answered live. We reply within one business day with a time and the security brief.
+
+Book a working session
+
+---
+
 # Events: The Future of AI in Customer Analytics
 
 URL: https://askaira.ai/events
@@ -2114,6 +3286,8 @@ Coming to a city near you.
 
 ### From past events.
 
+The panel on stage at From Day One NYC Downtown, New York
+
 The LUXBAR sign lit up at night, venue of the Chicago evening
 
 A guest holding the LUXBAR and aiRA dinner menu in Chicago
@@ -2142,6 +3316,8 @@ The entrance hall at Hudson Loft, Los Angeles, with the From Day One welcome sig
 
 Attendees talking at the evening reception
 
+A visitor at the Capillary booth in New York, beside the aiRA banner
+
 An aiRA tote bag printed with Ask, Think, Act
 
 A full room raising hands during a session at Captivate 2026
@@ -2158,7 +3334,7 @@ Attendees talking over dinner after the session
 
 URL: https://askaira.ai/events/from-day-one-nyc-downtown-marketing
 
-> New York · Thursday, December 3, 2026. From Day One's conference for marketing, sales, advertising and CX leaders, with aiRA by Capillary on stage.
+> New York, December 3, 2026: aiRA by Capillary on the From Day One panel about turning marketing insights into action, with photos from the day.
 
 Events
 
@@ -2186,9 +3362,9 @@ Venue
 
 Convene 555, SoHo
 
-Our session
+Our panel
 
-A panel seat
+10:20 to 11:05 AM ET
 
 This event has ended
 
@@ -2202,6 +3378,25 @@ From Day One
 
 A conference series and media outlet on how companies foster stronger relationships with their employees, customers and communities. See fromdayone.com.
 
+#### aiRA on the panel
+
+How do brands turn AI-powered insights into action without losing customer trust?
+
+That was the question on stage in the Rossi Forum. Kunwar (KK) Keshav took it on for aiRA by Capillary in the panel “Turning Marketing Insights Into Action: Balancing AI, Data, and Brand Trust”, alongside marketing leaders from ISG, ISS, MSCI and Writer.
+
+From Day One set the panel three questions: how teams can use data and AI to understand customers better, what keeps the information behind those decisions accurate and responsibly sourced, and what governance protects a brand as its use of AI grows.
+
+Off stage, Tim Quill, Lindsey Liszewski, Hardik Gupta, Adam Chando and Megan Fiorendino ran the Capillary booth, showing aiRA and talking with marketers through the day. Thank you to everyone who stopped by, and to From Day One for hosting.
+
+#### The panel
+
+- Kunwar (KK) Keshav SVP, Sales for the Americas, aiRA by Capillary
+- Paul Gottsegen Chief Marketing Officer, ISG
+- Marjorie McCarthy Chief Marketing Officer, North America, ISS
+- Carlos Ricardo Head of AI Marketing, MSCI
+- Ranjan Roy VP, Industry Lead for Retail, Writer
+- Tania Rahman Moderator. Social Media Director, Fast Company
+
 #### The topic
 
 Navigating the AI Era: Find and Keep Your Customers in the New Battle for Attention
@@ -2209,10 +3404,6 @@ Navigating the AI Era: Find and Keep Your Customers in the New Battle for Attent
 The days of the customer coming to you are going away. At a time of diffused attention, AI and other new technology give marketers powerful tools for getting to where the customers are, and to better appreciate what appeals to them. New approaches can show marketers where, when, and why prospective customers are making their decisions. Since human agency will always be a factor, how can marketers using algorithms also take into account the unique personal factors that go into these choices?
 
 At our conference of leaders in marketing, sales, advertising, and customer experience, we’ll explore how to blend technology with empathy to stay in tune with shifting customer sentiment on factors like value, performance, trust, prestige, and authenticity. How can marketers more accurately identify exactly what’s working, and what’s not? We’ll probe emerging methods across the diversity of customer relationships, whether it’s B2C, B2B, B2B2C, or all of the above, to find out how companies can build stronger bonds with their shoppers, partners, and communities.
-
-#### aiRA at the conference
-
-aiRA by Capillary joined the speaker line-up on one of the day’s panels.
 
 #### The themes
 
@@ -2227,26 +3418,35 @@ aiRA by Capillary joined the speaker line-up on one of the day’s panels.
 - Building Authentic Partnerships That Resonate
 - Brand Authenticity and Purpose: Aligning Values With Marketing Strategy
 
-#### Who’s speaking
+#### Also speaking
 
-- Christina Panos Chief Marketing Officer, Corcoran
-- Carlos Ricardo Head of Integrated Marketing Campaigns, MSCI
-- Fell Gray Chief Marketing Officer, GLG
+- Mike Winton EVP, Marketing, NEON
+- Damian Slattery SVP, Marketing, Fast Company and Inc. (Mansueto Ventures)
+- Janaé Henderson Executive Director, Head of Corporate Marketing, Americas, Sumitomo Mitsui Banking Corp.
+- Jennifer Johnson Chief Marketing Officer, CrowdStrike
+- Alec Haase GM of AI Products, Hightouch
+- Carlos Zepeda SVP, Strategy and Marketing, Wine and Spirits, Moët Hennessy
+- Kristin Fassler SVP, Director of Marketing Strategy and Engagement, Penguin Random House
 - Neal Patrick Vice President, Marketing and Customer Analytics, L’Occitane
-- Sherry Pitkofsky SVP, Marketing, The E.W. Scripps Company
-- Justin Ollivierre AVP, Brand Engagement (La Roche-Posay), L’Oréal
-- Michael Peroutka Head of AdTech & Ad Sales, Gopuff
+- Fell Gray Chief Marketing Officer, GLG
+- Cadie Thompson Executive Editor, Business Insider
+- Sherry Pitkofsky Chief Marketing Officer, ReachTV
 - Lydia Dishman SVP, Content Strategy, Narrative and Thought Leadership, Method Communications
+- Lee Robinson Associate Director, Insights and Customer Strategy, Ro
 - Bethany Holloway Global Head of Field Marketing, LHH
-- Khan Smith Chief Product Officer, Kana.ai
+- Corinne Lestch Independent Journalist, The Off-Site Writing Workshop
 - John Roa Chief AI Officer and GM, Raptive Intelligence
-- Diane Sadowski-Joseph Co-Founder, Clarinet
+- Khan Smith Chief Product Officer, Kana.ai
 - Stephanie McArthur Sr. Principal, GTM & ABX Expert, Demandbase
-- Marjorie McCarthy Chief Marketing Officer, ISS
 - George Huff CEO, Opal
-- Paul Gottsegen Chief Marketing Officer, ISG
+- Victoria Morales VP of Professional Services, Bynder
+- Nate Argosh Lead Product Manager, Hightouch
+- David Albert VP of Research and Insights, GWI
+- Jennifer Fancera Director of Product Enablement, Orange Logic
+- Emily Hughes Senior Solutions Architect, Orange Logic
+- Christian Backe Senior Account Executive, Quantcast
 
-The line-up is From Day One’s and may change; see the conference page for the latest.
+The line-up is From Day One’s; see the conference page for every session.
 
 NYC Downtown Live 2026: Marketing, a From Day One conference. New York, December 3, 2026, aiRA on the panel, over the New York skyline in the tour tint.
 
@@ -2264,13 +3464,13 @@ Venue
 
 Convene 555, 555 Broadway, New York, NY 10012
 
-Our session
+Our panel
 
-A panel seat
+10:20 to 11:05 AM ET
 
-Attend
+Room
 
-Apply through From Day One
+Rossi Forum
 
 Open in Google Maps
 
@@ -2281,37 +3481,21 @@ Open in Google Maps
 
 #### Share this event
 
-### From past events.
+### From the room.
 
-A fireside chat on the Captivate 2026 stage, between an aiRA banner and the Catalyzing Growth welcome banner
+At From Day One NYC Downtown Live, Convene 555, on 3 December.
 
-A speaker addressing the room from the Captivate stage
+The panel on stage at From Day One NYC Downtown, with the moderator at the lectern and the audience in front
 
-An attendee typing a question into aiRA on an iPad
+The Capillary team taking a selfie behind the booth table
 
-Three attendees laughing at a table with tablets open
+The five panelists and their moderator in front of the From Day One backdrop
 
-A panel discussion on stage beside an aiRA banner
+Six members of the Capillary team in front of the Capillary and aiRA banners
 
-A full room raising hands during a session at Captivate 2026
+Three panelists in discussion, one of them answering a question
 
-A small round-table session beside an aiRA banner
-
-Attendees talking at the evening reception
-
-The full room at round tables during the Bengaluru session
-
-Attendees gathered round a laptop, working through an exercise together
-
-A table of attendees following along on a laptop
-
-An aiRA tote bag printed with Ask, Think, Act
-
-A speaker presenting the session's three takeaways on screen
-
-An attendee receiving an aiRA tote on stage
-
-Attendees talking over dinner after the session
+A visitor looking through a brochure at the booth, beside the aiRA banner
 
 ---
 

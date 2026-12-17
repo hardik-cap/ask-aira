@@ -25,26 +25,8 @@
    opening claim starts on a clean line below. The arrow returns to the
    solutions finder. */
 
-/* The strip is the first band on a category page, so it takes over the
-   hero's job of running the ground up behind the floating header
-   (industry.css); the hero itself returns to normal flow below the joint. */
-.crumb-strip {
-  /* Where the rule sits: clear of the floating header by the same 12px the
-     header floats below the page top. Flush with the card's bottom edge the
-     line was invisible, reading as part of the card's own border. */
-  --crumb-rule: calc(var(--nav-h) + var(--nav-float) * 2 + 2px);
-  margin-top: calc(-1 * (var(--nav-h) + var(--nav-float) + 2px));
-  padding-block: calc(var(--crumb-rule) + var(--sp-6)) var(--sp-6);
-  /* The hairline closing the band at the top is painted as a background
-     layer, NOT a pseudo-element: .section::before and ::after are the page
-     frame's two vertical rails, so a ::before here would replace the left
-     rail rather than add a line. The joint closes the band at the bottom. */
-  background-color: var(--bg-subtle);
-  background-image: linear-gradient(var(--frame-line), var(--frame-line));
-  background-repeat: no-repeat;
-  background-size: 100% 1px;
-  background-position: 0 var(--crumb-rule);
-}
+/* .crumb-strip itself moved to components.css on 17 Dec, when the blog posts
+   took the same strip. The hero below it returns to normal flow. */
 .page-category .hero-ind {
   margin-top: 0;
   padding-block: var(--sp-16) var(--sp-20);
@@ -224,8 +206,7 @@
 }
 
 /* .crumb itself moved to components.css on 22 Sep, when /privacy-policy took the
-   same breadcrumb ("this can be same ui as class='crumb'"). Only
-   .crumb-strip, the category hero's band that hosts it, stays here. */
+   same breadcrumb ("this can be same ui as class='crumb'"). */
 
 /* NO VIEWPORT HEIGHT since 3 Oct (user: "lets remove 100vh we added in all
    pages hero"). From 28 Sep this hero was a full screen LESS the breadcrumb

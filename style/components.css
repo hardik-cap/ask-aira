@@ -1470,6 +1470,23 @@ body.modal-open { overflow: hidden; }
   border-top: 1px solid var(--border);
   border-left: 1px solid var(--border);
 }
+/* A set that fills its last row of three (17 Dec, the nine restaurant
+   pages): no empty cell to close, and all three of the last row hug the foot. */
+@media (min-width: 1101px) {
+  .biz-grid--full::after { display: none; }
+  .biz-grid--full .biz:nth-last-child(-n+3) { padding-bottom: 0; }
+}
+/* A set of four (17 Dec, Telecom's hub): two by two, where three across would
+   leave the fourth alone. The rules from 1100 down already run two columns. */
+@media (min-width: 1101px) {
+  .biz-grid--pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .biz-grid--pair::after { display: none; }
+  .biz-grid--pair .biz:nth-child(n) { border-top: 1px solid var(--border); border-left: 1px solid var(--border); padding: var(--sp-8); }
+  .biz-grid--pair .biz:nth-child(-n+2) { border-top: 0; padding-top: 0; }
+  .biz-grid--pair .biz:nth-child(2n+1) { border-left: 0; padding-left: 0; }
+  .biz-grid--pair .biz:nth-child(2n) { padding-right: 0; }
+  .biz-grid--pair .biz:nth-last-child(-n+2) { padding-bottom: 0; }
+}
 /* Static variant (18 Sep): the homepage runs this grid for all four
    industries, but only retail has pages behind its categories. The other
    three render as entries rather than links, so they must not offer a
@@ -2226,6 +2243,27 @@ a.biz:focus-visible .biz__ic::after {
 .crumb__back svg { width: 20px; height: 20px; flex: none; }
 @media (prefers-reduced-motion: reduce) {
   .crumb a { transition: none; }
+}
+
+/* The band the breadcrumb sits in: the retail and restaurant pages and, since
+   17 Dec, every blog post. It is the first thing on the page, so it runs the
+   ground up behind the floating header. */
+.crumb-strip {
+  /* Where the rule sits: clear of the floating header by the same 12px the
+     header floats below the page top. Flush with the card's bottom edge the
+     line was invisible, reading as part of the card's own border. */
+  --crumb-rule: calc(var(--nav-h) + var(--nav-float) * 2 + 2px);
+  margin-top: calc(-1 * (var(--nav-h) + var(--nav-float) + 2px));
+  padding-block: calc(var(--crumb-rule) + var(--sp-6)) var(--sp-6);
+  /* The hairline closing the band at the top is painted as a background
+     layer, NOT a pseudo-element: .section::before and ::after are the page
+     frame's two vertical rails, so a ::before here would replace the left
+     rail rather than add a line. The joint closes the band at the bottom. */
+  background-color: var(--bg-subtle);
+  background-image: linear-gradient(var(--frame-line), var(--frame-line));
+  background-repeat: no-repeat;
+  background-size: 100% 1px;
+  background-position: 0 var(--crumb-rule);
 }
 
 .compare__wrap {

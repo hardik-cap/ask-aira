@@ -19,8 +19,7 @@
   var pill = bar.querySelector('.bfilter__pill');
   var count = document.querySelector('[data-blog-count]');
   var btns = Array.prototype.slice.call(bar.querySelectorAll('[data-cat]'));
-  /* The grid's cards only. The featured post sits ABOVE the filter
-     (user, 9 Dec) and stays put whatever is picked. */
+  /* The grid's cards only. */
   var cards = Array.prototype.slice.call(grid.querySelectorAll('.bcard[data-cat]'));
   var cats = btns.map(function (b) { return b.getAttribute('data-cat'); });
   /* The search (user, 9 Dec), opposite the filter. Every typed word must

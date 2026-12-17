@@ -1959,6 +1959,17 @@
   .inds__card { padding: var(--sp-3) var(--sp-4); }
   .inds__thumb { bottom: auto; transition: transform 360ms var(--ease), width 360ms var(--ease), height 360ms var(--ease); }
 }
+/* Five since 17 Dec: in two columns the last takes the row, so no empty seat. */
+@media (max-width: 991px) {
+  .inds__card:last-child:nth-child(even) { grid-column: 1 / -1; }
+}
+@media (min-width: 992px) and (max-width: 1240px) {
+  .inds__card { padding-inline: var(--sp-2); }
+  .inds__t { font-size: var(--t-body); white-space: nowrap; }
+}
+@media (min-width: 992px) and (max-width: 1100px) {
+  .inds__ic { display: none; }
+}
 @media (max-width: 640px) {
   /* Icon over label: beside it, "Restaurants & QSR" and "Travel &
      Hospitality" broke onto two ragged lines; stacked, each holds one. */
@@ -2794,6 +2805,16 @@
 .stage__panel > .biz-grid:has(> .biz:nth-child(4n+1):last-child)::after { grid-column: 2 / -1; }
 .stage__panel > .biz-grid:has(> .biz:nth-child(4n+2):last-child)::after { grid-column: 3 / -1; }
 .stage__panel > .biz-grid:has(> .biz:nth-child(4n+3):last-child)::after { grid-column: 4 / -1; }
+/* THREE ACROSS for nine (restaurants, 3 x 3) and for five (3 + 2): four across
+   left one card alone on its own row (17 Dec). */
+@media (min-width: 1101px) {
+  .stage__panel > .biz-grid--three.biz-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .stage__panel > .biz-grid--three.biz-grid > .biz:nth-child(n) { border-top: 1px solid var(--border); border-left: 1px solid var(--border); padding-bottom: var(--sp-5); }
+  .stage__panel > .biz-grid--three.biz-grid > .biz:nth-child(-n+3) { border-top: 0; }
+  .stage__panel > .biz-grid--three.biz-grid > .biz:nth-child(3n+1) { border-left: 0; }
+  .stage__panel > .biz-grid--three.biz-grid:has(> .biz:last-child)::after { display: none; }
+  .stage__panel > .biz-grid--three.biz-grid:has(> .biz:nth-child(3n+2):last-child)::after { display: block; grid-column: 3 / -1; }
+}
 
 @media (max-width: 1100px) {
   .stage__panel > .biz-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }

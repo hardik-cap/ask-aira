@@ -80,7 +80,9 @@
 .bpost-hero .bhero__ground::after { display: none; }
 
 /* ---- Listing hero --------------------------------------------------------- */
-.bhero { padding-block: var(--sp-20) var(--section-pad); text-align: center; }
+/* The colour's run-on stops at the first row of thumbnails, so no entry's
+   words sit on the lilac grille (16 Dec: the words are on the open page now). */
+.bhero { --ground-run: 360px; padding-block: var(--sp-20) var(--section-pad); text-align: center; }
 .bhero__t {
   font-family: var(--font-display);
   font-size: var(--t-display-0);
@@ -115,7 +117,7 @@
 .bfilter[hidden] { display: none; }
 
 /* ---- The grid's toolbar: filter left, search right (user, 9 Dec) ----------
-   One row at the head of the grid, under the featured card. The search is
+   One row at the head of the grid. The search is
    /book's field in miniature: a hairline box at the filter buttons' 12px
    corner, the MagnifyingGlass duotone inside its left edge, and the brand
    edge plus a soft brand ring on focus, colour only. It stacks under the
@@ -210,181 +212,90 @@
 .bfilter.is-live .bfilter__btn[aria-pressed="true"] { background: none; }
 .bfilter__btn:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
 
-/* ---- The posts: frigade.com/blog's layout (user, 9 Dec) --------------------
-   The container's full width (the dot bands came off 9 Dec, user): the
-   featured post as one wide card, then TWO COLUMNS of cards, 20px apart
-   both ways. Each card is a SQUARE white panel on a hairline (user, 9 Dec:
-   no corner radius), image across the top, then the
-   category and date, the title, a three-line summary, and the author under
-   a hairline at the foot. Hover lifts the edge and a soft shadow, colour
-   and depth only, never size. It replaced a gapless three-up hairline grid
-   run rail to rail (in git). */
+/* ---- The posts: clerk.com/blog's layout (user, 16 Dec) ---------------------
+   "show me in a layout of 3 items in a row and reduce the size of the
+   thumbnail ... the 3D card is showing some shadow, then you got date below,
+   then a title and description, and a read more below it", three across like
+   /events. THE THUMBNAIL IS THE ONLY CARD: 16px corners and a soft lift.
+   The words sit under it on the open page, inset 16px from its edges, with
+   no panel, rule or byline round them. Measured off Clerk: 20px titles, a two-line summary. 32px between
+   entries both ways (user, 17 Dec). The whole
+   entry is the link. It replaced frigade's two-up white panels and the
+   featured card (in git). The category is sr-only: the filter and search
+   read it, and Clerk shows the date alone. */
 .bgrid-sec { padding-block: var(--sp-12) var(--section-pad); }
 .bgrid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--sp-5);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--sp-8);
 }
-.bcard,
-.bfeat {
+.bcard { position: relative; }
+.bcard[hidden] { display: none; }
+.bcard__cover {
   position: relative;
-  display: flex;
-  flex-direction: column;
+  aspect-ratio: 1200 / 630;
   overflow: hidden;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  transition: border-color var(--dur-fast) var(--ease), box-shadow var(--dur-fast) var(--ease);
-}
-.bcard:hover,
-.bfeat:hover { border-color: var(--border-strong); box-shadow: var(--shadow-md); }
-.bcard[hidden], .bfeat[hidden] { display: none; }
-
-/* 1.91:1 is the social card's own ratio, so a post's featured image (cut
-   to 1200x630 for its og:image anyway) lands here uncropped. */
-.bcard__cover,
-.bfeat__cover {
-  position: relative;
-  aspect-ratio: 1.91 / 1;
-  overflow: hidden;
+  border-radius: var(--r-lg);
   background: var(--surface-2);
-  border-bottom: 1px solid var(--border);
+  box-shadow: 0 2px 10px color-mix(in srgb, var(--ink) 20%, transparent);
+  transition: box-shadow var(--dur-slow) var(--ease);
 }
-.bcard__cover img,
-.bfeat__cover img {
+.bcard:hover .bcard__cover { box-shadow: 0 8px 24px color-mix(in srgb, var(--ink) 22%, transparent); }
+.bcard__cover img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: var(--pos, center);
-  transition: transform var(--dur-slow) var(--ease);
 }
-.bcard:hover .bcard__cover img,
-.bfeat:hover .bfeat__cover img { transform: scale(1.03); }
-
-.bcard__body {
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-  padding: var(--sp-6) var(--sp-6) var(--sp-5);
-}
-.bcard__meta,
-.bfeat__meta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--sp-2);
-  font-size: var(--t-caption);
-  color: var(--ink-3);
-}
-.bcard__cat { font-weight: 500; color: var(--ink-2); }
+.bcard__body { padding: var(--sp-4) var(--sp-4) 0; }
+/* HIERARCHY (user, 17 Dec): the title is the one loud line. The date is a
+   12px grey note above it, the summary steps back to --ink-2, and "Read
+   more" closes in ink. The gaps inside an entry (4, 8, 12) stay well under
+   the 32px between entries, so each reads as one block. */
+.bcard__meta { font-size: var(--t-caption); line-height: 1.5; color: var(--ink-3); }
 .bcard__t {
-  margin-top: var(--sp-3);
+  margin-top: var(--sp-1);
   font-family: var(--font-display);
-  font-size: var(--t-title-xl);
-  font-weight: 500;
+  font-size: var(--t-title-lg);
+  font-weight: 600;
   line-height: 1.25;
-  letter-spacing: var(--tr-display);
+  letter-spacing: -0.015em;
   color: var(--ink);
+  text-wrap: balance;
+}
+/* The title is the link and the whole entry is its target. */
+.bcard__link { color: inherit; text-decoration: none; }
+.bcard__link::after { content: ''; position: absolute; inset: 0; z-index: 1; border-radius: var(--r-lg); }
+.bcard__link:focus-visible { outline: none; }
+.bcard__link:focus-visible::after { outline: 2px solid var(--brand); outline-offset: 6px; }
+.bcard__x {
+  margin-top: var(--sp-2);
+  font-size: var(--t-body);
+  line-height: 1.45;
+  color: var(--ink-2);
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
-  transition: color var(--dur-fast) var(--ease);
 }
-.bcard:hover .bcard__t { color: var(--brand-ink); }
-/* The title is the link and the whole card is its target. */
-.bcard__link { color: inherit; text-decoration: none; }
-.bcard__link::after { content: ''; position: absolute; inset: 0; z-index: 1; }
-.bcard__link:focus-visible { outline: none; }
-.bcard__link:focus-visible::after { outline: 2px solid var(--brand); outline-offset: -2px; border-radius: inherit; }
-.bcard__x {
-  margin-top: var(--sp-3);
-  margin-bottom: var(--sp-6);
-  font-size: var(--t-body);
-  line-height: var(--lh-body);
-  color: var(--ink-2);
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-
-/* The author, pinned to the card's foot under a hairline so bylines in a
-   row share one line whatever the titles wrap to. */
-.bby {
+/* "Read more" and Clerk's small solid arrow, STILL on hover (user, 17 Dec:
+   "remove the hover state"). Phosphor CaretRight in the FILL weight at 12px,
+   a named exception to 20px duotone because the reference is the ask. */
+.bcard__more {
   display: flex;
   align-items: center;
   gap: var(--sp-2);
-  margin-top: auto;
-  padding-top: var(--sp-4);
-  border-top: 1px solid var(--border);
-  font-size: var(--t-caption);
-  color: var(--ink-3);
-}
-.bby__av {
-  flex: none;
-  width: 24px;
-  height: 24px;
-  padding: 4px;
-  border-radius: 50%;
-  border: 1px solid var(--border);
-  background: var(--surface);
-}
-.bby__name { font-weight: 500; color: var(--ink); }
-
-/* ---- Featured post: in the hero, copy left and cover right ------------------
-   (user, 9 Dec: "the blog hero and the featured can be within the padded
-   content ... put the thumbnail on the right side"). It sits under the
-   hero sub inside the hero's banded section, ranged left against the
-   hero's centred type. From 1280 it is a two-column card: the copy, then
-   the cover down the right side behind a hairline, stretched to the
-   copy's height. The cover comes first in the markup, so below 1280 it
-   stacks on top. */
-.bfeat { margin-top: var(--sp-12); text-align: left; }
-.bfeat__body { padding: var(--sp-10) var(--sp-12) var(--sp-10); }
-/* SIDE BY SIDE FROM 1280 ONLY: below it (and inside the dotted bands at
-   1200-1279) the copy column runs so tall that the cover box would be
-   near square. There the cover is the 4:3 cut (-43, a <picture> source
-   at the same breakpoint), filled with object-fit; measured box ratios
-   run about 1.1 to 1.7 and the cut keeps a wide safe margin for that. */
-.bfeat__cover picture { display: contents; }
-@media (min-width: 1280px) {
-  .bfeat {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  }
-  .bfeat__body { grid-column: 1; grid-row: 1; align-self: center; }
-  .bfeat__cover {
-    grid-column: 2;
-    grid-row: 1;
-    aspect-ratio: auto;
-    min-height: 320px;
-    border-bottom: 0;
-    border-left: 1px solid var(--border);
-  }
-  /* Crop from the right only: the copy sits left, the arcs right. */
-  .bfeat__cover img { object-position: var(--pos, left center); }
-}
-.bfeat__meta { font-size: var(--t-body); gap: var(--sp-3); }
-.bfeat__t {
-  margin-top: var(--sp-5);
-  font-family: var(--font-display);
-  font-size: var(--t-display-3);
+  margin-top: var(--sp-3);
+  font-size: var(--t-body);
   font-weight: 500;
-  line-height: 1.15;
-  letter-spacing: var(--tr-display);
   color: var(--ink);
-  text-wrap: balance;
-  transition: color var(--dur-fast) var(--ease);
 }
-.bfeat:hover .bfeat__t { color: var(--brand-ink); }
-.bfeat__x {
-  margin-top: var(--sp-4);
-  max-width: 40rem;
-  font-size: var(--t-body-lg);
-  line-height: var(--lh-body);
-  color: var(--ink-2);
-}
-.bfeat .bby { margin-top: var(--sp-6); padding-top: 0; border-top: 0; font-size: var(--t-body); }
+.bcard__arw { width: 12px; height: 12px; opacity: 0.6; }
+
+/* The aiRA badge on a post's author line: the real mark in its own colours
+   on white, the disc the event pages' aiRA host chip wears (17 Dec; a solid
+   blue disc with a white sparkle before it). */
+.bby__av { flex: none; border-radius: 50%; border: 1px solid var(--border); background: var(--surface); box-shadow: var(--shadow-sm); }
 
 /* ---- No image yet: the reserved-media placeholder -------------------------
    (user, 8 Dec: "if no image just use a placeholder image icon"). The site's
@@ -420,19 +331,6 @@
   font-size: var(--t-body);
   color: var(--ink-3);
 }
-.bpost__cat {
-  display: inline-flex;
-  align-items: center;
-  height: 28px;
-  padding: 0 var(--sp-3);
-  border: 1px solid var(--border);
-  border-radius: var(--r-sm, 8px);
-  background: var(--surface);
-  font-weight: 500;
-  color: var(--ink-2);
-  transition: color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease);
-}
-.bpost__cat:hover { color: var(--brand-ink); border-color: var(--brand-line); }
 .bpost__t {
   margin-top: var(--sp-5);
   max-width: 50rem;
@@ -453,10 +351,10 @@
   gap: var(--sp-12);
   align-items: center;
 }
-/* Blog images are SQUARE everywhere (user, 9 Dec), like the cards. */
+/* Rounded and lifted exactly like a listing card's cover (user, 17 Dec). */
 .bpost-hero .bpost__cover {
-  border: 1px solid var(--frame-line);
-  box-shadow: var(--shadow-sm);
+  border-radius: var(--r-lg);
+  box-shadow: 0 2px 10px color-mix(in srgb, var(--ink) 20%, transparent);
 }
 .bpost__sub {
   margin-top: var(--sp-5);
@@ -510,7 +408,7 @@
   margin-bottom: var(--sp-3);
 }
 .bauthor { display: flex; align-items: center; gap: var(--sp-3); }
-.bauthor .bby__av { width: 40px; height: 40px; padding: 8px; }
+.bauthor .bby__av { width: 44px; height: 44px; }
 .bauthor__name { font-size: var(--t-body); font-weight: 500; color: var(--ink); }
 .bauthor__role { font-size: var(--t-body); color: var(--ink-3); }
 
@@ -643,9 +541,62 @@
    .dtable-wrap so a wide one scrolls inside its own box. */
 .bprose > table, .bprose > .dtable-wrap { margin-block: var(--sp-8); }
 
+/* ---- Drawn figures in a post ----------------------------------------------
+   Two explainers, drawn in HTML so their labels stay 12px+ on a phone (an
+   SVG would shrink its type with the picture). The brand colour marks the
+   one thing each drawing is about. Values in them are made up, as the copy
+   beside them says. */
+.bfig {
+  padding: var(--sp-8);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  font-size: var(--t-caption);
+  line-height: 1.4;
+  color: var(--ink-2);
+}
+/* The RFM map: five by five, the four corners as 2x2 blocks. */
+.bfig-rfm { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--sp-3); max-width: 460px; margin-inline: auto; }
+.bfig-rfm__y { writing-mode: vertical-rl; transform: rotate(180deg); text-align: center; }
+.bfig-rfm__x { grid-column: 2; text-align: center; }
+.bfig-rfm__map { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-template-rows: repeat(5, 48px); gap: 4px; }
+.bfig-rfm__map > span { background: var(--surface-2); }
+.bfig-rfm__map > .bfig-rfm__c {
+  grid-column: span 2;
+  grid-row: span 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--sp-1);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  text-align: center;
+}
+.bfig-rfm__c b { font-size: var(--t-body); font-weight: 500; color: var(--ink); }
+.bfig-rfm__map > .bfig-rfm__c.is-key { border-color: var(--brand); }
+.bfig-rfm__c.is-key b { color: var(--brand-ink); }
+/* The churn timeline: purchases on a rule, then the gap. --x is the day's
+   place on the line; the two late labels take opposite sides of it. */
+.bfig-gap { position: relative; height: 128px; }
+.bfig-gap__line, .bfig-gap__open { position: absolute; top: 64px; height: 0; border-top: 1px solid var(--ink-3); }
+.bfig-gap__line { left: 0; width: 54%; }
+.bfig-gap__open { left: 54%; width: 46%; border-top-style: dashed; }
+.bfig-gap__buy, .bfig-gap__at { position: absolute; left: var(--x); }
+.bfig-gap__buy { top: 58px; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: var(--ink); }
+.bfig-gap__at { top: 44px; width: 1px; height: 40px; background: var(--ink-3); }
+.bfig-gap__at.is-key { width: 2px; background: var(--brand); }
+.bfig-gap__l { position: absolute; left: var(--x); width: max-content; }
+.bfig-gap__l b { display: block; font-size: var(--t-body); font-weight: 500; color: var(--ink); }
+.bfig-gap__l--up { bottom: calc(100% - 40px); }
+.bfig-gap__l--down { top: 88px; }
+.bfig-gap__l--end { transform: translateX(-100%); text-align: right; }
+.bfig-gap__l.is-key b { color: var(--brand-ink); }
+@media (max-width: 640px) {
+  .bfig { padding: var(--sp-5) var(--sp-4); }
+}
+
 /* ---- More posts ----------------------------------------------------------- */
-/* Two of the listing's cards in the listing's own two-column grid
-   (user, 9 Dec: the same layout as /blog, not a three-up). */
+/* Three of the listing's entries in the listing's own grid. */
 .bmore { background: var(--surface); }
 .bmore .section-head { margin-bottom: var(--sp-10); }
 .bmore__all {
@@ -665,12 +616,12 @@
   .bpost { grid-template-columns: 240px minmax(0, 1fr); }
   .bpost__aside-in { padding-inline: var(--sp-6); }
   .bpost__main .bprose { padding-inline: var(--sp-10); }
-  .bfeat__body { padding: var(--sp-8) var(--sp-10); }
 }
 @media (max-width: 1099px) {
   .bpost-hero__grid { grid-template-columns: minmax(0, 1fr); gap: var(--sp-10); }
 }
 @media (max-width: 991px) {
+  .bgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .bpost { margin-inline: 0; }
   /* One column: the article alone. The contents column goes, there being
      no side for it to sit on. */
@@ -682,9 +633,7 @@
 @media (max-width: 640px) {
   .bhero { padding-block: var(--sp-12) var(--sp-8); }
   .bgrid { grid-template-columns: minmax(0, 1fr); }
-  .bcard__body { padding: var(--sp-5) var(--sp-5) var(--sp-4); }
-  .bfeat__body { padding: var(--sp-6) var(--sp-5); }
-  .bfeat__t { font-size: var(--t-title-xl); }
+  .bcard__body { padding: var(--sp-4) 0 0; }
   /* The filter scrolls sideways on one row rather than wrapping, the
      qbar tabs' phone answer, edge to edge inside the gutter. */
   .bfilter {
@@ -702,8 +651,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .bcard__cover img, .bcard__t, .bfilter__btn, .bpost__cat, .btoc__list a,
-  .bfeat__cover img, .bfeat__t, .bcard, .bfeat, .bsearch__in,
+  .bcard__cover, .bfilter__btn, .btoc__list a,
+  .bsearch__in,
   .bfilter.is-live .bfilter__pill { transition: none; }
-  .bcard:hover .bcard__cover img, .bfeat:hover .bfeat__cover img { transform: none; }
 }

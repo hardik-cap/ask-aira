@@ -306,7 +306,10 @@
 
     var set = (grid.getAttribute('data-qbar-logos') || '').split(',')
                 .map(function (x) { return x.trim(); }).filter(Boolean);
-    bar.insertBefore(field(set.length ? set : FALLBACK), bar.firstChild);
+    /* "none" draws no brand row at all (17 Dec, the restaurant pages):
+       Hardik, 15 Dec, no client marks on an industry page unless that
+       client's contract allows it. */
+    if (set[0] !== 'none') bar.insertBefore(field(set.length ? set : FALLBACK), bar.firstChild);
 
     grid.parentNode.insertBefore(bar, grid);
     grid.classList.add('is-stowed');
