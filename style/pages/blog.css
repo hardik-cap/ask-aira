@@ -648,6 +648,10 @@
   .bfilter[hidden] { display: none; }
   .bpost-hero { padding-block: var(--sp-10) var(--sp-8); }
   .bpost__main .bprose { padding-top: var(--sp-8); }
+  /* A three-column table fits a phone: tighter cells and wrapping heads. One
+     with more columns still scrolls inside its wrap. */
+  .bprose .dtable-wrap :is(th, td) { min-width: 84px; padding-inline: var(--sp-3); }
+  .bprose .dtable-wrap thead th { white-space: normal; }
 }
 
 @media (prefers-reduced-motion: reduce) {
